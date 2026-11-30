@@ -13,9 +13,13 @@
    of its authors; watershed: the one watershed_sweep.py chose, the best of its grid by this
    study's F1 with ties kept in sweep order), oracle (the best of
    the grid by this study's F1) and validated (the grid position with the best pooled F1 on
-   the 21 other plots of both sites). For each, recall and F1 per site and pooled, and
-   SegmentAnyTree minus the method on the same plot resamples (2000, seed 0, percentile
-   2.5 and 97.5, without stratification by site).
+   the 21 other plots of both sites, or on the other plots of the same site). For each,
+   recall and F1 per site and pooled, and SegmentAnyTree minus the method on the same plot
+   resamples (2000, seed 0, percentile 2.5 and 97.5; pooled resamples are stratified by
+   site, 7 Chamrousse and 15 Pellizzano plots each, as in extra_analyses.py). Ties in F1
+   go to the later position of the grid (review_checks.py uses the same rule); one plot,
+   Chamrousse 3, has such a tie in the same-site validation, and the other choice would
+   give F1 0.722 instead of 0.721 pooled.
 4. Inventory threshold: Chamrousse records trees from 7.5 cm of diameter and Pellizzano from
    0.5 cm. Recall is recomputed counting only trees of 7.5 cm or more, with the same
    matching (thin trees stay in the reference when matching; only who is counted changes).
@@ -152,28 +156,34 @@ def variants(met, R):
     for k in KEYS:
         cs = R[k]["configs"]
         own[k] = used_row(met, R[k])
-        oracle[k] = max(cs, key=lambda c: c["f1"])
+        oracle[k] = cs[max(range(len(cs)), key=lambda i: (cs[i]["f1"], i))]     # ties: later grid position
     n = len(R[KEYS[0]]["configs"])
+    same = {}
     for k in KEYS:
-        others = [o for o in KEYS if o != k]
-        best = max(range(n), key=lambda i: metrics(*(sum(R[o]["configs"][i][c] for o in others)
-                                                       for c in ("TP", "NR", "ND")))[2])
-        valid[k] = R[k]["configs"][best]
-    return {"own": own, "oracle": oracle, "validated": valid}
+        for name, pool_ in (("both", [o for o in KEYS if o != k]),
+                            ("same", [o for o in KEYS if o != k and o[:4] == k[:4]])):
+            best = max(range(n), key=lambda i: (metrics(*(sum(R[o]["configs"][i][c] for o in pool_)
+                                                            for c in ("TP", "NR", "ND")))[2], i))
+            (valid if name == "both" else same)[k] = R[k]["configs"][best]
+    return {"own": own, "oracle": oracle, "validated": valid, "validated_same_site": same}
 
 
 def difference(a, b, ks, seed=0):
+    """a minus b on the same resamples; with both sites, each resample keeps 7 Chamrousse
+    and 15 Pellizzano plots (as extra_analyses.py); with one site it is plain resampling."""
     rng = np.random.default_rng(seed)
+    groups = [[k for k in ks if k.startswith(s)] for s in ("cham", "pell")]
+    groups = [g for g in groups if g]
     vr, vf = [], []
     for _ in range(NB):
-        kk = [ks[j] for j in rng.integers(0, len(ks), len(ks))]
+        kk = [g[j] for g in groups for j in rng.integers(0, len(g), len(g))]
         ra, _, fa = metrics(*(sum(a[k][c] for k in kk) for c in ("TP", "NR", "ND")))
         rb, _, fb = metrics(*(sum(b[k][c] for k in kk) for c in ("TP", "NR", "ND")))
         vr.append(ra - rb); vf.append(fa - fb)
     A, Bb = pool([a[k] for k in ks]), pool([b[k] for k in ks])
-    q = lambda v: [round(float(np.percentile(v, 2.5)), 3), round(float(np.percentile(v, 97.5)), 3)]
+    q = lambda v, lo=2.5, hi=97.5: [round(float(np.percentile(v, lo)), 4), round(float(np.percentile(v, hi)), 4)]
     return dict(recall=round(A["recall"] - Bb["recall"], 3), recall_ci=q(vr),
-                f1=round(A["f1"] - Bb["f1"], 3), f1_ci=q(vf))
+                f1=round(A["f1"] - Bb["f1"], 3), f1_ci=q(vf), recall_ci90=q(vr, 5, 95), f1_ci90=q(vf, 5, 95))
 
 
 def dbh_threshold(data, minimum=7.5):
@@ -219,7 +229,7 @@ def main():
     res = rescore_grids()
     check(res)
     sat = {k: b for k, b in zip(KEYS, count(data, KEYS, "SAT", D))}
-    out = {"settings": dict(tolerance=D, bootstrap=NB, seed=0, stratified=False)}
+    out = {"settings": dict(tolerance=D, bootstrap=NB, seed=0, stratified_by_site=True)}
     for met in ("AMS3D", "WS"):
         out[met] = {"grid": grid_summary(met, res[met])}
         for name, tab in variants(met, res[met]).items():
@@ -233,7 +243,7 @@ def main():
         print(f"\n{met}: F1 range within plot {g['f1_range_within_plot']}; used = best in "
               f"{g['used_is_best_by_this_f1']} of {g['plots']}; best fixed {g['best_fixed_configuration']['name']} "
               f"F1 {g['best_fixed_configuration']['f1']:.3f}")
-        for v in ("own", "oracle", "validated"):
+        for v in ("own", "oracle", "validated", "validated_same_site"):
             for n in SITES:
                 a = out[met][v][n]; d = a["sat_minus"]
                 print(f"  {v:9} {n:10} recall {a['recall']:.3f} F1 {a['f1']:.3f} | SAT minus: recall "

@@ -1,0 +1,10707 @@
+{
+ "settings": {
+  "rules": [
+   "none@2.5",
+   "none@3.5",
+   "none@5.0",
+   "a@2.5",
+   "a@3.5",
+   "a@5.0",
+   "b@3.5",
+   "c_eysn@3.5",
+   "c_eysn_full",
+   "kaartinen",
+   "wang3d"
+  ],
+  "bootstrap": 2000,
+  "chance_replicates": 200,
+  "seed": 0,
+  "height_stream": "default_rng([0, 1]), heights drawn with replacement from the kept detections of the method in the plot"
+ },
+ "sanity_pairs": {
+  "SAT@2.5": {
+   "TP_mine": 913,
+   "TP_pub": 913,
+   "identical_pairs": true
+  },
+  "SAT@3.5": {
+   "TP_mine": 971,
+   "TP_pub": 971,
+   "identical_pairs": true
+  },
+  "SAT@5.0": {
+   "TP_mine": 1019,
+   "TP_pub": 1019,
+   "identical_pairs": true
+  },
+  "AMS3D@2.5": {
+   "TP_mine": 872,
+   "TP_pub": 872,
+   "identical_pairs": true
+  },
+  "AMS3D@3.5": {
+   "TP_mine": 924,
+   "TP_pub": 924,
+   "identical_pairs": true
+  },
+  "AMS3D@5.0": {
+   "TP_mine": 980,
+   "TP_pub": 980,
+   "identical_pairs": true
+  },
+  "FF3D@2.5": {
+   "TP_mine": 812,
+   "TP_pub": 812,
+   "identical_pairs": true
+  },
+  "FF3D@3.5": {
+   "TP_mine": 878,
+   "TP_pub": 878,
+   "identical_pairs": true
+  },
+  "FF3D@5.0": {
+   "TP_mine": 938,
+   "TP_pub": 938,
+   "identical_pairs": true
+  },
+  "TreeLite3D@2.5": {
+   "TP_mine": 722,
+   "TP_pub": 722,
+   "identical_pairs": true
+  },
+  "TreeLite3D@3.5": {
+   "TP_mine": 810,
+   "TP_pub": 810,
+   "identical_pairs": true
+  },
+  "TreeLite3D@5.0": {
+   "TP_mine": 889,
+   "TP_pub": 889,
+   "identical_pairs": true
+  },
+  "WS@2.5": {
+   "TP_mine": 573,
+   "TP_pub": 573,
+   "identical_pairs": true
+  },
+  "WS@3.5": {
+   "TP_mine": 589,
+   "TP_pub": 589,
+   "identical_pairs": true
+  },
+  "WS@5.0": {
+   "TP_mine": 604,
+   "TP_pub": 604,
+   "identical_pairs": true
+  }
+ },
+ "height_check": {
+  "Chamrousse": {
+   "SAT": {
+    "pairs": 632,
+    "median": 0.175,
+    "p25": -0.453,
+    "p75": 1.565,
+    "p5": -2.343,
+    "p95": 17.484,
+    "mad": 0.815,
+    "frac_abs_le3": 0.756,
+    "frac_det_taller_gt3": 0.203,
+    "frac_det_lower_gt3": 0.041,
+    "frac_rel_le30": 0.771,
+    "h_det_kept": {
+     "min": 1.54,
+     "p5": 5.373,
+     "median": 17.57,
+     "max": 38.58
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 406,
+      "median": -0.08,
+      "frac_abs_le3": 0.84
+     },
+     "intermediate": {
+      "pairs": 172,
+      "median": 0.575,
+      "frac_abs_le3": 0.709
+     },
+     "suppressed": {
+      "pairs": 54,
+      "median": 15.085,
+      "frac_abs_le3": 0.278
+     }
+    }
+   },
+   "AMS3D": {
+    "pairs": 575,
+    "median": 0.25,
+    "p25": -0.445,
+    "p75": 2.445,
+    "p5": -2.25,
+    "p95": 19.511,
+    "mad": 0.96,
+    "frac_abs_le3": 0.725,
+    "frac_det_taller_gt3": 0.24,
+    "frac_det_lower_gt3": 0.035,
+    "frac_rel_le30": 0.744,
+    "h_det_kept": {
+     "min": 2.63,
+     "p5": 5.45,
+     "median": 18.3,
+     "max": 38.58
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 371,
+      "median": -0.08,
+      "frac_abs_le3": 0.846
+     },
+     "intermediate": {
+      "pairs": 154,
+      "median": 0.72,
+      "frac_abs_le3": 0.649
+     },
+     "suppressed": {
+      "pairs": 50,
+      "median": 17.68,
+      "frac_abs_le3": 0.06
+     }
+    }
+   },
+   "FF3D": {
+    "pairs": 536,
+    "median": -0.025,
+    "p25": -0.73,
+    "p75": 0.99,
+    "p5": -11.325,
+    "p95": 12.31,
+    "mad": 0.85,
+    "frac_abs_le3": 0.769,
+    "frac_det_taller_gt3": 0.132,
+    "frac_det_lower_gt3": 0.099,
+    "frac_rel_le30": 0.752,
+    "h_det_kept": {
+     "min": 0.42,
+     "p5": 4.206,
+     "median": 13.52,
+     "max": 38.45
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 344,
+      "median": -0.15,
+      "frac_abs_le3": 0.788
+     },
+     "intermediate": {
+      "pairs": 145,
+      "median": 0.2,
+      "frac_abs_le3": 0.814
+     },
+     "suppressed": {
+      "pairs": 47,
+      "median": 2.44,
+      "frac_abs_le3": 0.489
+     }
+    }
+   },
+   "TreeLite3D": {
+    "pairs": 442,
+    "median": -0.265,
+    "p25": -1.45,
+    "p75": 3.048,
+    "p5": -6.069,
+    "p95": 18.79,
+    "mad": 1.635,
+    "frac_abs_le3": 0.62,
+    "frac_det_taller_gt3": 0.253,
+    "frac_det_lower_gt3": 0.127,
+    "frac_rel_le30": 0.667,
+    "h_det_kept": {
+     "min": 0.06,
+     "p5": 0.562,
+     "median": 21.84,
+     "max": 37.84
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 312,
+      "median": -0.61,
+      "frac_abs_le3": 0.779
+     },
+     "intermediate": {
+      "pairs": 88,
+      "median": 1.205,
+      "frac_abs_le3": 0.33
+     },
+     "suppressed": {
+      "pairs": 42,
+      "median": 17.175,
+      "frac_abs_le3": 0.048
+     }
+    }
+   },
+   "WS": {
+    "pairs": 386,
+    "median": -0.65,
+    "p25": -1.28,
+    "p75": 0.317,
+    "p5": -2.33,
+    "p95": 17.055,
+    "mad": 0.765,
+    "frac_abs_le3": 0.824,
+    "frac_det_taller_gt3": 0.148,
+    "frac_det_lower_gt3": 0.028,
+    "frac_rel_le30": 0.845,
+    "h_det_kept": {
+     "min": 2.11,
+     "p5": 5.636,
+     "median": 24.19,
+     "max": 37.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 296,
+      "median": -0.855,
+      "frac_abs_le3": 0.905
+     },
+     "intermediate": {
+      "pairs": 63,
+      "median": -0.22,
+      "frac_abs_le3": 0.714
+     },
+     "suppressed": {
+      "pairs": 27,
+      "median": 17.07,
+      "frac_abs_le3": 0.185
+     }
+    }
+   },
+   "reference_h": {
+    "min": 2.0,
+    "median": 12.3,
+    "max": 38.4,
+    "n": 894
+   }
+  },
+  "Pellizzano": {
+   "SAT": {
+    "pairs": 339,
+    "median": 0.89,
+    "p25": 0.49,
+    "p75": 2.29,
+    "p5": -2.805,
+    "p95": 15.544,
+    "mad": 0.84,
+    "frac_abs_le3": 0.737,
+    "frac_det_taller_gt3": 0.212,
+    "frac_det_lower_gt3": 0.05,
+    "frac_rel_le30": 0.823,
+    "h_det_kept": {
+     "min": 3.7,
+     "p5": 7.843,
+     "median": 26.455,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 278,
+      "median": 0.81,
+      "frac_abs_le3": 0.842
+     },
+     "intermediate": {
+      "pairs": 41,
+      "median": 5.89,
+      "frac_abs_le3": 0.293
+     },
+     "suppressed": {
+      "pairs": 20,
+      "median": 14.085,
+      "frac_abs_le3": 0.2
+     }
+    }
+   },
+   "AMS3D": {
+    "pairs": 349,
+    "median": 0.92,
+    "p25": 0.46,
+    "p75": 2.9,
+    "p5": -1.55,
+    "p95": 16.884,
+    "mad": 0.86,
+    "frac_abs_le3": 0.719,
+    "frac_det_taller_gt3": 0.246,
+    "frac_det_lower_gt3": 0.034,
+    "frac_rel_le30": 0.782,
+    "h_det_kept": {
+     "min": 3.16,
+     "p5": 6.02,
+     "median": 25.25,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 279,
+      "median": 0.84,
+      "frac_abs_le3": 0.828
+     },
+     "intermediate": {
+      "pairs": 40,
+      "median": 3.855,
+      "frac_abs_le3": 0.45
+     },
+     "suppressed": {
+      "pairs": 30,
+      "median": 15.695,
+      "frac_abs_le3": 0.067
+     }
+    }
+   },
+   "FF3D": {
+    "pairs": 342,
+    "median": 0.79,
+    "p25": -0.105,
+    "p75": 1.79,
+    "p5": -19.853,
+    "p95": 13.433,
+    "mad": 0.955,
+    "frac_abs_le3": 0.673,
+    "frac_det_taller_gt3": 0.178,
+    "frac_det_lower_gt3": 0.149,
+    "frac_rel_le30": 0.722,
+    "h_det_kept": {
+     "min": 0.33,
+     "p5": 0.634,
+     "median": 23.435,
+     "max": 45.2
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 282,
+      "median": 0.72,
+      "frac_abs_le3": 0.741
+     },
+     "intermediate": {
+      "pairs": 30,
+      "median": 2.66,
+      "frac_abs_le3": 0.367
+     },
+     "suppressed": {
+      "pairs": 30,
+      "median": 6.55,
+      "frac_abs_le3": 0.333
+     }
+    }
+   },
+   "TreeLite3D": {
+    "pairs": 368,
+    "median": 0.675,
+    "p25": -1.687,
+    "p75": 3.308,
+    "p5": -16.066,
+    "p95": 14.742,
+    "mad": 2.55,
+    "frac_abs_le3": 0.53,
+    "frac_det_taller_gt3": 0.258,
+    "frac_det_lower_gt3": 0.212,
+    "frac_rel_le30": 0.641,
+    "h_det_kept": {
+     "min": 0.12,
+     "p5": 0.587,
+     "median": 21.635,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 274,
+      "median": 0.13,
+      "frac_abs_le3": 0.642
+     },
+     "intermediate": {
+      "pairs": 49,
+      "median": 6.01,
+      "frac_abs_le3": 0.265
+     },
+     "suppressed": {
+      "pairs": 45,
+      "median": 12.55,
+      "frac_abs_le3": 0.133
+     }
+    }
+   },
+   "WS": {
+    "pairs": 203,
+    "median": 0.06,
+    "p25": -0.52,
+    "p75": 0.82,
+    "p5": -1.469,
+    "p95": 12.897,
+    "mad": 0.63,
+    "frac_abs_le3": 0.882,
+    "frac_det_taller_gt3": 0.113,
+    "frac_det_lower_gt3": 0.005,
+    "frac_rel_le30": 0.911,
+    "h_det_kept": {
+     "min": 1.35,
+     "p5": 19.102,
+     "median": 29.87,
+     "max": 42.91
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 188,
+      "median": 0.015,
+      "frac_abs_le3": 0.931
+     },
+     "intermediate": {
+      "pairs": 8,
+      "median": 10.055,
+      "frac_abs_le3": 0.375
+     },
+     "suppressed": {
+      "pairs": 7,
+      "median": 22.35,
+      "frac_abs_le3": 0.143
+     }
+    }
+   },
+   "reference_h": {
+    "min": 1.2,
+    "median": 20.6,
+    "max": 39.7,
+    "n": 543
+   }
+  },
+  "Both sites": {
+   "SAT": {
+    "pairs": 971,
+    "median": 0.57,
+    "p25": -0.265,
+    "p75": 1.93,
+    "p5": -2.518,
+    "p95": 15.71,
+    "mad": 0.93,
+    "frac_abs_le3": 0.75,
+    "frac_det_taller_gt3": 0.206,
+    "frac_det_lower_gt3": 0.044,
+    "frac_rel_le30": 0.789,
+    "h_det_kept": {
+     "min": 1.54,
+     "p5": 5.73,
+     "median": 21.72,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 684,
+      "median": 0.37,
+      "frac_abs_le3": 0.841
+     },
+     "intermediate": {
+      "pairs": 213,
+      "median": 0.83,
+      "frac_abs_le3": 0.629
+     },
+     "suppressed": {
+      "pairs": 74,
+      "median": 15.085,
+      "frac_abs_le3": 0.257
+     }
+    }
+   },
+   "AMS3D": {
+    "pairs": 924,
+    "median": 0.65,
+    "p25": -0.22,
+    "p75": 2.583,
+    "p5": -2.195,
+    "p95": 18.199,
+    "mad": 1.05,
+    "frac_abs_le3": 0.723,
+    "frac_det_taller_gt3": 0.242,
+    "frac_det_lower_gt3": 0.035,
+    "frac_rel_le30": 0.759,
+    "h_det_kept": {
+     "min": 2.63,
+     "p5": 5.593,
+     "median": 21.71,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 650,
+      "median": 0.41,
+      "frac_abs_le3": 0.838
+     },
+     "intermediate": {
+      "pairs": 194,
+      "median": 0.845,
+      "frac_abs_le3": 0.608
+     },
+     "suppressed": {
+      "pairs": 80,
+      "median": 17.06,
+      "frac_abs_le3": 0.062
+     }
+    }
+   },
+   "FF3D": {
+    "pairs": 878,
+    "median": 0.35,
+    "p25": -0.587,
+    "p75": 1.217,
+    "p5": -15.718,
+    "p95": 13.06,
+    "mad": 0.92,
+    "frac_abs_le3": 0.731,
+    "frac_det_taller_gt3": 0.15,
+    "frac_det_lower_gt3": 0.118,
+    "frac_rel_le30": 0.74,
+    "h_det_kept": {
+     "min": 0.33,
+     "p5": 2.54,
+     "median": 16.56,
+     "max": 45.2
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 626,
+      "median": 0.221,
+      "frac_abs_le3": 0.767
+     },
+     "intermediate": {
+      "pairs": 175,
+      "median": 0.32,
+      "frac_abs_le3": 0.737
+     },
+     "suppressed": {
+      "pairs": 77,
+      "median": 5.38,
+      "frac_abs_le3": 0.429
+     }
+    }
+   },
+   "TreeLite3D": {
+    "pairs": 810,
+    "median": 0.08,
+    "p25": -1.5,
+    "p75": 3.21,
+    "p5": -10.411,
+    "p95": 17.229,
+    "mad": 2.06,
+    "frac_abs_le3": 0.579,
+    "frac_det_taller_gt3": 0.256,
+    "frac_det_lower_gt3": 0.165,
+    "frac_rel_le30": 0.656,
+    "h_det_kept": {
+     "min": 0.06,
+     "p5": 0.584,
+     "median": 21.69,
+     "max": 43.65
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 586,
+      "median": -0.33,
+      "frac_abs_le3": 0.715
+     },
+     "intermediate": {
+      "pairs": 137,
+      "median": 5.14,
+      "frac_abs_le3": 0.307
+     },
+     "suppressed": {
+      "pairs": 87,
+      "median": 14.35,
+      "frac_abs_le3": 0.092
+     }
+    }
+   },
+   "WS": {
+    "pairs": 589,
+    "median": -0.38,
+    "p25": -1.09,
+    "p75": 0.59,
+    "p5": -2.138,
+    "p95": 16.334,
+    "mad": 0.75,
+    "frac_abs_le3": 0.844,
+    "frac_det_taller_gt3": 0.136,
+    "frac_det_lower_gt3": 0.02,
+    "frac_rel_le30": 0.868,
+    "h_det_kept": {
+     "min": 1.35,
+     "p5": 6.37,
+     "median": 25.47,
+     "max": 42.91
+    },
+    "by_stratum": {
+     "dominant": {
+      "pairs": 484,
+      "median": -0.485,
+      "frac_abs_le3": 0.915
+     },
+     "intermediate": {
+      "pairs": 71,
+      "median": -0.12,
+      "frac_abs_le3": 0.676
+     },
+     "suppressed": {
+      "pairs": 34,
+      "median": 17.585,
+      "frac_abs_le3": 0.176
+     }
+    }
+   },
+   "reference_h": {
+    "min": 1.2,
+    "median": 14.9,
+    "max": 39.7,
+    "n": 1437
+   }
+  }
+ },
+ "results": {
+  "none@2.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 592,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.662,
+      "precision": 0.765,
+      "f1": 0.71,
+      "excess": 0.266,
+      "chance": 0.396,
+      "recall_ci": [
+       0.579,
+       0.726
+      ],
+      "precision_ci": [
+       0.674,
+       0.829
+      ],
+      "f1_ci": [
+       0.628,
+       0.759
+      ],
+      "excess_ci": [
+       0.196,
+       0.332
+      ]
+     },
+     "AMS3D": {
+      "TP": 535,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.598,
+      "precision": 0.775,
+      "f1": 0.676,
+      "excess": 0.237,
+      "chance": 0.361,
+      "recall_ci": [
+       0.524,
+       0.656
+      ],
+      "precision_ci": [
+       0.69,
+       0.83
+      ],
+      "f1_ci": [
+       0.616,
+       0.715
+      ],
+      "excess_ci": [
+       0.188,
+       0.289
+      ]
+     },
+     "FF3D": {
+      "TP": 489,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.547,
+      "precision": 0.768,
+      "f1": 0.639,
+      "excess": 0.208,
+      "chance": 0.339,
+      "recall_ci": [
+       0.41,
+       0.611
+      ],
+      "precision_ci": [
+       0.636,
+       0.827
+      ],
+      "f1_ci": [
+       0.498,
+       0.695
+      ],
+      "excess_ci": [
+       0.108,
+       0.267
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 396,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.443,
+      "precision": 0.668,
+      "f1": 0.533,
+      "excess": 0.13,
+      "chance": 0.313,
+      "recall_ci": [
+       0.367,
+       0.538
+      ],
+      "precision_ci": [
+       0.584,
+       0.749
+      ],
+      "f1_ci": [
+       0.482,
+       0.573
+      ],
+      "excess_ci": [
+       0.1,
+       0.17
+      ]
+     },
+     "WS": {
+      "TP": 373,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.417,
+      "precision": 0.88,
+      "f1": 0.566,
+      "excess": 0.183,
+      "chance": 0.234,
+      "recall_ci": [
+       0.366,
+       0.482
+      ],
+      "precision_ci": [
+       0.718,
+       0.958
+      ],
+      "f1_ci": [
+       0.499,
+       0.627
+      ],
+      "excess_ci": [
+       0.132,
+       0.234
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 321,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.591,
+      "precision": 0.84,
+      "f1": 0.694,
+      "excess": 0.194,
+      "chance": 0.398,
+      "recall_ci": [
+       0.514,
+       0.692
+      ],
+      "precision_ci": [
+       0.785,
+       0.89
+      ],
+      "f1_ci": [
+       0.643,
+       0.749
+      ],
+      "excess_ci": [
+       0.147,
+       0.265
+      ]
+     },
+     "AMS3D": {
+      "TP": 337,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.621,
+      "precision": 0.802,
+      "f1": 0.7,
+      "excess": 0.192,
+      "chance": 0.429,
+      "recall_ci": [
+       0.545,
+       0.717
+      ],
+      "precision_ci": [
+       0.745,
+       0.852
+      ],
+      "f1_ci": [
+       0.652,
+       0.753
+      ],
+      "excess_ci": [
+       0.139,
+       0.268
+      ]
+     },
+     "FF3D": {
+      "TP": 323,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.595,
+      "precision": 0.792,
+      "f1": 0.679,
+      "excess": 0.182,
+      "chance": 0.412,
+      "recall_ci": [
+       0.525,
+       0.693
+      ],
+      "precision_ci": [
+       0.72,
+       0.852
+      ],
+      "f1_ci": [
+       0.636,
+       0.726
+      ],
+      "excess_ci": [
+       0.135,
+       0.252
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 326,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.6,
+      "precision": 0.566,
+      "f1": 0.583,
+      "excess": 0.063,
+      "chance": 0.537,
+      "recall_ci": [
+       0.536,
+       0.664
+      ],
+      "precision_ci": [
+       0.495,
+       0.634
+      ],
+      "f1_ci": [
+       0.547,
+       0.615
+      ],
+      "excess_ci": [
+       0.026,
+       0.117
+      ]
+     },
+     "WS": {
+      "TP": 200,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.368,
+      "precision": 0.976,
+      "f1": 0.535,
+      "excess": 0.136,
+      "chance": 0.232,
+      "recall_ci": [
+       0.31,
+       0.453
+      ],
+      "precision_ci": [
+       0.952,
+       0.995
+      ],
+      "f1_ci": [
+       0.47,
+       0.622
+      ],
+      "excess_ci": [
+       0.094,
+       0.199
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 913,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.635,
+      "precision": 0.79,
+      "f1": 0.704,
+      "excess": 0.239,
+      "chance": 0.397,
+      "recall_ci": [
+       0.571,
+       0.688
+      ],
+      "precision_ci": [
+       0.737,
+       0.839
+      ],
+      "f1_ci": [
+       0.654,
+       0.74
+      ],
+      "excess_ci": [
+       0.189,
+       0.284
+      ]
+     },
+     "AMS3D": {
+      "TP": 872,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.607,
+      "precision": 0.786,
+      "f1": 0.685,
+      "excess": 0.22,
+      "chance": 0.387,
+      "recall_ci": [
+       0.557,
+       0.655
+      ],
+      "precision_ci": [
+       0.736,
+       0.828
+      ],
+      "f1_ci": [
+       0.648,
+       0.715
+      ],
+      "excess_ci": [
+       0.18,
+       0.258
+      ]
+     },
+     "FF3D": {
+      "TP": 812,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.565,
+      "precision": 0.777,
+      "f1": 0.654,
+      "excess": 0.198,
+      "chance": 0.367,
+      "recall_ci": [
+       0.49,
+       0.616
+      ],
+      "precision_ci": [
+       0.705,
+       0.824
+      ],
+      "f1_ci": [
+       0.585,
+       0.695
+      ],
+      "excess_ci": [
+       0.139,
+       0.243
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 722,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.502,
+      "precision": 0.618,
+      "f1": 0.554,
+      "excess": 0.105,
+      "chance": 0.398,
+      "recall_ci": [
+       0.456,
+       0.574
+      ],
+      "precision_ci": [
+       0.559,
+       0.668
+      ],
+      "f1_ci": [
+       0.527,
+       0.583
+      ],
+      "excess_ci": [
+       0.076,
+       0.133
+      ]
+     },
+     "WS": {
+      "TP": 573,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.399,
+      "precision": 0.911,
+      "f1": 0.555,
+      "excess": 0.165,
+      "chance": 0.233,
+      "recall_ci": [
+       0.357,
+       0.442
+      ],
+      "precision_ci": [
+       0.814,
+       0.965
+      ],
+      "f1_ci": [
+       0.505,
+       0.6
+      ],
+      "excess_ci": [
+       0.126,
+       0.202
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.064,
+      "f1": 0.034,
+      "excess": 0.029,
+      "stratified": false,
+      "recall_ci95": [
+       0.02,
+       0.093
+      ],
+      "f1_ci95": [
+       0.004,
+       0.06
+      ],
+      "excess_ci95": [
+       0.001,
+       0.049
+      ],
+      "f1_ci90": [
+       0.012,
+       0.056
+      ]
+     },
+     "FF3D": {
+      "recall": 0.115,
+      "f1": 0.071,
+      "excess": 0.058,
+      "stratified": false,
+      "recall_ci95": [
+       0.08,
+       0.192
+      ],
+      "f1_ci95": [
+       0.043,
+       0.138
+      ],
+      "excess_ci95": [
+       0.038,
+       0.102
+      ],
+      "f1_ci90": [
+       0.047,
+       0.125
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.219,
+      "f1": 0.177,
+      "excess": 0.136,
+      "stratified": false,
+      "recall_ci95": [
+       0.115,
+       0.294
+      ],
+      "f1_ci95": [
+       0.108,
+       0.237
+      ],
+      "excess_ci95": [
+       0.083,
+       0.176
+      ],
+      "f1_ci90": [
+       0.12,
+       0.228
+      ]
+     },
+     "WS": {
+      "recall": 0.245,
+      "f1": 0.144,
+      "excess": 0.083,
+      "stratified": false,
+      "recall_ci95": [
+       0.183,
+       0.274
+      ],
+      "f1_ci95": [
+       0.097,
+       0.178
+      ],
+      "excess_ci95": [
+       0.058,
+       0.106
+      ],
+      "f1_ci90": [
+       0.106,
+       0.172
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.029,
+      "f1": -0.006,
+      "excess": 0.002,
+      "stratified": false,
+      "recall_ci95": [
+       -0.088,
+       0.01
+      ],
+      "f1_ci95": [
+       -0.044,
+       0.023
+      ],
+      "excess_ci95": [
+       -0.023,
+       0.023
+      ],
+      "f1_ci90": [
+       -0.038,
+       0.019
+      ]
+     },
+     "FF3D": {
+      "recall": -0.004,
+      "f1": 0.015,
+      "excess": 0.011,
+      "stratified": false,
+      "recall_ci95": [
+       -0.039,
+       0.029
+      ],
+      "f1_ci95": [
+       -0.015,
+       0.045
+      ],
+      "excess_ci95": [
+       -0.007,
+       0.03
+      ],
+      "f1_ci90": [
+       -0.01,
+       0.041
+      ]
+     },
+     "TreeLite3D": {
+      "recall": -0.009,
+      "f1": 0.111,
+      "excess": 0.131,
+      "stratified": false,
+      "recall_ci95": [
+       -0.073,
+       0.062
+      ],
+      "f1_ci95": [
+       0.053,
+       0.171
+      ],
+      "excess_ci95": [
+       0.086,
+       0.178
+      ],
+      "f1_ci90": [
+       0.063,
+       0.163
+      ]
+     },
+     "WS": {
+      "recall": 0.223,
+      "f1": 0.159,
+      "excess": 0.057,
+      "stratified": false,
+      "recall_ci95": [
+       0.178,
+       0.265
+      ],
+      "f1_ci95": [
+       0.109,
+       0.198
+      ],
+      "excess_ci95": [
+       0.037,
+       0.077
+      ],
+      "f1_ci90": [
+       0.119,
+       0.193
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.029,
+      "f1": 0.019,
+      "excess": 0.019,
+      "stratified": true,
+      "recall_ci95": [
+       -0.01,
+       0.054
+      ],
+      "f1_ci95": [
+       -0.006,
+       0.038
+      ],
+      "excess_ci95": [
+       -0.002,
+       0.033
+      ],
+      "f1_ci90": [
+       -0.002,
+       0.035
+      ]
+     },
+     "FF3D": {
+      "recall": 0.07,
+      "f1": 0.05,
+      "excess": 0.041,
+      "stratified": true,
+      "recall_ci95": [
+       0.048,
+       0.1
+      ],
+      "f1_ci95": [
+       0.032,
+       0.078
+      ],
+      "excess_ci95": [
+       0.027,
+       0.06
+      ],
+      "f1_ci90": [
+       0.034,
+       0.073
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.133,
+      "f1": 0.15,
+      "excess": 0.134,
+      "stratified": true,
+      "recall_ci95": [
+       0.044,
+       0.194
+      ],
+      "f1_ci95": [
+       0.098,
+       0.193
+      ],
+      "excess_ci95": [
+       0.099,
+       0.165
+      ],
+      "f1_ci90": [
+       0.108,
+       0.184
+      ]
+     },
+     "WS": {
+      "recall": 0.237,
+      "f1": 0.15,
+      "excess": 0.073,
+      "stratified": true,
+      "recall_ci95": [
+       0.196,
+       0.262
+      ],
+      "f1_ci95": [
+       0.117,
+       0.177
+      ],
+      "excess_ci95": [
+       0.055,
+       0.09
+      ],
+      "f1_ci90": [
+       0.123,
+       0.172
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "TreeLite3D",
+      "FF3D",
+      "SAT",
+      "WS"
+     ],
+     "f1": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 655,
+      "recall": 0.772,
+      "chance": 0.421,
+      "excess": 0.351,
+      "excess_ci": [
+       0.307,
+       0.385
+      ]
+     },
+     "AMS3D": {
+      "TP": 625,
+      "recall": 0.737,
+      "chance": 0.412,
+      "excess": 0.325,
+      "excess_ci": [
+       0.286,
+       0.356
+      ]
+     },
+     "FF3D": {
+      "TP": 589,
+      "recall": 0.695,
+      "chance": 0.398,
+      "excess": 0.297,
+      "excess_ci": [
+       0.241,
+       0.339
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 543,
+      "recall": 0.64,
+      "chance": 0.438,
+      "excess": 0.202,
+      "excess_ci": [
+       0.151,
+       0.241
+      ]
+     },
+     "WS": {
+      "TP": 477,
+      "recall": 0.562,
+      "chance": 0.248,
+      "excess": 0.315,
+      "excess_ci": [
+       0.267,
+       0.35
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 194,
+      "recall": 0.509,
+      "chance": 0.37,
+      "excess": 0.139,
+      "excess_ci": [
+       0.025,
+       0.244
+      ]
+     },
+     "AMS3D": {
+      "TP": 177,
+      "recall": 0.465,
+      "chance": 0.352,
+      "excess": 0.113,
+      "excess_ci": [
+       0.017,
+       0.23
+      ]
+     },
+     "FF3D": {
+      "TP": 159,
+      "recall": 0.417,
+      "chance": 0.326,
+      "excess": 0.091,
+      "excess_ci": [
+       -0.027,
+       0.175
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 113,
+      "recall": 0.297,
+      "chance": 0.325,
+      "excess": -0.029,
+      "excess_ci": [
+       -0.104,
+       0.058
+      ]
+     },
+     "WS": {
+      "TP": 66,
+      "recall": 0.173,
+      "chance": 0.215,
+      "excess": -0.042,
+      "excess_ci": [
+       -0.128,
+       0.065
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 64,
+      "recall": 0.308,
+      "chance": 0.345,
+      "excess": -0.037,
+      "excess_ci": [
+       -0.09,
+       0.02
+      ]
+     },
+     "AMS3D": {
+      "TP": 70,
+      "recall": 0.337,
+      "chance": 0.348,
+      "excess": -0.011,
+      "excess_ci": [
+       -0.076,
+       0.04
+      ]
+     },
+     "FF3D": {
+      "TP": 64,
+      "recall": 0.308,
+      "chance": 0.316,
+      "excess": -0.008,
+      "excess_ci": [
+       -0.052,
+       0.041
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 66,
+      "recall": 0.317,
+      "chance": 0.366,
+      "excess": -0.049,
+      "excess_ci": [
+       -0.096,
+       -0.014
+      ]
+     },
+     "WS": {
+      "TP": 30,
+      "recall": 0.144,
+      "chance": 0.209,
+      "excess": -0.065,
+      "excess_ci": [
+       -0.111,
+       -0.016
+      ]
+     }
+    }
+   }
+  },
+  "none@3.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 632,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.707,
+      "precision": 0.817,
+      "f1": 0.758,
+      "excess": 0.179,
+      "chance": 0.528,
+      "recall_ci": [
+       0.63,
+       0.765
+      ],
+      "precision_ci": [
+       0.739,
+       0.869
+      ],
+      "f1_ci": [
+       0.692,
+       0.799
+      ],
+      "excess_ci": [
+       0.123,
+       0.25
+      ]
+     },
+     "AMS3D": {
+      "TP": 575,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.643,
+      "precision": 0.833,
+      "f1": 0.726,
+      "excess": 0.159,
+      "chance": 0.485,
+      "recall_ci": [
+       0.569,
+       0.709
+      ],
+      "precision_ci": [
+       0.762,
+       0.888
+      ],
+      "f1_ci": [
+       0.673,
+       0.766
+      ],
+      "excess_ci": [
+       0.117,
+       0.222
+      ]
+     },
+     "FF3D": {
+      "TP": 536,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.6,
+      "precision": 0.841,
+      "f1": 0.7,
+      "excess": 0.141,
+      "chance": 0.459,
+      "recall_ci": [
+       0.479,
+       0.657
+      ],
+      "precision_ci": [
+       0.733,
+       0.898
+      ],
+      "f1_ci": [
+       0.583,
+       0.746
+      ],
+      "excess_ci": [
+       0.064,
+       0.199
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 442,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.494,
+      "precision": 0.745,
+      "f1": 0.594,
+      "excess": 0.071,
+      "chance": 0.423,
+      "recall_ci": [
+       0.424,
+       0.598
+      ],
+      "precision_ci": [
+       0.66,
+       0.846
+      ],
+      "f1_ci": [
+       0.559,
+       0.637
+      ],
+      "excess_ci": [
+       0.05,
+       0.116
+      ]
+     },
+     "WS": {
+      "TP": 386,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.432,
+      "precision": 0.91,
+      "f1": 0.586,
+      "excess": 0.109,
+      "chance": 0.323,
+      "recall_ci": [
+       0.383,
+       0.496
+      ],
+      "precision_ci": [
+       0.785,
+       0.973
+      ],
+      "f1_ci": [
+       0.532,
+       0.639
+      ],
+      "excess_ci": [
+       0.07,
+       0.155
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 339,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.624,
+      "precision": 0.887,
+      "f1": 0.733,
+      "excess": 0.131,
+      "chance": 0.493,
+      "recall_ci": [
+       0.542,
+       0.734
+      ],
+      "precision_ci": [
+       0.839,
+       0.93
+      ],
+      "f1_ci": [
+       0.68,
+       0.793
+      ],
+      "excess_ci": [
+       0.095,
+       0.19
+      ]
+     },
+     "AMS3D": {
+      "TP": 349,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.643,
+      "precision": 0.831,
+      "f1": 0.725,
+      "excess": 0.114,
+      "chance": 0.529,
+      "recall_ci": [
+       0.567,
+       0.74
+      ],
+      "precision_ci": [
+       0.766,
+       0.889
+      ],
+      "f1_ci": [
+       0.678,
+       0.778
+      ],
+      "excess_ci": [
+       0.076,
+       0.168
+      ]
+     },
+     "FF3D": {
+      "TP": 342,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.63,
+      "precision": 0.838,
+      "f1": 0.719,
+      "excess": 0.121,
+      "chance": 0.509,
+      "recall_ci": [
+       0.558,
+       0.739
+      ],
+      "precision_ci": [
+       0.766,
+       0.899
+      ],
+      "f1_ci": [
+       0.676,
+       0.77
+      ],
+      "excess_ci": [
+       0.083,
+       0.176
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 368,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.678,
+      "precision": 0.639,
+      "f1": 0.658,
+      "excess": 0.031,
+      "chance": 0.647,
+      "recall_ci": [
+       0.607,
+       0.746
+      ],
+      "precision_ci": [
+       0.557,
+       0.715
+      ],
+      "f1_ci": [
+       0.615,
+       0.694
+      ],
+      "excess_ci": [
+       0.004,
+       0.07
+      ]
+     },
+     "WS": {
+      "TP": 203,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.374,
+      "precision": 0.99,
+      "f1": 0.543,
+      "excess": 0.082,
+      "chance": 0.291,
+      "recall_ci": [
+       0.317,
+       0.456
+      ],
+      "precision_ci": [
+       0.976,
+       1.0
+      ],
+      "f1_ci": [
+       0.48,
+       0.625
+      ],
+      "excess_ci": [
+       0.053,
+       0.127
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 971,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.676,
+      "precision": 0.84,
+      "f1": 0.749,
+      "excess": 0.161,
+      "chance": 0.515,
+      "recall_ci": [
+       0.612,
+       0.729
+      ],
+      "precision_ci": [
+       0.798,
+       0.881
+      ],
+      "f1_ci": [
+       0.703,
+       0.78
+      ],
+      "excess_ci": [
+       0.122,
+       0.205
+      ]
+     },
+     "AMS3D": {
+      "TP": 924,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.643,
+      "precision": 0.832,
+      "f1": 0.726,
+      "excess": 0.142,
+      "chance": 0.501,
+      "recall_ci": [
+       0.591,
+       0.693
+      ],
+      "precision_ci": [
+       0.787,
+       0.875
+      ],
+      "f1_ci": [
+       0.69,
+       0.756
+      ],
+      "excess_ci": [
+       0.109,
+       0.179
+      ]
+     },
+     "FF3D": {
+      "TP": 878,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.611,
+      "precision": 0.84,
+      "f1": 0.707,
+      "excess": 0.133,
+      "chance": 0.478,
+      "recall_ci": [
+       0.542,
+       0.662
+      ],
+      "precision_ci": [
+       0.776,
+       0.883
+      ],
+      "f1_ci": [
+       0.643,
+       0.744
+      ],
+      "excess_ci": [
+       0.089,
+       0.171
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 810,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.564,
+      "precision": 0.693,
+      "f1": 0.622,
+      "excess": 0.056,
+      "chance": 0.508,
+      "recall_ci": [
+       0.513,
+       0.645
+      ],
+      "precision_ci": [
+       0.631,
+       0.749
+      ],
+      "f1_ci": [
+       0.595,
+       0.655
+      ],
+      "excess_ci": [
+       0.038,
+       0.082
+      ]
+     },
+     "WS": {
+      "TP": 589,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.41,
+      "precision": 0.936,
+      "f1": 0.57,
+      "excess": 0.099,
+      "chance": 0.311,
+      "recall_ci": [
+       0.369,
+       0.452
+      ],
+      "precision_ci": [
+       0.857,
+       0.98
+      ],
+      "f1_ci": [
+       0.528,
+       0.61
+      ],
+      "excess_ci": [
+       0.072,
+       0.128
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.064,
+      "f1": 0.032,
+      "excess": 0.02,
+      "stratified": false,
+      "recall_ci95": [
+       0.02,
+       0.089
+      ],
+      "f1_ci95": [
+       -0.0,
+       0.052
+      ],
+      "excess_ci95": [
+       -0.004,
+       0.034
+      ],
+      "f1_ci90": [
+       0.008,
+       0.048
+      ]
+     },
+     "FF3D": {
+      "recall": 0.107,
+      "f1": 0.058,
+      "excess": 0.038,
+      "stratified": false,
+      "recall_ci95": [
+       0.07,
+       0.187
+      ],
+      "f1_ci95": [
+       0.033,
+       0.12
+      ],
+      "excess_ci95": [
+       0.021,
+       0.077
+      ],
+      "f1_ci90": [
+       0.036,
+       0.11
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.213,
+      "f1": 0.163,
+      "excess": 0.107,
+      "stratified": false,
+      "recall_ci95": [
+       0.096,
+       0.278
+      ],
+      "f1_ci95": [
+       0.091,
+       0.209
+      ],
+      "excess_ci95": [
+       0.059,
+       0.139
+      ],
+      "f1_ci90": [
+       0.102,
+       0.201
+      ]
+     },
+     "WS": {
+      "recall": 0.275,
+      "f1": 0.172,
+      "excess": 0.07,
+      "stratified": false,
+      "recall_ci95": [
+       0.21,
+       0.305
+      ],
+      "f1_ci95": [
+       0.122,
+       0.205
+      ],
+      "excess_ci95": [
+       0.05,
+       0.102
+      ],
+      "f1_ci90": [
+       0.132,
+       0.2
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.018,
+      "f1": 0.008,
+      "excess": 0.017,
+      "stratified": false,
+      "recall_ci95": [
+       -0.066,
+       0.021
+      ],
+      "f1_ci95": [
+       -0.022,
+       0.042
+      ],
+      "excess_ci95": [
+       -0.005,
+       0.044
+      ],
+      "f1_ci90": [
+       -0.018,
+       0.035
+      ]
+     },
+     "FF3D": {
+      "recall": -0.006,
+      "f1": 0.014,
+      "excess": 0.01,
+      "stratified": false,
+      "recall_ci95": [
+       -0.042,
+       0.025
+      ],
+      "f1_ci95": [
+       -0.016,
+       0.043
+      ],
+      "excess_ci95": [
+       -0.008,
+       0.032
+      ],
+      "f1_ci90": [
+       -0.012,
+       0.038
+      ]
+     },
+     "TreeLite3D": {
+      "recall": -0.053,
+      "f1": 0.075,
+      "excess": 0.1,
+      "stratified": false,
+      "recall_ci95": [
+       -0.125,
+       0.03
+      ],
+      "f1_ci95": [
+       0.011,
+       0.149
+      ],
+      "excess_ci95": [
+       0.062,
+       0.151
+      ],
+      "f1_ci90": [
+       0.021,
+       0.136
+      ]
+     },
+     "WS": {
+      "recall": 0.25,
+      "f1": 0.19,
+      "excess": 0.049,
+      "stratified": false,
+      "recall_ci95": [
+       0.204,
+       0.299
+      ],
+      "f1_ci95": [
+       0.146,
+       0.224
+      ],
+      "excess_ci95": [
+       0.032,
+       0.069
+      ],
+      "f1_ci90": [
+       0.154,
+       0.219
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.023,
+      "excess": 0.019,
+      "stratified": true,
+      "recall_ci95": [
+       -0.006,
+       0.057
+      ],
+      "f1_ci95": [
+       -0.0,
+       0.041
+      ],
+      "excess_ci95": [
+       0.004,
+       0.032
+      ],
+      "f1_ci90": [
+       0.004,
+       0.038
+      ]
+     },
+     "FF3D": {
+      "recall": 0.065,
+      "f1": 0.041,
+      "excess": 0.028,
+      "stratified": true,
+      "recall_ci95": [
+       0.041,
+       0.096
+      ],
+      "f1_ci95": [
+       0.025,
+       0.069
+      ],
+      "excess_ci95": [
+       0.015,
+       0.046
+      ],
+      "f1_ci90": [
+       0.027,
+       0.062
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.112,
+      "f1": 0.127,
+      "excess": 0.105,
+      "stratified": true,
+      "recall_ci95": [
+       0.008,
+       0.181
+      ],
+      "f1_ci95": [
+       0.067,
+       0.17
+      ],
+      "excess_ci95": [
+       0.072,
+       0.131
+      ],
+      "f1_ci90": [
+       0.078,
+       0.163
+      ]
+     },
+     "WS": {
+      "recall": 0.266,
+      "f1": 0.179,
+      "excess": 0.062,
+      "stratified": true,
+      "recall_ci95": [
+       0.223,
+       0.293
+      ],
+      "f1_ci95": [
+       0.146,
+       0.204
+      ],
+      "excess_ci95": [
+       0.047,
+       0.081
+      ],
+      "f1_ci90": [
+       0.151,
+       0.2
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "TreeLite3D",
+      "AMS3D",
+      "FF3D",
+      "SAT",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 684,
+      "recall": 0.807,
+      "chance": 0.55,
+      "excess": 0.257,
+      "excess_ci": [
+       0.222,
+       0.284
+      ]
+     },
+     "AMS3D": {
+      "TP": 650,
+      "recall": 0.767,
+      "chance": 0.538,
+      "excess": 0.229,
+      "excess_ci": [
+       0.195,
+       0.253
+      ]
+     },
+     "FF3D": {
+      "TP": 626,
+      "recall": 0.738,
+      "chance": 0.52,
+      "excess": 0.218,
+      "excess_ci": [
+       0.174,
+       0.256
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 586,
+      "recall": 0.691,
+      "chance": 0.56,
+      "excess": 0.131,
+      "excess_ci": [
+       0.093,
+       0.161
+      ]
+     },
+     "WS": {
+      "TP": 484,
+      "recall": 0.571,
+      "chance": 0.334,
+      "excess": 0.237,
+      "excess_ci": [
+       0.196,
+       0.267
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 213,
+      "recall": 0.559,
+      "chance": 0.476,
+      "excess": 0.083,
+      "excess_ci": [
+       -0.018,
+       0.195
+      ]
+     },
+     "AMS3D": {
+      "TP": 194,
+      "recall": 0.509,
+      "chance": 0.451,
+      "excess": 0.058,
+      "excess_ci": [
+       -0.043,
+       0.193
+      ]
+     },
+     "FF3D": {
+      "TP": 175,
+      "recall": 0.459,
+      "chance": 0.422,
+      "excess": 0.038,
+      "excess_ci": [
+       -0.078,
+       0.126
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 137,
+      "recall": 0.36,
+      "chance": 0.414,
+      "excess": -0.055,
+      "excess_ci": [
+       -0.149,
+       0.055
+      ]
+     },
+     "WS": {
+      "TP": 71,
+      "recall": 0.186,
+      "chance": 0.28,
+      "excess": -0.093,
+      "excess_ci": [
+       -0.176,
+       0.019
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 74,
+      "recall": 0.356,
+      "chance": 0.445,
+      "excess": -0.09,
+      "excess_ci": [
+       -0.158,
+       -0.014
+      ]
+     },
+     "AMS3D": {
+      "TP": 80,
+      "recall": 0.385,
+      "chance": 0.444,
+      "excess": -0.059,
+      "excess_ci": [
+       -0.137,
+       0.0
+      ]
+     },
+     "FF3D": {
+      "TP": 77,
+      "recall": 0.37,
+      "chance": 0.407,
+      "excess": -0.037,
+      "excess_ci": [
+       -0.081,
+       0.004
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 87,
+      "recall": 0.418,
+      "chance": 0.466,
+      "excess": -0.047,
+      "excess_ci": [
+       -0.096,
+       -0.003
+      ]
+     },
+     "WS": {
+      "TP": 34,
+      "recall": 0.163,
+      "chance": 0.275,
+      "excess": -0.112,
+      "excess_ci": [
+       -0.171,
+       -0.054
+      ]
+     }
+    }
+   }
+  },
+  "none@5.0": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 674,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.754,
+      "precision": 0.871,
+      "f1": 0.808,
+      "excess": 0.112,
+      "chance": 0.642,
+      "recall_ci": [
+       0.672,
+       0.807
+      ],
+      "precision_ci": [
+       0.802,
+       0.909
+      ],
+      "f1_ci": [
+       0.748,
+       0.839
+      ],
+      "excess_ci": [
+       0.055,
+       0.177
+      ]
+     },
+     "AMS3D": {
+      "TP": 612,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.685,
+      "precision": 0.887,
+      "f1": 0.773,
+      "excess": 0.096,
+      "chance": 0.589,
+      "recall_ci": [
+       0.606,
+       0.752
+      ],
+      "precision_ci": [
+       0.842,
+       0.929
+      ],
+      "f1_ci": [
+       0.726,
+       0.807
+      ],
+      "excess_ci": [
+       0.058,
+       0.161
+      ]
+     },
+     "FF3D": {
+      "TP": 580,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.649,
+      "precision": 0.911,
+      "f1": 0.758,
+      "excess": 0.088,
+      "chance": 0.561,
+      "recall_ci": [
+       0.553,
+       0.704
+      ],
+      "precision_ci": [
+       0.86,
+       0.937
+      ],
+      "f1_ci": [
+       0.679,
+       0.796
+      ],
+      "excess_ci": [
+       0.037,
+       0.137
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 482,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.539,
+      "precision": 0.813,
+      "f1": 0.648,
+      "excess": 0.023,
+      "chance": 0.516,
+      "recall_ci": [
+       0.447,
+       0.655
+      ],
+      "precision_ci": [
+       0.719,
+       0.905
+      ],
+      "f1_ci": [
+       0.587,
+       0.7
+      ],
+      "excess_ci": [
+       0.004,
+       0.062
+      ]
+     },
+     "WS": {
+      "TP": 399,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.446,
+      "precision": 0.941,
+      "f1": 0.605,
+      "excess": 0.049,
+      "chance": 0.398,
+      "recall_ci": [
+       0.394,
+       0.515
+      ],
+      "precision_ci": [
+       0.848,
+       0.988
+      ],
+      "f1_ci": [
+       0.556,
+       0.657
+      ],
+      "excess_ci": [
+       0.019,
+       0.085
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 345,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.635,
+      "precision": 0.903,
+      "f1": 0.746,
+      "excess": 0.071,
+      "chance": 0.564,
+      "recall_ci": [
+       0.549,
+       0.751
+      ],
+      "precision_ci": [
+       0.859,
+       0.942
+      ],
+      "f1_ci": [
+       0.686,
+       0.812
+      ],
+      "excess_ci": [
+       0.044,
+       0.113
+      ]
+     },
+     "AMS3D": {
+      "TP": 368,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.678,
+      "precision": 0.876,
+      "f1": 0.764,
+      "excess": 0.069,
+      "chance": 0.609,
+      "recall_ci": [
+       0.595,
+       0.779
+      ],
+      "precision_ci": [
+       0.818,
+       0.925
+      ],
+      "f1_ci": [
+       0.715,
+       0.815
+      ],
+      "excess_ci": [
+       0.045,
+       0.104
+      ]
+     },
+     "FF3D": {
+      "TP": 358,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.659,
+      "precision": 0.877,
+      "f1": 0.753,
+      "excess": 0.078,
+      "chance": 0.582,
+      "recall_ci": [
+       0.583,
+       0.776
+      ],
+      "precision_ci": [
+       0.809,
+       0.934
+      ],
+      "f1_ci": [
+       0.71,
+       0.804
+      ],
+      "excess_ci": [
+       0.051,
+       0.116
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 407,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.75,
+      "precision": 0.707,
+      "f1": 0.727,
+      "excess": 0.021,
+      "chance": 0.729,
+      "recall_ci": [
+       0.677,
+       0.821
+      ],
+      "precision_ci": [
+       0.611,
+       0.795
+      ],
+      "f1_ci": [
+       0.679,
+       0.77
+      ],
+      "excess_ci": [
+       -0.002,
+       0.047
+      ]
+     },
+     "WS": {
+      "TP": 205,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.378,
+      "precision": 1.0,
+      "f1": 0.548,
+      "excess": 0.042,
+      "chance": 0.336,
+      "recall_ci": [
+       0.319,
+       0.462
+      ],
+      "precision_ci": [
+       1.0,
+       1.0
+      ],
+      "f1_ci": [
+       0.484,
+       0.632
+      ],
+      "excess_ci": [
+       0.024,
+       0.069
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 1019,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.709,
+      "precision": 0.881,
+      "f1": 0.786,
+      "excess": 0.097,
+      "chance": 0.612,
+      "recall_ci": [
+       0.637,
+       0.766
+      ],
+      "precision_ci": [
+       0.842,
+       0.912
+      ],
+      "f1_ci": [
+       0.737,
+       0.819
+      ],
+      "excess_ci": [
+       0.06,
+       0.138
+      ]
+     },
+     "AMS3D": {
+      "TP": 980,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.682,
+      "precision": 0.883,
+      "f1": 0.77,
+      "excess": 0.085,
+      "chance": 0.597,
+      "recall_ci": [
+       0.626,
+       0.735
+      ],
+      "precision_ci": [
+       0.85,
+       0.914
+      ],
+      "f1_ci": [
+       0.736,
+       0.797
+      ],
+      "excess_ci": [
+       0.06,
+       0.124
+      ]
+     },
+     "FF3D": {
+      "TP": 938,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.653,
+      "precision": 0.898,
+      "f1": 0.756,
+      "excess": 0.084,
+      "chance": 0.569,
+      "recall_ci": [
+       0.592,
+       0.703
+      ],
+      "precision_ci": [
+       0.859,
+       0.927
+      ],
+      "f1_ci": [
+       0.71,
+       0.787
+      ],
+      "excess_ci": [
+       0.055,
+       0.116
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 889,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.619,
+      "precision": 0.76,
+      "f1": 0.682,
+      "excess": 0.022,
+      "chance": 0.596,
+      "recall_ci": [
+       0.559,
+       0.71
+      ],
+      "precision_ci": [
+       0.689,
+       0.82
+      ],
+      "f1_ci": [
+       0.646,
+       0.72
+      ],
+      "excess_ci": [
+       0.007,
+       0.045
+      ]
+     },
+     "WS": {
+      "TP": 604,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.42,
+      "precision": 0.96,
+      "f1": 0.585,
+      "excess": 0.046,
+      "chance": 0.374,
+      "recall_ci": [
+       0.376,
+       0.466
+      ],
+      "precision_ci": [
+       0.905,
+       0.991
+      ],
+      "f1_ci": [
+       0.542,
+       0.623
+      ],
+      "excess_ci": [
+       0.027,
+       0.069
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.069,
+      "f1": 0.035,
+      "excess": 0.017,
+      "stratified": false,
+      "recall_ci95": [
+       0.004,
+       0.098
+      ],
+      "f1_ci95": [
+       -0.018,
+       0.061
+      ],
+      "excess_ci95": [
+       -0.027,
+       0.037
+      ],
+      "f1_ci90": [
+       -0.006,
+       0.058
+      ]
+     },
+     "FF3D": {
+      "recall": 0.105,
+      "f1": 0.05,
+      "excess": 0.025,
+      "stratified": false,
+      "recall_ci95": [
+       0.068,
+       0.164
+      ],
+      "f1_ci95": [
+       0.028,
+       0.086
+      ],
+      "excess_ci95": [
+       0.009,
+       0.046
+      ],
+      "f1_ci90": [
+       0.031,
+       0.079
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.215,
+      "f1": 0.16,
+      "excess": 0.089,
+      "stratified": false,
+      "recall_ci95": [
+       0.098,
+       0.285
+      ],
+      "f1_ci95": [
+       0.089,
+       0.211
+      ],
+      "excess_ci95": [
+       0.045,
+       0.121
+      ],
+      "f1_ci90": [
+       0.102,
+       0.201
+      ]
+     },
+     "WS": {
+      "recall": 0.308,
+      "f1": 0.203,
+      "excess": 0.064,
+      "stratified": false,
+      "recall_ci95": [
+       0.228,
+       0.346
+      ],
+      "f1_ci95": [
+       0.132,
+       0.239
+      ],
+      "excess_ci95": [
+       0.033,
+       0.097
+      ],
+      "f1_ci90": [
+       0.147,
+       0.234
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.042,
+      "f1": -0.018,
+      "excess": 0.002,
+      "stratified": false,
+      "recall_ci95": [
+       -0.107,
+       0.006
+      ],
+      "f1_ci95": [
+       -0.062,
+       0.021
+      ],
+      "excess_ci95": [
+       -0.023,
+       0.029
+      ],
+      "f1_ci90": [
+       -0.056,
+       0.014
+      ]
+     },
+     "FF3D": {
+      "recall": -0.024,
+      "f1": -0.007,
+      "excess": -0.007,
+      "stratified": false,
+      "recall_ci95": [
+       -0.067,
+       0.011
+      ],
+      "f1_ci95": [
+       -0.039,
+       0.024
+      ],
+      "excess_ci95": [
+       -0.025,
+       0.012
+      ],
+      "f1_ci90": [
+       -0.035,
+       0.02
+      ]
+     },
+     "TreeLite3D": {
+      "recall": -0.114,
+      "f1": 0.019,
+      "excess": 0.05,
+      "stratified": false,
+      "recall_ci95": [
+       -0.185,
+       -0.033
+      ],
+      "f1_ci95": [
+       -0.049,
+       0.1
+      ],
+      "excess_ci95": [
+       0.021,
+       0.09
+      ],
+      "f1_ci90": [
+       -0.038,
+       0.087
+      ]
+     },
+     "WS": {
+      "recall": 0.258,
+      "f1": 0.198,
+      "excess": 0.029,
+      "stratified": false,
+      "recall_ci95": [
+       0.207,
+       0.311
+      ],
+      "f1_ci95": [
+       0.151,
+       0.233
+      ],
+      "excess_ci95": [
+       0.013,
+       0.049
+      ],
+      "f1_ci90": [
+       0.159,
+       0.227
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.027,
+      "f1": 0.016,
+      "excess": 0.011,
+      "stratified": true,
+      "recall_ci95": [
+       -0.027,
+       0.061
+      ],
+      "f1_ci95": [
+       -0.022,
+       0.041
+      ],
+      "excess_ci95": [
+       -0.014,
+       0.029
+      ],
+      "f1_ci90": [
+       -0.016,
+       0.038
+      ]
+     },
+     "FF3D": {
+      "recall": 0.056,
+      "f1": 0.03,
+      "excess": 0.013,
+      "stratified": true,
+      "recall_ci95": [
+       0.027,
+       0.081
+      ],
+      "f1_ci95": [
+       0.009,
+       0.048
+      ],
+      "excess_ci95": [
+       -0.001,
+       0.026
+      ],
+      "f1_ci90": [
+       0.013,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.09,
+      "f1": 0.104,
+      "excess": 0.075,
+      "stratified": true,
+      "recall_ci95": [
+       -0.025,
+       0.166
+      ],
+      "f1_ci95": [
+       0.036,
+       0.152
+      ],
+      "excess_ci95": [
+       0.042,
+       0.1
+      ],
+      "f1_ci90": [
+       0.048,
+       0.145
+      ]
+     },
+     "WS": {
+      "recall": 0.289,
+      "f1": 0.201,
+      "excess": 0.051,
+      "stratified": true,
+      "recall_ci95": [
+       0.234,
+       0.325
+      ],
+      "f1_ci95": [
+       0.157,
+       0.229
+      ],
+      "excess_ci95": [
+       0.03,
+       0.071
+      ],
+      "f1_ci90": [
+       0.166,
+       0.225
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "TreeLite3D",
+      "AMS3D",
+      "FF3D",
+      "SAT",
+      "WS"
+     ],
+     "f1": [
+      "AMS3D",
+      "FF3D",
+      "SAT",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "FF3D",
+      "SAT",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 696,
+      "recall": 0.821,
+      "chance": 0.655,
+      "excess": 0.166,
+      "excess_ci": [
+       0.137,
+       0.188
+      ]
+     },
+     "AMS3D": {
+      "TP": 682,
+      "recall": 0.804,
+      "chance": 0.643,
+      "excess": 0.162,
+      "excess_ci": [
+       0.139,
+       0.181
+      ]
+     },
+     "FF3D": {
+      "TP": 656,
+      "recall": 0.774,
+      "chance": 0.621,
+      "excess": 0.152,
+      "excess_ci": [
+       0.121,
+       0.186
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 634,
+      "recall": 0.748,
+      "chance": 0.656,
+      "excess": 0.092,
+      "excess_ci": [
+       0.064,
+       0.114
+      ]
+     },
+     "WS": {
+      "TP": 489,
+      "recall": 0.577,
+      "chance": 0.405,
+      "excess": 0.172,
+      "excess_ci": [
+       0.133,
+       0.2
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 238,
+      "recall": 0.625,
+      "chance": 0.562,
+      "excess": 0.062,
+      "excess_ci": [
+       -0.047,
+       0.167
+      ]
+     },
+     "AMS3D": {
+      "TP": 208,
+      "recall": 0.546,
+      "chance": 0.532,
+      "excess": 0.014,
+      "excess_ci": [
+       -0.097,
+       0.162
+      ]
+     },
+     "FF3D": {
+      "TP": 190,
+      "recall": 0.499,
+      "chance": 0.498,
+      "excess": 0.001,
+      "excess_ci": [
+       -0.107,
+       0.083
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 159,
+      "recall": 0.417,
+      "chance": 0.489,
+      "excess": -0.071,
+      "excess_ci": [
+       -0.164,
+       0.039
+      ]
+     },
+     "WS": {
+      "TP": 76,
+      "recall": 0.199,
+      "chance": 0.332,
+      "excess": -0.133,
+      "excess_ci": [
+       -0.217,
+       -0.02
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 85,
+      "recall": 0.409,
+      "chance": 0.531,
+      "excess": -0.122,
+      "excess_ci": [
+       -0.186,
+       -0.066
+      ]
+     },
+     "AMS3D": {
+      "TP": 90,
+      "recall": 0.433,
+      "chance": 0.527,
+      "excess": -0.094,
+      "excess_ci": [
+       -0.196,
+       -0.02
+      ]
+     },
+     "FF3D": {
+      "TP": 92,
+      "recall": 0.442,
+      "chance": 0.484,
+      "excess": -0.041,
+      "excess_ci": [
+       -0.105,
+       0.01
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 96,
+      "recall": 0.462,
+      "chance": 0.551,
+      "excess": -0.09,
+      "excess_ci": [
+       -0.146,
+       -0.049
+      ]
+     },
+     "WS": {
+      "TP": 39,
+      "recall": 0.188,
+      "chance": 0.326,
+      "excess": -0.139,
+      "excess_ci": [
+       -0.204,
+       -0.075
+      ]
+     }
+    }
+   }
+  },
+  "a@2.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 509,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.569,
+      "precision": 0.658,
+      "f1": 0.61,
+      "excess": 0.412,
+      "chance": 0.157,
+      "recall_ci": [
+       0.43,
+       0.675
+      ],
+      "precision_ci": [
+       0.5,
+       0.752
+      ],
+      "f1_ci": [
+       0.467,
+       0.705
+      ],
+      "excess_ci": [
+       0.302,
+       0.475
+      ]
+     },
+     "AMS3D": {
+      "TP": 463,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.518,
+      "precision": 0.671,
+      "f1": 0.585,
+      "excess": 0.377,
+      "chance": 0.141,
+      "recall_ci": [
+       0.386,
+       0.606
+      ],
+      "precision_ci": [
+       0.496,
+       0.781
+      ],
+      "f1_ci": [
+       0.436,
+       0.668
+      ],
+      "excess_ci": [
+       0.272,
+       0.433
+      ]
+     },
+     "FF3D": {
+      "TP": 425,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.475,
+      "precision": 0.667,
+      "f1": 0.555,
+      "excess": 0.34,
+      "chance": 0.135,
+      "recall_ci": [
+       0.338,
+       0.555
+      ],
+      "precision_ci": [
+       0.507,
+       0.767
+      ],
+      "f1_ci": [
+       0.404,
+       0.638
+      ],
+      "excess_ci": [
+       0.218,
+       0.4
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 292,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.327,
+      "precision": 0.492,
+      "f1": 0.393,
+      "excess": 0.228,
+      "chance": 0.098,
+      "recall_ci": [
+       0.245,
+       0.384
+      ],
+      "precision_ci": [
+       0.339,
+       0.604
+      ],
+      "f1_ci": [
+       0.294,
+       0.436
+      ],
+      "excess_ci": [
+       0.16,
+       0.264
+      ]
+     },
+     "WS": {
+      "TP": 329,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.368,
+      "precision": 0.776,
+      "f1": 0.499,
+      "excess": 0.28,
+      "chance": 0.088,
+      "recall_ci": [
+       0.281,
+       0.445
+      ],
+      "precision_ci": [
+       0.529,
+       0.907
+      ],
+      "f1_ci": [
+       0.367,
+       0.592
+      ],
+      "excess_ci": [
+       0.209,
+       0.325
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 266,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.49,
+      "precision": 0.696,
+      "f1": 0.575,
+      "excess": 0.343,
+      "chance": 0.146,
+      "recall_ci": [
+       0.408,
+       0.601
+      ],
+      "precision_ci": [
+       0.638,
+       0.756
+      ],
+      "f1_ci": [
+       0.507,
+       0.652
+      ],
+      "excess_ci": [
+       0.276,
+       0.434
+      ]
+     },
+     "AMS3D": {
+      "TP": 269,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.495,
+      "precision": 0.64,
+      "f1": 0.559,
+      "excess": 0.331,
+      "chance": 0.164,
+      "recall_ci": [
+       0.408,
+       0.611
+      ],
+      "precision_ci": [
+       0.556,
+       0.73
+      ],
+      "f1_ci": [
+       0.479,
+       0.651
+      ],
+      "excess_ci": [
+       0.252,
+       0.432
+      ]
+     },
+     "FF3D": {
+      "TP": 256,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.471,
+      "precision": 0.627,
+      "f1": 0.538,
+      "excess": 0.333,
+      "chance": 0.138,
+      "recall_ci": [
+       0.396,
+       0.576
+      ],
+      "precision_ci": [
+       0.556,
+       0.693
+      ],
+      "f1_ci": [
+       0.477,
+       0.61
+      ],
+      "excess_ci": [
+       0.263,
+       0.43
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 224,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.413,
+      "precision": 0.389,
+      "f1": 0.4,
+      "excess": 0.229,
+      "chance": 0.183,
+      "recall_ci": [
+       0.36,
+       0.487
+      ],
+      "precision_ci": [
+       0.337,
+       0.447
+      ],
+      "f1_ci": [
+       0.363,
+       0.446
+      ],
+      "excess_ci": [
+       0.176,
+       0.308
+      ]
+     },
+     "WS": {
+      "TP": 187,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.344,
+      "precision": 0.912,
+      "f1": 0.5,
+      "excess": 0.254,
+      "chance": 0.09,
+      "recall_ci": [
+       0.289,
+       0.424
+      ],
+      "precision_ci": [
+       0.861,
+       0.956
+      ],
+      "f1_ci": [
+       0.438,
+       0.581
+      ],
+      "excess_ci": [
+       0.211,
+       0.313
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 775,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.539,
+      "precision": 0.67,
+      "f1": 0.598,
+      "excess": 0.386,
+      "chance": 0.153,
+      "recall_ci": [
+       0.446,
+       0.611
+      ],
+      "precision_ci": [
+       0.579,
+       0.737
+      ],
+      "f1_ci": [
+       0.509,
+       0.661
+      ],
+      "excess_ci": [
+       0.311,
+       0.44
+      ]
+     },
+     "AMS3D": {
+      "TP": 732,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.509,
+      "precision": 0.659,
+      "f1": 0.575,
+      "excess": 0.36,
+      "chance": 0.15,
+      "recall_ci": [
+       0.427,
+       0.576
+      ],
+      "precision_ci": [
+       0.556,
+       0.733
+      ],
+      "f1_ci": [
+       0.487,
+       0.638
+      ],
+      "excess_ci": [
+       0.288,
+       0.413
+      ]
+     },
+     "FF3D": {
+      "TP": 681,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.474,
+      "precision": 0.652,
+      "f1": 0.549,
+      "excess": 0.338,
+      "chance": 0.136,
+      "recall_ci": [
+       0.391,
+       0.536
+      ],
+      "precision_ci": [
+       0.565,
+       0.713
+      ],
+      "f1_ci": [
+       0.466,
+       0.606
+      ],
+      "excess_ci": [
+       0.265,
+       0.391
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 516,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.359,
+      "precision": 0.441,
+      "f1": 0.396,
+      "excess": 0.229,
+      "chance": 0.13,
+      "recall_ci": [
+       0.315,
+       0.404
+      ],
+      "precision_ci": [
+       0.362,
+       0.505
+      ],
+      "f1_ci": [
+       0.345,
+       0.429
+      ],
+      "excess_ci": [
+       0.185,
+       0.265
+      ]
+     },
+     "WS": {
+      "TP": 516,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.359,
+      "precision": 0.82,
+      "f1": 0.5,
+      "excess": 0.27,
+      "chance": 0.089,
+      "recall_ci": [
+       0.302,
+       0.41
+      ],
+      "precision_ci": [
+       0.663,
+       0.913
+      ],
+      "f1_ci": [
+       0.422,
+       0.561
+      ],
+      "excess_ci": [
+       0.224,
+       0.306
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.051,
+      "f1": 0.026,
+      "excess": 0.035,
+      "stratified": false,
+      "recall_ci95": [
+       0.036,
+       0.071
+      ],
+      "f1_ci95": [
+       0.018,
+       0.044
+      ],
+      "excess_ci95": [
+       0.025,
+       0.048
+      ],
+      "f1_ci90": [
+       0.018,
+       0.041
+      ]
+     },
+     "FF3D": {
+      "recall": 0.094,
+      "f1": 0.055,
+      "excess": 0.072,
+      "stratified": false,
+      "recall_ci95": [
+       0.07,
+       0.141
+      ],
+      "f1_ci95": [
+       0.044,
+       0.08
+      ],
+      "excess_ci95": [
+       0.059,
+       0.096
+      ],
+      "f1_ci90": [
+       0.045,
+       0.076
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.243,
+      "f1": 0.218,
+      "excess": 0.184,
+      "stratified": false,
+      "recall_ci95": [
+       0.169,
+       0.323
+      ],
+      "f1_ci95": [
+       0.159,
+       0.289
+      ],
+      "excess_ci95": [
+       0.133,
+       0.225
+      ],
+      "f1_ci90": [
+       0.171,
+       0.276
+      ]
+     },
+     "WS": {
+      "recall": 0.201,
+      "f1": 0.111,
+      "excess": 0.132,
+      "stratified": false,
+      "recall_ci95": [
+       0.144,
+       0.237
+      ],
+      "f1_ci95": [
+       0.086,
+       0.135
+      ],
+      "excess_ci95": [
+       0.088,
+       0.152
+      ],
+      "f1_ci90": [
+       0.093,
+       0.13
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.006,
+      "f1": 0.016,
+      "excess": 0.012,
+      "stratified": false,
+      "recall_ci95": [
+       -0.057,
+       0.034
+      ],
+      "f1_ci95": [
+       -0.026,
+       0.053
+      ],
+      "excess_ci95": [
+       -0.028,
+       0.047
+      ],
+      "f1_ci90": [
+       -0.02,
+       0.047
+      ]
+     },
+     "FF3D": {
+      "recall": 0.018,
+      "f1": 0.037,
+      "excess": 0.01,
+      "stratified": false,
+      "recall_ci95": [
+       -0.011,
+       0.046
+      ],
+      "f1_ci95": [
+       0.007,
+       0.072
+      ],
+      "excess_ci95": [
+       -0.015,
+       0.031
+      ],
+      "f1_ci90": [
+       0.012,
+       0.066
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.077,
+      "f1": 0.175,
+      "excess": 0.114,
+      "stratified": false,
+      "recall_ci95": [
+       0.024,
+       0.139
+      ],
+      "f1_ci95": [
+       0.126,
+       0.233
+      ],
+      "excess_ci95": [
+       0.077,
+       0.152
+      ],
+      "f1_ci90": [
+       0.134,
+       0.223
+      ]
+     },
+     "WS": {
+      "recall": 0.145,
+      "f1": 0.075,
+      "excess": 0.089,
+      "stratified": false,
+      "recall_ci95": [
+       0.108,
+       0.189
+      ],
+      "f1_ci95": [
+       0.042,
+       0.102
+      ],
+      "excess_ci95": [
+       0.056,
+       0.131
+      ],
+      "f1_ci90": [
+       0.048,
+       0.097
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.03,
+      "f1": 0.023,
+      "excess": 0.026,
+      "stratified": true,
+      "recall_ci95": [
+       0.006,
+       0.048
+      ],
+      "f1_ci95": [
+       0.006,
+       0.042
+      ],
+      "excess_ci95": [
+       0.01,
+       0.042
+      ],
+      "f1_ci90": [
+       0.009,
+       0.039
+      ]
+     },
+     "FF3D": {
+      "recall": 0.065,
+      "f1": 0.049,
+      "excess": 0.048,
+      "stratified": true,
+      "recall_ci95": [
+       0.046,
+       0.086
+      ],
+      "f1_ci95": [
+       0.035,
+       0.069
+      ],
+      "excess_ci95": [
+       0.035,
+       0.059
+      ],
+      "f1_ci90": [
+       0.037,
+       0.064
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.18,
+      "f1": 0.202,
+      "excess": 0.157,
+      "stratified": true,
+      "recall_ci95": [
+       0.117,
+       0.23
+      ],
+      "f1_ci95": [
+       0.158,
+       0.246
+      ],
+      "excess_ci95": [
+       0.12,
+       0.186
+      ],
+      "f1_ci90": [
+       0.166,
+       0.238
+      ]
+     },
+     "WS": {
+      "recall": 0.18,
+      "f1": 0.098,
+      "excess": 0.116,
+      "stratified": true,
+      "recall_ci95": [
+       0.139,
+       0.208
+      ],
+      "f1_ci95": [
+       0.078,
+       0.114
+      ],
+      "excess_ci95": [
+       0.083,
+       0.138
+      ],
+      "f1_ci90": [
+       0.081,
+       0.111
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 613,
+      "recall": 0.723,
+      "chance": 0.183,
+      "excess": 0.54,
+      "excess_ci": [
+       0.468,
+       0.589
+      ]
+     },
+     "AMS3D": {
+      "TP": 606,
+      "recall": 0.715,
+      "chance": 0.182,
+      "excess": 0.532,
+      "excess_ci": [
+       0.449,
+       0.587
+      ]
+     },
+     "FF3D": {
+      "TP": 522,
+      "recall": 0.616,
+      "chance": 0.148,
+      "excess": 0.467,
+      "excess_ci": [
+       0.394,
+       0.517
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 462,
+      "recall": 0.545,
+      "chance": 0.177,
+      "excess": 0.368,
+      "excess_ci": [
+       0.303,
+       0.414
+      ]
+     },
+     "WS": {
+      "TP": 463,
+      "recall": 0.546,
+      "chance": 0.126,
+      "excess": 0.42,
+      "excess_ci": [
+       0.367,
+       0.458
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 139,
+      "recall": 0.365,
+      "chance": 0.133,
+      "excess": 0.232,
+      "excess_ci": [
+       0.138,
+       0.302
+      ]
+     },
+     "AMS3D": {
+      "TP": 120,
+      "recall": 0.315,
+      "chance": 0.122,
+      "excess": 0.193,
+      "excess_ci": [
+       0.095,
+       0.286
+      ]
+     },
+     "FF3D": {
+      "TP": 126,
+      "recall": 0.331,
+      "chance": 0.127,
+      "excess": 0.203,
+      "excess_ci": [
+       0.111,
+       0.254
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 47,
+      "recall": 0.123,
+      "chance": 0.07,
+      "excess": 0.054,
+      "excess_ci": [
+       0.01,
+       0.109
+      ]
+     },
+     "WS": {
+      "TP": 47,
+      "recall": 0.123,
+      "chance": 0.045,
+      "excess": 0.078,
+      "excess_ci": [
+       0.018,
+       0.147
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 23,
+      "recall": 0.111,
+      "chance": 0.068,
+      "excess": 0.043,
+      "excess_ci": [
+       -0.003,
+       0.116
+      ]
+     },
+     "AMS3D": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.066,
+      "excess": -0.037,
+      "excess_ci": [
+       -0.052,
+       -0.018
+      ]
+     },
+     "FF3D": {
+      "TP": 33,
+      "recall": 0.159,
+      "chance": 0.103,
+      "excess": 0.056,
+      "excess_ci": [
+       0.012,
+       0.105
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 7,
+      "recall": 0.034,
+      "chance": 0.051,
+      "excess": -0.017,
+      "excess_ci": [
+       -0.041,
+       0.003
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.016,
+      "excess": 0.013,
+      "excess_ci": [
+       -0.008,
+       0.058
+      ]
+     }
+    }
+   }
+  },
+  "a@3.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 533,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.596,
+      "precision": 0.689,
+      "f1": 0.639,
+      "excess": 0.351,
+      "chance": 0.245,
+      "recall_ci": [
+       0.447,
+       0.695
+      ],
+      "precision_ci": [
+       0.519,
+       0.78
+      ],
+      "f1_ci": [
+       0.486,
+       0.727
+      ],
+      "excess_ci": [
+       0.248,
+       0.403
+      ]
+     },
+     "AMS3D": {
+      "TP": 485,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.543,
+      "precision": 0.703,
+      "f1": 0.612,
+      "excess": 0.322,
+      "chance": 0.221,
+      "recall_ci": [
+       0.411,
+       0.629
+      ],
+      "precision_ci": [
+       0.523,
+       0.812
+      ],
+      "f1_ci": [
+       0.464,
+       0.694
+      ],
+      "excess_ci": [
+       0.225,
+       0.369
+      ]
+     },
+     "FF3D": {
+      "TP": 458,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.512,
+      "precision": 0.719,
+      "f1": 0.598,
+      "excess": 0.299,
+      "chance": 0.214,
+      "recall_ci": [
+       0.364,
+       0.588
+      ],
+      "precision_ci": [
+       0.558,
+       0.815
+      ],
+      "f1_ci": [
+       0.439,
+       0.672
+      ],
+      "excess_ci": [
+       0.182,
+       0.351
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 316,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.353,
+      "precision": 0.533,
+      "f1": 0.425,
+      "excess": 0.196,
+      "chance": 0.157,
+      "recall_ci": [
+       0.277,
+       0.426
+      ],
+      "precision_ci": [
+       0.391,
+       0.654
+      ],
+      "f1_ci": [
+       0.342,
+       0.472
+      ],
+      "excess_ci": [
+       0.146,
+       0.223
+      ]
+     },
+     "WS": {
+      "TP": 337,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.377,
+      "precision": 0.795,
+      "f1": 0.511,
+      "excess": 0.239,
+      "chance": 0.138,
+      "recall_ci": [
+       0.292,
+       0.449
+      ],
+      "precision_ci": [
+       0.554,
+       0.917
+      ],
+      "f1_ci": [
+       0.386,
+       0.594
+      ],
+      "excess_ci": [
+       0.178,
+       0.271
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 283,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.521,
+      "precision": 0.741,
+      "f1": 0.612,
+      "excess": 0.298,
+      "chance": 0.223,
+      "recall_ci": [
+       0.442,
+       0.628
+      ],
+      "precision_ci": [
+       0.683,
+       0.8
+      ],
+      "f1_ci": [
+       0.551,
+       0.681
+      ],
+      "excess_ci": [
+       0.237,
+       0.378
+      ]
+     },
+     "AMS3D": {
+      "TP": 287,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.529,
+      "precision": 0.683,
+      "f1": 0.596,
+      "excess": 0.281,
+      "chance": 0.248,
+      "recall_ci": [
+       0.451,
+       0.63
+      ],
+      "precision_ci": [
+       0.601,
+       0.765
+      ],
+      "f1_ci": [
+       0.53,
+       0.677
+      ],
+      "excess_ci": [
+       0.217,
+       0.365
+      ]
+     },
+     "FF3D": {
+      "TP": 269,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.495,
+      "precision": 0.659,
+      "f1": 0.566,
+      "excess": 0.284,
+      "chance": 0.212,
+      "recall_ci": [
+       0.423,
+       0.595
+      ],
+      "precision_ci": [
+       0.58,
+       0.728
+      ],
+      "f1_ci": [
+       0.506,
+       0.634
+      ],
+      "excess_ci": [
+       0.22,
+       0.373
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 248,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.457,
+      "precision": 0.431,
+      "f1": 0.443,
+      "excess": 0.183,
+      "chance": 0.274,
+      "recall_ci": [
+       0.406,
+       0.524
+      ],
+      "precision_ci": [
+       0.369,
+       0.498
+      ],
+      "f1_ci": [
+       0.403,
+       0.488
+      ],
+      "excess_ci": [
+       0.128,
+       0.254
+      ]
+     },
+     "WS": {
+      "TP": 190,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.35,
+      "precision": 0.927,
+      "f1": 0.508,
+      "excess": 0.214,
+      "chance": 0.136,
+      "recall_ci": [
+       0.297,
+       0.425
+      ],
+      "precision_ci": [
+       0.871,
+       0.97
+      ],
+      "f1_ci": [
+       0.448,
+       0.584
+      ],
+      "excess_ci": [
+       0.177,
+       0.263
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 816,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.568,
+      "precision": 0.706,
+      "f1": 0.629,
+      "excess": 0.331,
+      "chance": 0.237,
+      "recall_ci": [
+       0.47,
+       0.638
+      ],
+      "precision_ci": [
+       0.613,
+       0.771
+      ],
+      "f1_ci": [
+       0.536,
+       0.69
+      ],
+      "excess_ci": [
+       0.262,
+       0.38
+      ]
+     },
+     "AMS3D": {
+      "TP": 772,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.537,
+      "precision": 0.695,
+      "f1": 0.606,
+      "excess": 0.306,
+      "chance": 0.231,
+      "recall_ci": [
+       0.458,
+       0.601
+      ],
+      "precision_ci": [
+       0.591,
+       0.768
+      ],
+      "f1_ci": [
+       0.523,
+       0.665
+      ],
+      "excess_ci": [
+       0.245,
+       0.354
+      ]
+     },
+     "FF3D": {
+      "TP": 727,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.506,
+      "precision": 0.696,
+      "f1": 0.586,
+      "excess": 0.293,
+      "chance": 0.213,
+      "recall_ci": [
+       0.42,
+       0.565
+      ],
+      "precision_ci": [
+       0.603,
+       0.756
+      ],
+      "f1_ci": [
+       0.498,
+       0.64
+      ],
+      "excess_ci": [
+       0.224,
+       0.341
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 564,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.392,
+      "precision": 0.482,
+      "f1": 0.433,
+      "excess": 0.191,
+      "chance": 0.201,
+      "recall_ci": [
+       0.352,
+       0.445
+      ],
+      "precision_ci": [
+       0.406,
+       0.548
+      ],
+      "f1_ci": [
+       0.386,
+       0.467
+      ],
+      "excess_ci": [
+       0.153,
+       0.222
+      ]
+     },
+     "WS": {
+      "TP": 527,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.367,
+      "precision": 0.838,
+      "f1": 0.51,
+      "excess": 0.229,
+      "chance": 0.137,
+      "recall_ci": [
+       0.313,
+       0.414
+      ],
+      "precision_ci": [
+       0.688,
+       0.924
+      ],
+      "f1_ci": [
+       0.435,
+       0.567
+      ],
+      "excess_ci": [
+       0.192,
+       0.258
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.054,
+      "f1": 0.027,
+      "excess": 0.029,
+      "stratified": false,
+      "recall_ci95": [
+       0.033,
+       0.07
+      ],
+      "f1_ci95": [
+       0.009,
+       0.044
+      ],
+      "excess_ci95": [
+       0.011,
+       0.041
+      ],
+      "f1_ci90": [
+       0.012,
+       0.04
+      ]
+     },
+     "FF3D": {
+      "recall": 0.084,
+      "f1": 0.041,
+      "excess": 0.053,
+      "stratified": false,
+      "recall_ci95": [
+       0.048,
+       0.136
+      ],
+      "f1_ci95": [
+       0.019,
+       0.07
+      ],
+      "excess_ci95": [
+       0.034,
+       0.078
+      ],
+      "f1_ci90": [
+       0.023,
+       0.064
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.243,
+      "f1": 0.214,
+      "excess": 0.155,
+      "stratified": false,
+      "recall_ci95": [
+       0.147,
+       0.312
+      ],
+      "f1_ci95": [
+       0.138,
+       0.267
+      ],
+      "excess_ci95": [
+       0.094,
+       0.186
+      ],
+      "f1_ci90": [
+       0.154,
+       0.257
+      ]
+     },
+     "WS": {
+      "recall": 0.219,
+      "f1": 0.128,
+      "excess": 0.113,
+      "stratified": false,
+      "recall_ci95": [
+       0.148,
+       0.257
+      ],
+      "f1_ci95": [
+       0.086,
+       0.154
+      ],
+      "excess_ci95": [
+       0.064,
+       0.134
+      ],
+      "f1_ci90": [
+       0.097,
+       0.149
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.007,
+      "f1": 0.016,
+      "excess": 0.017,
+      "stratified": false,
+      "recall_ci95": [
+       -0.045,
+       0.03
+      ],
+      "f1_ci95": [
+       -0.018,
+       0.054
+      ],
+      "excess_ci95": [
+       -0.013,
+       0.052
+      ],
+      "f1_ci90": [
+       -0.013,
+       0.046
+      ]
+     },
+     "FF3D": {
+      "recall": 0.026,
+      "f1": 0.046,
+      "excess": 0.014,
+      "stratified": false,
+      "recall_ci95": [
+       -0.002,
+       0.059
+      ],
+      "f1_ci95": [
+       0.011,
+       0.093
+      ],
+      "excess_ci95": [
+       -0.013,
+       0.045
+      ],
+      "f1_ci90": [
+       0.016,
+       0.083
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.064,
+      "f1": 0.169,
+      "excess": 0.116,
+      "stratified": false,
+      "recall_ci95": [
+       0.022,
+       0.123
+      ],
+      "f1_ci95": [
+       0.128,
+       0.226
+      ],
+      "excess_ci95": [
+       0.096,
+       0.141
+      ],
+      "f1_ci90": [
+       0.133,
+       0.215
+      ]
+     },
+     "WS": {
+      "recall": 0.171,
+      "f1": 0.104,
+      "excess": 0.084,
+      "stratified": false,
+      "recall_ci95": [
+       0.133,
+       0.217
+      ],
+      "f1_ci95": [
+       0.072,
+       0.134
+      ],
+      "excess_ci95": [
+       0.049,
+       0.127
+      ],
+      "f1_ci90": [
+       0.078,
+       0.128
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.031,
+      "f1": 0.023,
+      "excess": 0.025,
+      "stratified": true,
+      "recall_ci95": [
+       0.005,
+       0.049
+      ],
+      "f1_ci95": [
+       0.005,
+       0.04
+      ],
+      "excess_ci95": [
+       0.008,
+       0.04
+      ],
+      "f1_ci90": [
+       0.008,
+       0.037
+      ]
+     },
+     "FF3D": {
+      "recall": 0.062,
+      "f1": 0.044,
+      "excess": 0.038,
+      "stratified": true,
+      "recall_ci95": [
+       0.036,
+       0.087
+      ],
+      "f1_ci95": [
+       0.023,
+       0.067
+      ],
+      "excess_ci95": [
+       0.021,
+       0.053
+      ],
+      "f1_ci90": [
+       0.027,
+       0.063
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.175,
+      "f1": 0.197,
+      "excess": 0.14,
+      "stratified": true,
+      "recall_ci95": [
+       0.099,
+       0.229
+      ],
+      "f1_ci95": [
+       0.142,
+       0.238
+      ],
+      "excess_ci95": [
+       0.102,
+       0.164
+      ],
+      "f1_ci90": [
+       0.153,
+       0.231
+      ]
+     },
+     "WS": {
+      "recall": 0.201,
+      "f1": 0.119,
+      "excess": 0.102,
+      "stratified": true,
+      "recall_ci95": [
+       0.153,
+       0.232
+      ],
+      "f1_ci95": [
+       0.093,
+       0.138
+      ],
+      "excess_ci95": [
+       0.069,
+       0.124
+      ],
+      "f1_ci90": [
+       0.098,
+       0.135
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 638,
+      "recall": 0.752,
+      "chance": 0.287,
+      "excess": 0.465,
+      "excess_ci": [
+       0.394,
+       0.514
+      ]
+     },
+     "AMS3D": {
+      "TP": 634,
+      "recall": 0.748,
+      "chance": 0.285,
+      "excess": 0.463,
+      "excess_ci": [
+       0.381,
+       0.52
+      ]
+     },
+     "FF3D": {
+      "TP": 544,
+      "recall": 0.642,
+      "chance": 0.234,
+      "excess": 0.407,
+      "excess_ci": [
+       0.335,
+       0.456
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 502,
+      "recall": 0.592,
+      "chance": 0.275,
+      "excess": 0.317,
+      "excess_ci": [
+       0.261,
+       0.357
+      ]
+     },
+     "WS": {
+      "TP": 473,
+      "recall": 0.558,
+      "chance": 0.198,
+      "excess": 0.36,
+      "excess_ci": [
+       0.309,
+       0.397
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 149,
+      "recall": 0.391,
+      "chance": 0.195,
+      "excess": 0.197,
+      "excess_ci": [
+       0.105,
+       0.258
+      ]
+     },
+     "AMS3D": {
+      "TP": 129,
+      "recall": 0.339,
+      "chance": 0.179,
+      "excess": 0.16,
+      "excess_ci": [
+       0.083,
+       0.245
+      ]
+     },
+     "FF3D": {
+      "TP": 142,
+      "recall": 0.373,
+      "chance": 0.191,
+      "excess": 0.181,
+      "excess_ci": [
+       0.091,
+       0.227
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 54,
+      "recall": 0.142,
+      "chance": 0.103,
+      "excess": 0.039,
+      "excess_ci": [
+       -0.006,
+       0.095
+      ]
+     },
+     "WS": {
+      "TP": 48,
+      "recall": 0.126,
+      "chance": 0.063,
+      "excess": 0.063,
+      "excess_ci": [
+       0.014,
+       0.115
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 29,
+      "recall": 0.139,
+      "chance": 0.109,
+      "excess": 0.03,
+      "excess_ci": [
+       -0.017,
+       0.107
+      ]
+     },
+     "AMS3D": {
+      "TP": 9,
+      "recall": 0.043,
+      "chance": 0.105,
+      "excess": -0.062,
+      "excess_ci": [
+       -0.083,
+       -0.038
+      ]
+     },
+     "FF3D": {
+      "TP": 41,
+      "recall": 0.197,
+      "chance": 0.166,
+      "excess": 0.031,
+      "excess_ci": [
+       -0.012,
+       0.085
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 8,
+      "recall": 0.038,
+      "chance": 0.08,
+      "excess": -0.042,
+      "excess_ci": [
+       -0.078,
+       -0.021
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.025,
+      "excess": 0.003,
+      "excess_ci": [
+       -0.014,
+       0.034
+      ]
+     }
+    }
+   }
+  },
+  "a@5.0": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 558,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.624,
+      "precision": 0.721,
+      "f1": 0.669,
+      "excess": 0.265,
+      "chance": 0.359,
+      "recall_ci": [
+       0.468,
+       0.726
+      ],
+      "precision_ci": [
+       0.553,
+       0.815
+      ],
+      "f1_ci": [
+       0.512,
+       0.758
+      ],
+      "excess_ci": [
+       0.177,
+       0.306
+      ]
+     },
+     "AMS3D": {
+      "TP": 509,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.569,
+      "precision": 0.738,
+      "f1": 0.643,
+      "excess": 0.247,
+      "chance": 0.322,
+      "recall_ci": [
+       0.449,
+       0.659
+      ],
+      "precision_ci": [
+       0.574,
+       0.844
+      ],
+      "f1_ci": [
+       0.511,
+       0.725
+      ],
+      "excess_ci": [
+       0.178,
+       0.281
+      ]
+     },
+     "FF3D": {
+      "TP": 489,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.547,
+      "precision": 0.768,
+      "f1": 0.639,
+      "excess": 0.228,
+      "chance": 0.319,
+      "recall_ci": [
+       0.411,
+       0.617
+      ],
+      "precision_ci": [
+       0.63,
+       0.845
+      ],
+      "f1_ci": [
+       0.496,
+       0.703
+      ],
+      "excess_ci": [
+       0.136,
+       0.269
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 344,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.385,
+      "precision": 0.58,
+      "f1": 0.463,
+      "excess": 0.15,
+      "chance": 0.235,
+      "recall_ci": [
+       0.315,
+       0.465
+      ],
+      "precision_ci": [
+       0.443,
+       0.7
+      ],
+      "f1_ci": [
+       0.385,
+       0.513
+      ],
+      "excess_ci": [
+       0.12,
+       0.165
+      ]
+     },
+     "WS": {
+      "TP": 341,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.381,
+      "precision": 0.804,
+      "f1": 0.517,
+      "excess": 0.177,
+      "chance": 0.204,
+      "recall_ci": [
+       0.306,
+       0.452
+      ],
+      "precision_ci": [
+       0.578,
+       0.922
+      ],
+      "f1_ci": [
+       0.402,
+       0.601
+      ],
+      "excess_ci": [
+       0.132,
+       0.198
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 298,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.549,
+      "precision": 0.78,
+      "f1": 0.644,
+      "excess": 0.234,
+      "chance": 0.315,
+      "recall_ci": [
+       0.472,
+       0.651
+      ],
+      "precision_ci": [
+       0.722,
+       0.836
+      ],
+      "f1_ci": [
+       0.589,
+       0.708
+      ],
+      "excess_ci": [
+       0.185,
+       0.295
+      ]
+     },
+     "AMS3D": {
+      "TP": 304,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.56,
+      "precision": 0.724,
+      "f1": 0.631,
+      "excess": 0.213,
+      "chance": 0.347,
+      "recall_ci": [
+       0.487,
+       0.655
+      ],
+      "precision_ci": [
+       0.648,
+       0.797
+      ],
+      "f1_ci": [
+       0.575,
+       0.698
+      ],
+      "excess_ci": [
+       0.159,
+       0.283
+      ]
+     },
+     "FF3D": {
+      "TP": 280,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.516,
+      "precision": 0.686,
+      "f1": 0.589,
+      "excess": 0.215,
+      "chance": 0.3,
+      "recall_ci": [
+       0.455,
+       0.603
+      ],
+      "precision_ci": [
+       0.594,
+       0.761
+      ],
+      "f1_ci": [
+       0.538,
+       0.643
+      ],
+      "excess_ci": [
+       0.165,
+       0.285
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 279,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.514,
+      "precision": 0.484,
+      "f1": 0.499,
+      "excess": 0.132,
+      "chance": 0.382,
+      "recall_ci": [
+       0.457,
+       0.581
+      ],
+      "precision_ci": [
+       0.405,
+       0.572
+      ],
+      "f1_ci": [
+       0.447,
+       0.558
+      ],
+      "excess_ci": [
+       0.078,
+       0.194
+      ]
+     },
+     "WS": {
+      "TP": 191,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.352,
+      "precision": 0.932,
+      "f1": 0.511,
+      "excess": 0.16,
+      "chance": 0.192,
+      "recall_ci": [
+       0.3,
+       0.426
+      ],
+      "precision_ci": [
+       0.875,
+       0.973
+      ],
+      "f1_ci": [
+       0.453,
+       0.584
+      ],
+      "excess_ci": [
+       0.131,
+       0.199
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 856,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.596,
+      "precision": 0.74,
+      "f1": 0.66,
+      "excess": 0.253,
+      "chance": 0.342,
+      "recall_ci": [
+       0.498,
+       0.666
+      ],
+      "precision_ci": [
+       0.644,
+       0.809
+      ],
+      "f1_ci": [
+       0.566,
+       0.721
+      ],
+      "excess_ci": [
+       0.198,
+       0.291
+      ]
+     },
+     "AMS3D": {
+      "TP": 813,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.566,
+      "precision": 0.732,
+      "f1": 0.638,
+      "excess": 0.234,
+      "chance": 0.332,
+      "recall_ci": [
+       0.493,
+       0.629
+      ],
+      "precision_ci": [
+       0.637,
+       0.802
+      ],
+      "f1_ci": [
+       0.563,
+       0.693
+      ],
+      "excess_ci": [
+       0.187,
+       0.27
+      ]
+     },
+     "FF3D": {
+      "TP": 769,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.535,
+      "precision": 0.736,
+      "f1": 0.62,
+      "excess": 0.224,
+      "chance": 0.312,
+      "recall_ci": [
+       0.455,
+       0.59
+      ],
+      "precision_ci": [
+       0.651,
+       0.789
+      ],
+      "f1_ci": [
+       0.54,
+       0.668
+      ],
+      "excess_ci": [
+       0.17,
+       0.262
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 623,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.434,
+      "precision": 0.533,
+      "f1": 0.478,
+      "excess": 0.143,
+      "chance": 0.291,
+      "recall_ci": [
+       0.391,
+       0.495
+      ],
+      "precision_ci": [
+       0.455,
+       0.604
+      ],
+      "f1_ci": [
+       0.432,
+       0.519
+      ],
+      "excess_ci": [
+       0.111,
+       0.167
+      ]
+     },
+     "WS": {
+      "TP": 532,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.37,
+      "precision": 0.846,
+      "f1": 0.515,
+      "excess": 0.17,
+      "chance": 0.2,
+      "recall_ci": [
+       0.318,
+       0.417
+      ],
+      "precision_ci": [
+       0.703,
+       0.928
+      ],
+      "f1_ci": [
+       0.444,
+       0.571
+      ],
+      "excess_ci": [
+       0.142,
+       0.192
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.055,
+      "f1": 0.026,
+      "excess": 0.018,
+      "stratified": false,
+      "recall_ci95": [
+       0.018,
+       0.074
+      ],
+      "f1_ci95": [
+       0.0,
+       0.043
+      ],
+      "excess_ci95": [
+       -0.004,
+       0.031
+      ],
+      "f1_ci90": [
+       0.007,
+       0.04
+      ]
+     },
+     "FF3D": {
+      "recall": 0.077,
+      "f1": 0.03,
+      "excess": 0.037,
+      "stratified": false,
+      "recall_ci95": [
+       0.038,
+       0.137
+      ],
+      "f1_ci95": [
+       0.001,
+       0.071
+      ],
+      "excess_ci95": [
+       0.025,
+       0.06
+      ],
+      "f1_ci90": [
+       0.006,
+       0.062
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.239,
+      "f1": 0.206,
+      "excess": 0.116,
+      "stratified": false,
+      "recall_ci95": [
+       0.126,
+       0.314
+      ],
+      "f1_ci95": [
+       0.117,
+       0.263
+      ],
+      "excess_ci95": [
+       0.054,
+       0.147
+      ],
+      "f1_ci90": [
+       0.134,
+       0.253
+      ]
+     },
+     "WS": {
+      "recall": 0.243,
+      "f1": 0.152,
+      "excess": 0.088,
+      "stratified": false,
+      "recall_ci95": [
+       0.162,
+       0.285
+      ],
+      "f1_ci95": [
+       0.097,
+       0.185
+      ],
+      "excess_ci95": [
+       0.04,
+       0.111
+      ],
+      "f1_ci90": [
+       0.109,
+       0.177
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.011,
+      "f1": 0.013,
+      "excess": 0.021,
+      "stratified": false,
+      "recall_ci95": [
+       -0.057,
+       0.03
+      ],
+      "f1_ci95": [
+       -0.021,
+       0.05
+      ],
+      "excess_ci95": [
+       -0.007,
+       0.053
+      ],
+      "f1_ci90": [
+       -0.017,
+       0.042
+      ]
+     },
+     "FF3D": {
+      "recall": 0.033,
+      "f1": 0.055,
+      "excess": 0.019,
+      "stratified": false,
+      "recall_ci95": [
+       0.005,
+       0.068
+      ],
+      "f1_ci95": [
+       0.02,
+       0.1
+      ],
+      "excess_ci95": [
+       -0.005,
+       0.047
+      ],
+      "f1_ci90": [
+       0.025,
+       0.091
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.035,
+      "f1": 0.146,
+      "excess": 0.103,
+      "stratified": false,
+      "recall_ci95": [
+       -0.008,
+       0.094
+      ],
+      "f1_ci95": [
+       0.098,
+       0.207
+      ],
+      "excess_ci95": [
+       0.083,
+       0.122
+      ],
+      "f1_ci90": [
+       0.105,
+       0.196
+      ]
+     },
+     "WS": {
+      "recall": 0.197,
+      "f1": 0.134,
+      "excess": 0.075,
+      "stratified": false,
+      "recall_ci95": [
+       0.156,
+       0.244
+      ],
+      "f1_ci95": [
+       0.097,
+       0.165
+      ],
+      "excess_ci95": [
+       0.044,
+       0.113
+      ],
+      "f1_ci90": [
+       0.103,
+       0.16
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.03,
+      "f1": 0.022,
+      "excess": 0.019,
+      "stratified": true,
+      "recall_ci95": [
+       -0.005,
+       0.052
+      ],
+      "f1_ci95": [
+       -0.001,
+       0.039
+      ],
+      "excess_ci95": [
+       0.002,
+       0.034
+      ],
+      "f1_ci90": [
+       0.003,
+       0.036
+      ]
+     },
+     "FF3D": {
+      "recall": 0.061,
+      "f1": 0.041,
+      "excess": 0.03,
+      "stratified": true,
+      "recall_ci95": [
+       0.033,
+       0.092
+      ],
+      "f1_ci95": [
+       0.017,
+       0.071
+      ],
+      "excess_ci95": [
+       0.018,
+       0.045
+      ],
+      "f1_ci90": [
+       0.02,
+       0.066
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.162,
+      "f1": 0.182,
+      "excess": 0.111,
+      "stratified": true,
+      "recall_ci95": [
+       0.074,
+       0.223
+      ],
+      "f1_ci95": [
+       0.119,
+       0.229
+      ],
+      "excess_ci95": [
+       0.074,
+       0.133
+      ],
+      "f1_ci90": [
+       0.13,
+       0.221
+      ]
+     },
+     "WS": {
+      "recall": 0.225,
+      "f1": 0.145,
+      "excess": 0.083,
+      "stratified": true,
+      "recall_ci95": [
+       0.171,
+       0.26
+      ],
+      "f1_ci95": [
+       0.111,
+       0.168
+      ],
+      "excess_ci95": [
+       0.053,
+       0.104
+      ],
+      "f1_ci90": [
+       0.118,
+       0.164
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 658,
+      "recall": 0.776,
+      "chance": 0.418,
+      "excess": 0.358,
+      "excess_ci": [
+       0.298,
+       0.401
+      ]
+     },
+     "AMS3D": {
+      "TP": 657,
+      "recall": 0.775,
+      "chance": 0.412,
+      "excess": 0.363,
+      "excess_ci": [
+       0.294,
+       0.41
+      ]
+     },
+     "FF3D": {
+      "TP": 561,
+      "recall": 0.662,
+      "chance": 0.343,
+      "excess": 0.318,
+      "excess_ci": [
+       0.264,
+       0.357
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 545,
+      "recall": 0.643,
+      "chance": 0.398,
+      "excess": 0.244,
+      "excess_ci": [
+       0.2,
+       0.274
+      ]
+     },
+     "WS": {
+      "TP": 478,
+      "recall": 0.564,
+      "chance": 0.292,
+      "excess": 0.272,
+      "excess_ci": [
+       0.229,
+       0.304
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 165,
+      "recall": 0.433,
+      "chance": 0.271,
+      "excess": 0.162,
+      "excess_ci": [
+       0.086,
+       0.231
+      ]
+     },
+     "AMS3D": {
+      "TP": 145,
+      "recall": 0.381,
+      "chance": 0.248,
+      "excess": 0.133,
+      "excess_ci": [
+       0.049,
+       0.228
+      ]
+     },
+     "FF3D": {
+      "TP": 157,
+      "recall": 0.412,
+      "chance": 0.273,
+      "excess": 0.139,
+      "excess_ci": [
+       0.06,
+       0.182
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 65,
+      "recall": 0.171,
+      "chance": 0.144,
+      "excess": 0.026,
+      "excess_ci": [
+       -0.022,
+       0.079
+      ]
+     },
+     "WS": {
+      "TP": 48,
+      "recall": 0.126,
+      "chance": 0.083,
+      "excess": 0.043,
+      "excess_ci": [
+       0.003,
+       0.082
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 33,
+      "recall": 0.159,
+      "chance": 0.165,
+      "excess": -0.006,
+      "excess_ci": [
+       -0.049,
+       0.063
+      ]
+     },
+     "AMS3D": {
+      "TP": 11,
+      "recall": 0.053,
+      "chance": 0.157,
+      "excess": -0.104,
+      "excess_ci": [
+       -0.141,
+       -0.074
+      ]
+     },
+     "FF3D": {
+      "TP": 51,
+      "recall": 0.245,
+      "chance": 0.253,
+      "excess": -0.008,
+      "excess_ci": [
+       -0.047,
+       0.041
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 13,
+      "recall": 0.062,
+      "chance": 0.121,
+      "excess": -0.058,
+      "excess_ci": [
+       -0.097,
+       -0.033
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.038,
+      "excess": -0.009,
+      "excess_ci": [
+       -0.022,
+       0.008
+      ]
+     }
+    }
+   }
+  },
+  "b@3.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 549,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.614,
+      "precision": 0.709,
+      "f1": 0.658,
+      "excess": 0.313,
+      "chance": 0.301,
+      "recall_ci": [
+       0.488,
+       0.7
+      ],
+      "precision_ci": [
+       0.57,
+       0.781
+      ],
+      "f1_ci": [
+       0.529,
+       0.728
+      ],
+      "excess_ci": [
+       0.223,
+       0.366
+      ]
+     },
+     "AMS3D": {
+      "TP": 501,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.56,
+      "precision": 0.726,
+      "f1": 0.633,
+      "excess": 0.286,
+      "chance": 0.274,
+      "recall_ci": [
+       0.446,
+       0.641
+      ],
+      "precision_ci": [
+       0.561,
+       0.821
+      ],
+      "f1_ci": [
+       0.503,
+       0.703
+      ],
+      "excess_ci": [
+       0.205,
+       0.337
+      ]
+     },
+     "FF3D": {
+      "TP": 459,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.513,
+      "precision": 0.721,
+      "f1": 0.6,
+      "excess": 0.26,
+      "chance": 0.254,
+      "recall_ci": [
+       0.384,
+       0.579
+      ],
+      "precision_ci": [
+       0.589,
+       0.782
+      ],
+      "f1_ci": [
+       0.461,
+       0.66
+      ],
+      "excess_ci": [
+       0.165,
+       0.301
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 333,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.372,
+      "precision": 0.562,
+      "f1": 0.448,
+      "excess": 0.155,
+      "chance": 0.217,
+      "recall_ci": [
+       0.283,
+       0.453
+      ],
+      "precision_ci": [
+       0.422,
+       0.66
+      ],
+      "f1_ci": [
+       0.354,
+       0.5
+      ],
+      "excess_ci": [
+       0.115,
+       0.184
+      ]
+     },
+     "WS": {
+      "TP": 348,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.389,
+      "precision": 0.821,
+      "f1": 0.528,
+      "excess": 0.205,
+      "chance": 0.184,
+      "recall_ci": [
+       0.318,
+       0.452
+      ],
+      "precision_ci": [
+       0.603,
+       0.925
+      ],
+      "f1_ci": [
+       0.422,
+       0.597
+      ],
+      "excess_ci": [
+       0.155,
+       0.238
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 302,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.556,
+      "precision": 0.791,
+      "f1": 0.653,
+      "excess": 0.236,
+      "chance": 0.32,
+      "recall_ci": [
+       0.479,
+       0.667
+      ],
+      "precision_ci": [
+       0.742,
+       0.835
+      ],
+      "f1_ci": [
+       0.597,
+       0.724
+      ],
+      "excess_ci": [
+       0.194,
+       0.298
+      ]
+     },
+     "AMS3D": {
+      "TP": 307,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.565,
+      "precision": 0.731,
+      "f1": 0.638,
+      "excess": 0.226,
+      "chance": 0.339,
+      "recall_ci": [
+       0.489,
+       0.673
+      ],
+      "precision_ci": [
+       0.66,
+       0.804
+      ],
+      "f1_ci": [
+       0.579,
+       0.712
+      ],
+      "excess_ci": [
+       0.175,
+       0.296
+      ]
+     },
+     "FF3D": {
+      "TP": 280,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.516,
+      "precision": 0.686,
+      "f1": 0.589,
+      "excess": 0.229,
+      "chance": 0.286,
+      "recall_ci": [
+       0.448,
+       0.611
+      ],
+      "precision_ci": [
+       0.613,
+       0.749
+      ],
+      "f1_ci": [
+       0.537,
+       0.642
+      ],
+      "excess_ci": [
+       0.181,
+       0.296
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 287,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.529,
+      "precision": 0.498,
+      "f1": 0.513,
+      "excess": 0.139,
+      "chance": 0.39,
+      "recall_ci": [
+       0.462,
+       0.605
+      ],
+      "precision_ci": [
+       0.427,
+       0.572
+      ],
+      "f1_ci": [
+       0.462,
+       0.565
+      ],
+      "excess_ci": [
+       0.095,
+       0.195
+      ]
+     },
+     "WS": {
+      "TP": 196,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.361,
+      "precision": 0.956,
+      "f1": 0.524,
+      "excess": 0.162,
+      "chance": 0.199,
+      "recall_ci": [
+       0.307,
+       0.44
+      ],
+      "precision_ci": [
+       0.92,
+       0.985
+      ],
+      "f1_ci": [
+       0.464,
+       0.605
+      ],
+      "excess_ci": [
+       0.131,
+       0.207
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 851,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.592,
+      "precision": 0.736,
+      "f1": 0.656,
+      "excess": 0.284,
+      "chance": 0.308,
+      "recall_ci": [
+       0.509,
+       0.655
+      ],
+      "precision_ci": [
+       0.657,
+       0.789
+      ],
+      "f1_ci": [
+       0.577,
+       0.706
+      ],
+      "excess_ci": [
+       0.225,
+       0.327
+      ]
+     },
+     "AMS3D": {
+      "TP": 808,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.562,
+      "precision": 0.728,
+      "f1": 0.634,
+      "excess": 0.264,
+      "chance": 0.299,
+      "recall_ci": [
+       0.493,
+       0.621
+      ],
+      "precision_ci": [
+       0.632,
+       0.793
+      ],
+      "f1_ci": [
+       0.559,
+       0.685
+      ],
+      "excess_ci": [
+       0.211,
+       0.305
+      ]
+     },
+     "FF3D": {
+      "TP": 739,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.514,
+      "precision": 0.707,
+      "f1": 0.595,
+      "excess": 0.248,
+      "chance": 0.266,
+      "recall_ci": [
+       0.437,
+       0.568
+      ],
+      "precision_ci": [
+       0.629,
+       0.754
+      ],
+      "f1_ci": [
+       0.521,
+       0.641
+      ],
+      "excess_ci": [
+       0.192,
+       0.289
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 620,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.431,
+      "precision": 0.53,
+      "f1": 0.476,
+      "excess": 0.149,
+      "chance": 0.282,
+      "recall_ci": [
+       0.383,
+       0.495
+      ],
+      "precision_ci": [
+       0.454,
+       0.595
+      ],
+      "f1_ci": [
+       0.428,
+       0.516
+      ],
+      "excess_ci": [
+       0.119,
+       0.175
+      ]
+     },
+     "WS": {
+      "TP": 544,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.379,
+      "precision": 0.865,
+      "f1": 0.527,
+      "excess": 0.189,
+      "chance": 0.189,
+      "recall_ci": [
+       0.329,
+       0.422
+      ],
+      "precision_ci": [
+       0.729,
+       0.937
+      ],
+      "f1_ci": [
+       0.462,
+       0.577
+      ],
+      "excess_ci": [
+       0.155,
+       0.216
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.054,
+      "f1": 0.026,
+      "excess": 0.026,
+      "stratified": false,
+      "recall_ci95": [
+       0.04,
+       0.059
+      ],
+      "f1_ci95": [
+       0.016,
+       0.032
+      ],
+      "excess_ci95": [
+       0.011,
+       0.034
+      ],
+      "f1_ci90": [
+       0.018,
+       0.031
+      ]
+     },
+     "FF3D": {
+      "recall": 0.101,
+      "f1": 0.059,
+      "excess": 0.053,
+      "stratified": false,
+      "recall_ci95": [
+       0.071,
+       0.154
+      ],
+      "f1_ci95": [
+       0.043,
+       0.093
+      ],
+      "excess_ci95": [
+       0.036,
+       0.087
+      ],
+      "f1_ci90": [
+       0.045,
+       0.087
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.242,
+      "f1": 0.21,
+      "excess": 0.157,
+      "stratified": false,
+      "recall_ci95": [
+       0.153,
+       0.321
+      ],
+      "f1_ci95": [
+       0.141,
+       0.284
+      ],
+      "excess_ci95": [
+       0.105,
+       0.196
+      ],
+      "f1_ci90": [
+       0.157,
+       0.27
+      ]
+     },
+     "WS": {
+      "recall": 0.225,
+      "f1": 0.13,
+      "excess": 0.107,
+      "stratified": false,
+      "recall_ci95": [
+       0.156,
+       0.261
+      ],
+      "f1_ci95": [
+       0.086,
+       0.164
+      ],
+      "excess_ci95": [
+       0.067,
+       0.13
+      ],
+      "f1_ci90": [
+       0.097,
+       0.156
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.009,
+      "f1": 0.015,
+      "excess": 0.01,
+      "stratified": false,
+      "recall_ci95": [
+       -0.047,
+       0.028
+      ],
+      "f1_ci95": [
+       -0.017,
+       0.05
+      ],
+      "excess_ci95": [
+       -0.021,
+       0.038
+      ],
+      "f1_ci90": [
+       -0.013,
+       0.043
+      ]
+     },
+     "FF3D": {
+      "recall": 0.041,
+      "f1": 0.064,
+      "excess": 0.007,
+      "stratified": false,
+      "recall_ci95": [
+       0.01,
+       0.071
+      ],
+      "f1_ci95": [
+       0.028,
+       0.108
+      ],
+      "excess_ci95": [
+       -0.016,
+       0.029
+      ],
+      "f1_ci90": [
+       0.034,
+       0.099
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.028,
+      "f1": 0.14,
+      "excess": 0.098,
+      "stratified": false,
+      "recall_ci95": [
+       -0.019,
+       0.089
+      ],
+      "f1_ci95": [
+       0.09,
+       0.202
+      ],
+      "excess_ci95": [
+       0.071,
+       0.135
+      ],
+      "f1_ci90": [
+       0.1,
+       0.193
+      ]
+     },
+     "WS": {
+      "recall": 0.195,
+      "f1": 0.129,
+      "excess": 0.074,
+      "stratified": false,
+      "recall_ci95": [
+       0.158,
+       0.24
+      ],
+      "f1_ci95": [
+       0.099,
+       0.153
+      ],
+      "excess_ci95": [
+       0.055,
+       0.102
+      ],
+      "f1_ci90": [
+       0.104,
+       0.149
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.03,
+      "f1": 0.022,
+      "excess": 0.02,
+      "stratified": true,
+      "recall_ci95": [
+       0.005,
+       0.046
+      ],
+      "f1_ci95": [
+       0.006,
+       0.035
+      ],
+      "excess_ci95": [
+       0.004,
+       0.032
+      ],
+      "f1_ci90": [
+       0.009,
+       0.033
+      ]
+     },
+     "FF3D": {
+      "recall": 0.078,
+      "f1": 0.061,
+      "excess": 0.036,
+      "stratified": true,
+      "recall_ci95": [
+       0.054,
+       0.105
+      ],
+      "f1_ci95": [
+       0.044,
+       0.086
+      ],
+      "excess_ci95": [
+       0.021,
+       0.053
+      ],
+      "f1_ci90": [
+       0.046,
+       0.082
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.161,
+      "f1": 0.181,
+      "excess": 0.135,
+      "stratified": true,
+      "recall_ci95": [
+       0.083,
+       0.222
+      ],
+      "f1_ci95": [
+       0.13,
+       0.229
+      ],
+      "excess_ci95": [
+       0.098,
+       0.164
+      ],
+      "f1_ci90": [
+       0.137,
+       0.219
+      ]
+     },
+     "WS": {
+      "recall": 0.214,
+      "f1": 0.13,
+      "excess": 0.095,
+      "stratified": true,
+      "recall_ci95": [
+       0.169,
+       0.242
+      ],
+      "f1_ci95": [
+       0.105,
+       0.152
+      ],
+      "excess_ci95": [
+       0.068,
+       0.113
+      ],
+      "f1_ci90": [
+       0.108,
+       0.148
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "TreeLite3D",
+      "FF3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 675,
+      "recall": 0.796,
+      "chance": 0.423,
+      "excess": 0.373,
+      "excess_ci": [
+       0.327,
+       0.406
+      ]
+     },
+     "AMS3D": {
+      "TP": 673,
+      "recall": 0.794,
+      "chance": 0.413,
+      "excess": 0.38,
+      "excess_ci": [
+       0.322,
+       0.42
+      ]
+     },
+     "FF3D": {
+      "TP": 577,
+      "recall": 0.68,
+      "chance": 0.345,
+      "excess": 0.335,
+      "excess_ci": [
+       0.286,
+       0.37
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 564,
+      "recall": 0.665,
+      "chance": 0.422,
+      "excess": 0.243,
+      "excess_ci": [
+       0.2,
+       0.275
+      ]
+     },
+     "WS": {
+      "TP": 494,
+      "recall": 0.583,
+      "chance": 0.292,
+      "excess": 0.29,
+      "excess_ci": [
+       0.247,
+       0.323
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 153,
+      "recall": 0.402,
+      "chance": 0.18,
+      "excess": 0.222,
+      "excess_ci": [
+       0.118,
+       0.293
+      ]
+     },
+     "AMS3D": {
+      "TP": 128,
+      "recall": 0.336,
+      "chance": 0.164,
+      "excess": 0.171,
+      "excess_ci": [
+       0.078,
+       0.273
+      ]
+     },
+     "FF3D": {
+      "TP": 134,
+      "recall": 0.352,
+      "chance": 0.172,
+      "excess": 0.18,
+      "excess_ci": [
+       0.077,
+       0.229
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 52,
+      "recall": 0.136,
+      "chance": 0.098,
+      "excess": 0.038,
+      "excess_ci": [
+       -0.005,
+       0.083
+      ]
+     },
+     "WS": {
+      "TP": 46,
+      "recall": 0.121,
+      "chance": 0.056,
+      "excess": 0.065,
+      "excess_ci": [
+       0.005,
+       0.134
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 23,
+      "recall": 0.111,
+      "chance": 0.079,
+      "excess": 0.032,
+      "excess_ci": [
+       -0.019,
+       0.108
+      ]
+     },
+     "AMS3D": {
+      "TP": 7,
+      "recall": 0.034,
+      "chance": 0.078,
+      "excess": -0.044,
+      "excess_ci": [
+       -0.058,
+       -0.023
+      ]
+     },
+     "FF3D": {
+      "TP": 28,
+      "recall": 0.135,
+      "chance": 0.115,
+      "excess": 0.02,
+      "excess_ci": [
+       -0.011,
+       0.062
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 4,
+      "recall": 0.019,
+      "chance": 0.05,
+      "excess": -0.031,
+      "excess_ci": [
+       -0.064,
+       -0.013
+      ]
+     },
+     "WS": {
+      "TP": 4,
+      "recall": 0.019,
+      "chance": 0.015,
+      "excess": 0.004,
+      "excess_ci": [
+       -0.011,
+       0.029
+      ]
+     }
+    }
+   }
+  },
+  "c_eysn@3.5": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 542,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.606,
+      "precision": 0.7,
+      "f1": 0.65,
+      "excess": 0.338,
+      "chance": 0.269,
+      "recall_ci": [
+       0.472,
+       0.697
+      ],
+      "precision_ci": [
+       0.554,
+       0.787
+      ],
+      "f1_ci": [
+       0.513,
+       0.731
+      ],
+      "excess_ci": [
+       0.251,
+       0.382
+      ]
+     },
+     "AMS3D": {
+      "TP": 494,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.553,
+      "precision": 0.716,
+      "f1": 0.624,
+      "excess": 0.31,
+      "chance": 0.242,
+      "recall_ci": [
+       0.432,
+       0.638
+      ],
+      "precision_ci": [
+       0.548,
+       0.818
+      ],
+      "f1_ci": [
+       0.489,
+       0.7
+      ],
+      "excess_ci": [
+       0.226,
+       0.353
+      ]
+     },
+     "FF3D": {
+      "TP": 465,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.52,
+      "precision": 0.73,
+      "f1": 0.607,
+      "excess": 0.288,
+      "chance": 0.233,
+      "recall_ci": [
+       0.387,
+       0.591
+      ],
+      "precision_ci": [
+       0.592,
+       0.819
+      ],
+      "f1_ci": [
+       0.465,
+       0.676
+      ],
+      "excess_ci": [
+       0.185,
+       0.331
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 325,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.364,
+      "precision": 0.548,
+      "f1": 0.437,
+      "excess": 0.185,
+      "chance": 0.179,
+      "recall_ci": [
+       0.285,
+       0.432
+      ],
+      "precision_ci": [
+       0.4,
+       0.67
+      ],
+      "f1_ci": [
+       0.352,
+       0.481
+      ],
+      "excess_ci": [
+       0.137,
+       0.21
+      ]
+     },
+     "WS": {
+      "TP": 350,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.391,
+      "precision": 0.825,
+      "f1": 0.531,
+      "excess": 0.234,
+      "chance": 0.157,
+      "recall_ci": [
+       0.317,
+       0.461
+      ],
+      "precision_ci": [
+       0.604,
+       0.93
+      ],
+      "f1_ci": [
+       0.432,
+       0.607
+      ],
+      "excess_ci": [
+       0.183,
+       0.262
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 294,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.541,
+      "precision": 0.77,
+      "f1": 0.636,
+      "excess": 0.286,
+      "chance": 0.255,
+      "recall_ci": [
+       0.465,
+       0.65
+      ],
+      "precision_ci": [
+       0.722,
+       0.817
+      ],
+      "f1_ci": [
+       0.581,
+       0.702
+      ],
+      "excess_ci": [
+       0.233,
+       0.36
+      ]
+     },
+     "AMS3D": {
+      "TP": 299,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.551,
+      "precision": 0.712,
+      "f1": 0.621,
+      "excess": 0.272,
+      "chance": 0.278,
+      "recall_ci": [
+       0.474,
+       0.655
+      ],
+      "precision_ci": [
+       0.635,
+       0.787
+      ],
+      "f1_ci": [
+       0.558,
+       0.697
+      ],
+      "excess_ci": [
+       0.212,
+       0.353
+      ]
+     },
+     "FF3D": {
+      "TP": 280,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.516,
+      "precision": 0.686,
+      "f1": 0.589,
+      "excess": 0.277,
+      "chance": 0.239,
+      "recall_ci": [
+       0.447,
+       0.614
+      ],
+      "precision_ci": [
+       0.612,
+       0.747
+      ],
+      "f1_ci": [
+       0.537,
+       0.648
+      ],
+      "excess_ci": [
+       0.22,
+       0.358
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 262,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.483,
+      "precision": 0.455,
+      "f1": 0.468,
+      "excess": 0.169,
+      "chance": 0.313,
+      "recall_ci": [
+       0.425,
+       0.559
+      ],
+      "precision_ci": [
+       0.388,
+       0.529
+      ],
+      "f1_ci": [
+       0.423,
+       0.521
+      ],
+      "excess_ci": [
+       0.112,
+       0.239
+      ]
+     },
+     "WS": {
+      "TP": 192,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.354,
+      "precision": 0.937,
+      "f1": 0.513,
+      "excess": 0.196,
+      "chance": 0.158,
+      "recall_ci": [
+       0.299,
+       0.43
+      ],
+      "precision_ci": [
+       0.895,
+       0.972
+      ],
+      "f1_ci": [
+       0.452,
+       0.589
+      ],
+      "excess_ci": [
+       0.162,
+       0.243
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 836,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.582,
+      "precision": 0.723,
+      "f1": 0.645,
+      "excess": 0.318,
+      "chance": 0.264,
+      "recall_ci": [
+       0.495,
+       0.647
+      ],
+      "precision_ci": [
+       0.643,
+       0.786
+      ],
+      "f1_ci": [
+       0.564,
+       0.7
+      ],
+      "excess_ci": [
+       0.259,
+       0.36
+      ]
+     },
+     "AMS3D": {
+      "TP": 793,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.552,
+      "precision": 0.714,
+      "f1": 0.623,
+      "excess": 0.296,
+      "chance": 0.256,
+      "recall_ci": [
+       0.479,
+       0.614
+      ],
+      "precision_ci": [
+       0.619,
+       0.782
+      ],
+      "f1_ci": [
+       0.545,
+       0.677
+      ],
+      "excess_ci": [
+       0.238,
+       0.339
+      ]
+     },
+     "FF3D": {
+      "TP": 745,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.518,
+      "precision": 0.713,
+      "f1": 0.6,
+      "excess": 0.283,
+      "chance": 0.235,
+      "recall_ci": [
+       0.44,
+       0.573
+      ],
+      "precision_ci": [
+       0.631,
+       0.769
+      ],
+      "f1_ci": [
+       0.523,
+       0.649
+      ],
+      "excess_ci": [
+       0.224,
+       0.326
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 587,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.408,
+      "precision": 0.502,
+      "f1": 0.45,
+      "excess": 0.179,
+      "chance": 0.229,
+      "recall_ci": [
+       0.366,
+       0.461
+      ],
+      "precision_ci": [
+       0.421,
+       0.57
+      ],
+      "f1_ci": [
+       0.403,
+       0.486
+      ],
+      "excess_ci": [
+       0.14,
+       0.209
+      ]
+     },
+     "WS": {
+      "TP": 542,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.377,
+      "precision": 0.862,
+      "f1": 0.525,
+      "excess": 0.22,
+      "chance": 0.157,
+      "recall_ci": [
+       0.325,
+       0.423
+      ],
+      "precision_ci": [
+       0.718,
+       0.935
+      ],
+      "f1_ci": [
+       0.454,
+       0.578
+      ],
+      "excess_ci": [
+       0.183,
+       0.247
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.054,
+      "f1": 0.026,
+      "excess": 0.027,
+      "stratified": false,
+      "recall_ci95": [
+       0.038,
+       0.066
+      ],
+      "f1_ci95": [
+       0.013,
+       0.043
+      ],
+      "excess_ci95": [
+       0.015,
+       0.038
+      ],
+      "f1_ci90": [
+       0.015,
+       0.04
+      ]
+     },
+     "FF3D": {
+      "recall": 0.086,
+      "f1": 0.042,
+      "excess": 0.05,
+      "stratified": false,
+      "recall_ci95": [
+       0.055,
+       0.135
+      ],
+      "f1_ci95": [
+       0.025,
+       0.068
+      ],
+      "excess_ci95": [
+       0.034,
+       0.075
+      ],
+      "f1_ci90": [
+       0.028,
+       0.064
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.243,
+      "f1": 0.213,
+      "excess": 0.153,
+      "stratified": false,
+      "recall_ci95": [
+       0.161,
+       0.311
+      ],
+      "f1_ci95": [
+       0.151,
+       0.268
+      ],
+      "excess_ci95": [
+       0.107,
+       0.178
+      ],
+      "f1_ci90": [
+       0.166,
+       0.259
+      ]
+     },
+     "WS": {
+      "recall": 0.215,
+      "f1": 0.119,
+      "excess": 0.103,
+      "stratified": false,
+      "recall_ci95": [
+       0.147,
+       0.252
+      ],
+      "f1_ci95": [
+       0.077,
+       0.152
+      ],
+      "excess_ci95": [
+       0.06,
+       0.123
+      ],
+      "f1_ci90": [
+       0.087,
+       0.143
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.009,
+      "f1": 0.015,
+      "excess": 0.014,
+      "stratified": false,
+      "recall_ci95": [
+       -0.049,
+       0.028
+      ],
+      "f1_ci95": [
+       -0.018,
+       0.052
+      ],
+      "excess_ci95": [
+       -0.016,
+       0.047
+      ],
+      "f1_ci90": [
+       -0.014,
+       0.044
+      ]
+     },
+     "FF3D": {
+      "recall": 0.026,
+      "f1": 0.047,
+      "excess": 0.01,
+      "stratified": false,
+      "recall_ci95": [
+       0.0,
+       0.056
+      ],
+      "f1_ci95": [
+       0.013,
+       0.093
+      ],
+      "excess_ci95": [
+       -0.017,
+       0.039
+      ],
+      "f1_ci90": [
+       0.018,
+       0.083
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.059,
+      "f1": 0.167,
+      "excess": 0.117,
+      "stratified": false,
+      "recall_ci95": [
+       0.019,
+       0.117
+      ],
+      "f1_ci95": [
+       0.125,
+       0.224
+      ],
+      "excess_ci95": [
+       0.093,
+       0.144
+      ],
+      "f1_ci90": [
+       0.131,
+       0.213
+      ]
+     },
+     "WS": {
+      "recall": 0.188,
+      "f1": 0.122,
+      "excess": 0.09,
+      "stratified": false,
+      "recall_ci95": [
+       0.151,
+       0.233
+      ],
+      "f1_ci95": [
+       0.092,
+       0.151
+      ],
+      "excess_ci95": [
+       0.063,
+       0.13
+      ],
+      "f1_ci90": [
+       0.096,
+       0.146
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.03,
+      "f1": 0.022,
+      "excess": 0.022,
+      "stratified": true,
+      "recall_ci95": [
+       0.006,
+       0.048
+      ],
+      "f1_ci95": [
+       0.005,
+       0.039
+      ],
+      "excess_ci95": [
+       0.007,
+       0.037
+      ],
+      "f1_ci90": [
+       0.008,
+       0.036
+      ]
+     },
+     "FF3D": {
+      "recall": 0.063,
+      "f1": 0.044,
+      "excess": 0.035,
+      "stratified": true,
+      "recall_ci95": [
+       0.04,
+       0.087
+      ],
+      "f1_ci95": [
+       0.027,
+       0.067
+      ],
+      "excess_ci95": [
+       0.019,
+       0.05
+      ],
+      "f1_ci90": [
+       0.029,
+       0.063
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.173,
+      "f1": 0.194,
+      "excess": 0.139,
+      "stratified": true,
+      "recall_ci95": [
+       0.104,
+       0.225
+      ],
+      "f1_ci95": [
+       0.148,
+       0.235
+      ],
+      "excess_ci95": [
+       0.108,
+       0.16
+      ],
+      "f1_ci90": [
+       0.157,
+       0.228
+      ]
+     },
+     "WS": {
+      "recall": 0.205,
+      "f1": 0.12,
+      "excess": 0.099,
+      "stratified": true,
+      "recall_ci95": [
+       0.161,
+       0.233
+      ],
+      "f1_ci95": [
+       0.096,
+       0.142
+      ],
+      "excess_ci95": [
+       0.07,
+       0.118
+      ],
+      "f1_ci90": [
+       0.1,
+       0.138
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 657,
+      "recall": 0.775,
+      "chance": 0.33,
+      "excess": 0.445,
+      "excess_ci": [
+       0.389,
+       0.484
+      ]
+     },
+     "AMS3D": {
+      "TP": 654,
+      "recall": 0.771,
+      "chance": 0.325,
+      "excess": 0.446,
+      "excess_ci": [
+       0.374,
+       0.497
+      ]
+     },
+     "FF3D": {
+      "TP": 562,
+      "recall": 0.663,
+      "chance": 0.27,
+      "excess": 0.393,
+      "excess_ci": [
+       0.338,
+       0.431
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 525,
+      "recall": 0.619,
+      "chance": 0.319,
+      "excess": 0.3,
+      "excess_ci": [
+       0.245,
+       0.337
+      ]
+     },
+     "WS": {
+      "TP": 488,
+      "recall": 0.575,
+      "chance": 0.231,
+      "excess": 0.344,
+      "excess_ci": [
+       0.294,
+       0.381
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 150,
+      "recall": 0.394,
+      "chance": 0.199,
+      "excess": 0.195,
+      "excess_ci": [
+       0.106,
+       0.257
+      ]
+     },
+     "AMS3D": {
+      "TP": 130,
+      "recall": 0.341,
+      "chance": 0.183,
+      "excess": 0.158,
+      "excess_ci": [
+       0.082,
+       0.245
+      ]
+     },
+     "FF3D": {
+      "TP": 142,
+      "recall": 0.373,
+      "chance": 0.194,
+      "excess": 0.178,
+      "excess_ci": [
+       0.088,
+       0.225
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 54,
+      "recall": 0.142,
+      "chance": 0.109,
+      "excess": 0.033,
+      "excess_ci": [
+       -0.015,
+       0.09
+      ]
+     },
+     "WS": {
+      "TP": 48,
+      "recall": 0.126,
+      "chance": 0.065,
+      "excess": 0.061,
+      "excess_ci": [
+       0.01,
+       0.115
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 29,
+      "recall": 0.139,
+      "chance": 0.111,
+      "excess": 0.029,
+      "excess_ci": [
+       -0.019,
+       0.105
+      ]
+     },
+     "AMS3D": {
+      "TP": 9,
+      "recall": 0.043,
+      "chance": 0.107,
+      "excess": -0.064,
+      "excess_ci": [
+       -0.085,
+       -0.04
+      ]
+     },
+     "FF3D": {
+      "TP": 41,
+      "recall": 0.197,
+      "chance": 0.167,
+      "excess": 0.031,
+      "excess_ci": [
+       -0.013,
+       0.084
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 8,
+      "recall": 0.038,
+      "chance": 0.083,
+      "excess": -0.045,
+      "excess_ci": [
+       -0.081,
+       -0.023
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.026,
+      "excess": 0.003,
+      "excess_ci": [
+       -0.014,
+       0.033
+      ]
+     }
+    }
+   }
+  },
+  "c_eysn_full": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 549,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.614,
+      "precision": 0.709,
+      "f1": 0.658,
+      "excess": 0.286,
+      "chance": 0.328,
+      "recall_ci": [
+       0.489,
+       0.701
+      ],
+      "precision_ci": [
+       0.577,
+       0.791
+      ],
+      "f1_ci": [
+       0.534,
+       0.735
+      ],
+      "excess_ci": [
+       0.207,
+       0.339
+      ]
+     },
+     "AMS3D": {
+      "TP": 501,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.56,
+      "precision": 0.726,
+      "f1": 0.633,
+      "excess": 0.26,
+      "chance": 0.3,
+      "recall_ci": [
+       0.45,
+       0.635
+      ],
+      "precision_ci": [
+       0.572,
+       0.811
+      ],
+      "f1_ci": [
+       0.509,
+       0.696
+      ],
+      "excess_ci": [
+       0.189,
+       0.3
+      ]
+     },
+     "FF3D": {
+      "TP": 469,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.525,
+      "precision": 0.736,
+      "f1": 0.613,
+      "excess": 0.247,
+      "chance": 0.278,
+      "recall_ci": [
+       0.407,
+       0.588
+      ],
+      "precision_ci": [
+       0.619,
+       0.813
+      ],
+      "f1_ci": [
+       0.489,
+       0.672
+      ],
+      "excess_ci": [
+       0.162,
+       0.286
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 341,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.381,
+      "precision": 0.575,
+      "f1": 0.459,
+      "excess": 0.145,
+      "chance": 0.236,
+      "recall_ci": [
+       0.314,
+       0.445
+      ],
+      "precision_ci": [
+       0.441,
+       0.688
+      ],
+      "f1_ci": [
+       0.387,
+       0.496
+      ],
+      "excess_ci": [
+       0.12,
+       0.165
+      ]
+     },
+     "WS": {
+      "TP": 355,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.397,
+      "precision": 0.837,
+      "f1": 0.539,
+      "excess": 0.19,
+      "chance": 0.207,
+      "recall_ci": [
+       0.327,
+       0.463
+      ],
+      "precision_ci": [
+       0.622,
+       0.938
+      ],
+      "f1_ci": [
+       0.446,
+       0.61
+      ],
+      "excess_ci": [
+       0.144,
+       0.225
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 300,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.552,
+      "precision": 0.785,
+      "f1": 0.649,
+      "excess": 0.221,
+      "chance": 0.331,
+      "recall_ci": [
+       0.477,
+       0.661
+      ],
+      "precision_ci": [
+       0.736,
+       0.831
+      ],
+      "f1_ci": [
+       0.593,
+       0.714
+      ],
+      "excess_ci": [
+       0.181,
+       0.277
+      ]
+     },
+     "AMS3D": {
+      "TP": 311,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.573,
+      "precision": 0.74,
+      "f1": 0.646,
+      "excess": 0.219,
+      "chance": 0.354,
+      "recall_ci": [
+       0.502,
+       0.671
+      ],
+      "precision_ci": [
+       0.669,
+       0.81
+      ],
+      "f1_ci": [
+       0.594,
+       0.713
+      ],
+      "excess_ci": [
+       0.167,
+       0.287
+      ]
+     },
+     "FF3D": {
+      "TP": 280,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.516,
+      "precision": 0.686,
+      "f1": 0.589,
+      "excess": 0.213,
+      "chance": 0.303,
+      "recall_ci": [
+       0.447,
+       0.612
+      ],
+      "precision_ci": [
+       0.611,
+       0.747
+      ],
+      "f1_ci": [
+       0.538,
+       0.646
+      ],
+      "excess_ci": [
+       0.167,
+       0.28
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 285,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.525,
+      "precision": 0.495,
+      "f1": 0.509,
+      "excess": 0.126,
+      "chance": 0.399,
+      "recall_ci": [
+       0.456,
+       0.603
+      ],
+      "precision_ci": [
+       0.422,
+       0.577
+      ],
+      "f1_ci": [
+       0.458,
+       0.568
+      ],
+      "excess_ci": [
+       0.082,
+       0.181
+      ]
+     },
+     "WS": {
+      "TP": 194,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.357,
+      "precision": 0.946,
+      "f1": 0.519,
+      "excess": 0.144,
+      "chance": 0.214,
+      "recall_ci": [
+       0.303,
+       0.432
+      ],
+      "precision_ci": [
+       0.907,
+       0.977
+      ],
+      "f1_ci": [
+       0.459,
+       0.592
+      ],
+      "excess_ci": [
+       0.116,
+       0.182
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 849,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.591,
+      "precision": 0.734,
+      "f1": 0.655,
+      "excess": 0.262,
+      "chance": 0.329,
+      "recall_ci": [
+       0.509,
+       0.654
+      ],
+      "precision_ci": [
+       0.659,
+       0.794
+      ],
+      "f1_ci": [
+       0.58,
+       0.707
+      ],
+      "excess_ci": [
+       0.21,
+       0.302
+      ]
+     },
+     "AMS3D": {
+      "TP": 812,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.565,
+      "precision": 0.732,
+      "f1": 0.638,
+      "excess": 0.244,
+      "chance": 0.321,
+      "recall_ci": [
+       0.499,
+       0.621
+      ],
+      "precision_ci": [
+       0.642,
+       0.794
+      ],
+      "f1_ci": [
+       0.566,
+       0.684
+      ],
+      "excess_ci": [
+       0.197,
+       0.281
+      ]
+     },
+     "FF3D": {
+      "TP": 749,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.521,
+      "precision": 0.717,
+      "f1": 0.604,
+      "excess": 0.234,
+      "chance": 0.287,
+      "recall_ci": [
+       0.449,
+       0.573
+      ],
+      "precision_ci": [
+       0.647,
+       0.768
+      ],
+      "f1_ci": [
+       0.535,
+       0.647
+      ],
+      "excess_ci": [
+       0.184,
+       0.271
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 626,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.436,
+      "precision": 0.536,
+      "f1": 0.48,
+      "excess": 0.138,
+      "chance": 0.298,
+      "recall_ci": [
+       0.396,
+       0.49
+      ],
+      "precision_ci": [
+       0.457,
+       0.603
+      ],
+      "f1_ci": [
+       0.439,
+       0.516
+      ],
+      "excess_ci": [
+       0.113,
+       0.161
+      ]
+     },
+     "WS": {
+      "TP": 549,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.382,
+      "precision": 0.873,
+      "f1": 0.531,
+      "excess": 0.173,
+      "chance": 0.209,
+      "recall_ci": [
+       0.332,
+       0.426
+      ],
+      "precision_ci": [
+       0.734,
+       0.943
+      ],
+      "f1_ci": [
+       0.465,
+       0.582
+      ],
+      "excess_ci": [
+       0.14,
+       0.199
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.054,
+      "f1": 0.026,
+      "excess": 0.026,
+      "stratified": false,
+      "recall_ci95": [
+       0.037,
+       0.075
+      ],
+      "f1_ci95": [
+       0.013,
+       0.05
+      ],
+      "excess_ci95": [
+       0.014,
+       0.044
+      ],
+      "f1_ci90": [
+       0.014,
+       0.046
+      ]
+     },
+     "FF3D": {
+      "recall": 0.089,
+      "f1": 0.046,
+      "excess": 0.039,
+      "stratified": false,
+      "recall_ci95": [
+       0.064,
+       0.136
+      ],
+      "f1_ci95": [
+       0.034,
+       0.069
+      ],
+      "excess_ci95": [
+       0.026,
+       0.065
+      ],
+      "f1_ci90": [
+       0.036,
+       0.065
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.233,
+      "f1": 0.2,
+      "excess": 0.141,
+      "stratified": false,
+      "recall_ci95": [
+       0.141,
+       0.315
+      ],
+      "f1_ci95": [
+       0.128,
+       0.269
+      ],
+      "excess_ci95": [
+       0.082,
+       0.178
+      ],
+      "f1_ci90": [
+       0.142,
+       0.257
+      ]
+     },
+     "WS": {
+      "recall": 0.217,
+      "f1": 0.12,
+      "excess": 0.096,
+      "stratified": false,
+      "recall_ci95": [
+       0.154,
+       0.255
+      ],
+      "f1_ci95": [
+       0.082,
+       0.154
+      ],
+      "excess_ci95": [
+       0.058,
+       0.118
+      ],
+      "f1_ci90": [
+       0.09,
+       0.147
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.02,
+      "f1": 0.003,
+      "excess": 0.003,
+      "stratified": false,
+      "recall_ci95": [
+       -0.064,
+       0.02
+      ],
+      "f1_ci95": [
+       -0.03,
+       0.039
+      ],
+      "excess_ci95": [
+       -0.027,
+       0.034
+      ],
+      "f1_ci90": [
+       -0.025,
+       0.032
+      ]
+     },
+     "FF3D": {
+      "recall": 0.037,
+      "f1": 0.06,
+      "excess": 0.008,
+      "stratified": false,
+      "recall_ci95": [
+       0.012,
+       0.066
+      ],
+      "f1_ci95": [
+       0.028,
+       0.101
+      ],
+      "excess_ci95": [
+       -0.014,
+       0.031
+      ],
+      "f1_ci90": [
+       0.033,
+       0.092
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.028,
+      "f1": 0.139,
+      "excess": 0.095,
+      "stratified": false,
+      "recall_ci95": [
+       -0.026,
+       0.095
+      ],
+      "f1_ci95": [
+       0.089,
+       0.204
+      ],
+      "excess_ci95": [
+       0.068,
+       0.122
+      ],
+      "f1_ci90": [
+       0.096,
+       0.194
+      ]
+     },
+     "WS": {
+      "recall": 0.195,
+      "f1": 0.13,
+      "excess": 0.078,
+      "stratified": false,
+      "recall_ci95": [
+       0.156,
+       0.243
+      ],
+      "f1_ci95": [
+       0.096,
+       0.161
+      ],
+      "excess_ci95": [
+       0.055,
+       0.112
+      ],
+      "f1_ci90": [
+       0.102,
+       0.155
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.026,
+      "f1": 0.017,
+      "excess": 0.017,
+      "stratified": true,
+      "recall_ci95": [
+       -0.001,
+       0.045
+      ],
+      "f1_ci95": [
+       0.0,
+       0.035
+      ],
+      "excess_ci95": [
+       0.002,
+       0.033
+      ],
+      "f1_ci90": [
+       0.003,
+       0.032
+      ]
+     },
+     "FF3D": {
+      "recall": 0.07,
+      "f1": 0.051,
+      "excess": 0.027,
+      "stratified": true,
+      "recall_ci95": [
+       0.05,
+       0.092
+      ],
+      "f1_ci95": [
+       0.036,
+       0.073
+      ],
+      "excess_ci95": [
+       0.016,
+       0.042
+      ],
+      "f1_ci90": [
+       0.038,
+       0.068
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.155,
+      "f1": 0.174,
+      "excess": 0.124,
+      "stratified": true,
+      "recall_ci95": [
+       0.078,
+       0.215
+      ],
+      "f1_ci95": [
+       0.121,
+       0.222
+      ],
+      "excess_ci95": [
+       0.087,
+       0.15
+      ],
+      "f1_ci90": [
+       0.131,
+       0.213
+      ]
+     },
+     "WS": {
+      "recall": 0.209,
+      "f1": 0.123,
+      "excess": 0.089,
+      "stratified": true,
+      "recall_ci95": [
+       0.167,
+       0.237
+      ],
+      "f1_ci95": [
+       0.101,
+       0.148
+      ],
+      "excess_ci95": [
+       0.064,
+       0.107
+      ],
+      "f1_ci90": [
+       0.104,
+       0.144
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "TreeLite3D",
+      "FF3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 674,
+      "recall": 0.795,
+      "chance": 0.448,
+      "excess": 0.347,
+      "excess_ci": [
+       0.304,
+       0.377
+      ]
+     },
+     "AMS3D": {
+      "TP": 671,
+      "recall": 0.791,
+      "chance": 0.44,
+      "excess": 0.352,
+      "excess_ci": [
+       0.292,
+       0.394
+      ]
+     },
+     "FF3D": {
+      "TP": 571,
+      "recall": 0.673,
+      "chance": 0.367,
+      "excess": 0.306,
+      "excess_ci": [
+       0.263,
+       0.339
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 564,
+      "recall": 0.665,
+      "chance": 0.433,
+      "excess": 0.232,
+      "excess_ci": [
+       0.198,
+       0.255
+      ]
+     },
+     "WS": {
+      "TP": 495,
+      "recall": 0.584,
+      "chance": 0.321,
+      "excess": 0.263,
+      "excess_ci": [
+       0.221,
+       0.293
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 150,
+      "recall": 0.394,
+      "chance": 0.192,
+      "excess": 0.202,
+      "excess_ci": [
+       0.108,
+       0.274
+      ]
+     },
+     "AMS3D": {
+      "TP": 133,
+      "recall": 0.349,
+      "chance": 0.179,
+      "excess": 0.17,
+      "excess_ci": [
+       0.094,
+       0.26
+      ]
+     },
+     "FF3D": {
+      "TP": 140,
+      "recall": 0.367,
+      "chance": 0.186,
+      "excess": 0.181,
+      "excess_ci": [
+       0.078,
+       0.236
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 55,
+      "recall": 0.144,
+      "chance": 0.115,
+      "excess": 0.03,
+      "excess_ci": [
+       -0.02,
+       0.093
+      ]
+     },
+     "WS": {
+      "TP": 48,
+      "recall": 0.126,
+      "chance": 0.063,
+      "excess": 0.063,
+      "excess_ci": [
+       0.005,
+       0.127
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 25,
+      "recall": 0.12,
+      "chance": 0.097,
+      "excess": 0.023,
+      "excess_ci": [
+       -0.024,
+       0.105
+      ]
+     },
+     "AMS3D": {
+      "TP": 8,
+      "recall": 0.038,
+      "chance": 0.095,
+      "excess": -0.057,
+      "excess_ci": [
+       -0.072,
+       -0.036
+      ]
+     },
+     "FF3D": {
+      "TP": 38,
+      "recall": 0.183,
+      "chance": 0.146,
+      "excess": 0.037,
+      "excess_ci": [
+       -0.001,
+       0.089
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 7,
+      "recall": 0.034,
+      "chance": 0.08,
+      "excess": -0.046,
+      "excess_ci": [
+       -0.085,
+       -0.02
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.023,
+      "excess": 0.006,
+      "excess_ci": [
+       -0.014,
+       0.044
+      ]
+     }
+    }
+   }
+  },
+  "kaartinen": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 553,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.619,
+      "precision": 0.714,
+      "f1": 0.663,
+      "excess": 0.349,
+      "chance": 0.269,
+      "recall_ci": [
+       0.492,
+       0.709
+      ],
+      "precision_ci": [
+       0.567,
+       0.803
+      ],
+      "f1_ci": [
+       0.527,
+       0.743
+      ],
+      "excess_ci": [
+       0.261,
+       0.392
+      ]
+     },
+     "AMS3D": {
+      "TP": 497,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.556,
+      "precision": 0.72,
+      "f1": 0.628,
+      "excess": 0.313,
+      "chance": 0.243,
+      "recall_ci": [
+       0.433,
+       0.643
+      ],
+      "precision_ci": [
+       0.549,
+       0.82
+      ],
+      "f1_ci": [
+       0.489,
+       0.707
+      ],
+      "excess_ci": [
+       0.226,
+       0.357
+      ]
+     },
+     "FF3D": {
+      "TP": 467,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.522,
+      "precision": 0.733,
+      "f1": 0.61,
+      "excess": 0.285,
+      "chance": 0.237,
+      "recall_ci": [
+       0.383,
+       0.595
+      ],
+      "precision_ci": [
+       0.579,
+       0.826
+      ],
+      "f1_ci": [
+       0.458,
+       0.684
+      ],
+      "excess_ci": [
+       0.172,
+       0.336
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 332,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.371,
+      "precision": 0.56,
+      "f1": 0.447,
+      "excess": 0.19,
+      "chance": 0.182,
+      "recall_ci": [
+       0.293,
+       0.45
+      ],
+      "precision_ci": [
+       0.414,
+       0.682
+      ],
+      "f1_ci": [
+       0.357,
+       0.499
+      ],
+      "excess_ci": [
+       0.142,
+       0.216
+      ]
+     },
+     "WS": {
+      "TP": 350,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.391,
+      "precision": 0.825,
+      "f1": 0.531,
+      "excess": 0.238,
+      "chance": 0.154,
+      "recall_ci": [
+       0.317,
+       0.461
+      ],
+      "precision_ci": [
+       0.604,
+       0.93
+      ],
+      "f1_ci": [
+       0.432,
+       0.607
+      ],
+      "excess_ci": [
+       0.188,
+       0.266
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 303,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.558,
+      "precision": 0.793,
+      "f1": 0.655,
+      "excess": 0.308,
+      "chance": 0.25,
+      "recall_ci": [
+       0.481,
+       0.67
+      ],
+      "precision_ci": [
+       0.744,
+       0.836
+      ],
+      "f1_ci": [
+       0.599,
+       0.721
+      ],
+      "excess_ci": [
+       0.252,
+       0.387
+      ]
+     },
+     "AMS3D": {
+      "TP": 303,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.558,
+      "precision": 0.721,
+      "f1": 0.629,
+      "excess": 0.283,
+      "chance": 0.275,
+      "recall_ci": [
+       0.482,
+       0.661
+      ],
+      "precision_ci": [
+       0.654,
+       0.786
+      ],
+      "f1_ci": [
+       0.571,
+       0.702
+      ],
+      "excess_ci": [
+       0.221,
+       0.365
+      ]
+     },
+     "FF3D": {
+      "TP": 283,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.521,
+      "precision": 0.694,
+      "f1": 0.595,
+      "excess": 0.284,
+      "chance": 0.237,
+      "recall_ci": [
+       0.454,
+       0.618
+      ],
+      "precision_ci": [
+       0.622,
+       0.752
+      ],
+      "f1_ci": [
+       0.547,
+       0.651
+      ],
+      "excess_ci": [
+       0.224,
+       0.371
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 267,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.492,
+      "precision": 0.464,
+      "f1": 0.477,
+      "excess": 0.172,
+      "chance": 0.319,
+      "recall_ci": [
+       0.438,
+       0.562
+      ],
+      "precision_ci": [
+       0.402,
+       0.526
+      ],
+      "f1_ci": [
+       0.437,
+       0.518
+      ],
+      "excess_ci": [
+       0.122,
+       0.243
+      ]
+     },
+     "WS": {
+      "TP": 193,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.355,
+      "precision": 0.941,
+      "f1": 0.516,
+      "excess": 0.206,
+      "chance": 0.15,
+      "recall_ci": [
+       0.301,
+       0.433
+      ],
+      "precision_ci": [
+       0.901,
+       0.976
+      ],
+      "f1_ci": [
+       0.456,
+       0.596
+      ],
+      "excess_ci": [
+       0.169,
+       0.257
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 856,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.596,
+      "precision": 0.74,
+      "f1": 0.66,
+      "excess": 0.334,
+      "chance": 0.262,
+      "recall_ci": [
+       0.51,
+       0.662
+      ],
+      "precision_ci": [
+       0.659,
+       0.803
+      ],
+      "f1_ci": [
+       0.578,
+       0.716
+      ],
+      "excess_ci": [
+       0.276,
+       0.377
+      ]
+     },
+     "AMS3D": {
+      "TP": 800,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.557,
+      "precision": 0.721,
+      "f1": 0.628,
+      "excess": 0.301,
+      "chance": 0.255,
+      "recall_ci": [
+       0.482,
+       0.62
+      ],
+      "precision_ci": [
+       0.624,
+       0.785
+      ],
+      "f1_ci": [
+       0.549,
+       0.684
+      ],
+      "excess_ci": [
+       0.242,
+       0.345
+      ]
+     },
+     "FF3D": {
+      "TP": 750,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.522,
+      "precision": 0.718,
+      "f1": 0.604,
+      "excess": 0.285,
+      "chance": 0.237,
+      "recall_ci": [
+       0.44,
+       0.579
+      ],
+      "precision_ci": [
+       0.63,
+       0.776
+      ],
+      "f1_ci": [
+       0.522,
+       0.655
+      ],
+      "excess_ci": [
+       0.219,
+       0.33
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 599,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.417,
+      "precision": 0.512,
+      "f1": 0.46,
+      "excess": 0.183,
+      "chance": 0.234,
+      "recall_ci": [
+       0.373,
+       0.476
+      ],
+      "precision_ci": [
+       0.439,
+       0.576
+      ],
+      "f1_ci": [
+       0.411,
+       0.496
+      ],
+      "excess_ci": [
+       0.146,
+       0.214
+      ]
+     },
+     "WS": {
+      "TP": 543,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.378,
+      "precision": 0.863,
+      "f1": 0.526,
+      "excess": 0.226,
+      "chance": 0.152,
+      "recall_ci": [
+       0.325,
+       0.424
+      ],
+      "precision_ci": [
+       0.721,
+       0.938
+      ],
+      "f1_ci": [
+       0.457,
+       0.579
+      ],
+      "excess_ci": [
+       0.189,
+       0.254
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.063,
+      "f1": 0.036,
+      "excess": 0.037,
+      "stratified": false,
+      "recall_ci95": [
+       0.048,
+       0.075
+      ],
+      "f1_ci95": [
+       0.022,
+       0.052
+      ],
+      "excess_ci95": [
+       0.022,
+       0.05
+      ],
+      "f1_ci90": [
+       0.024,
+       0.049
+      ]
+     },
+     "FF3D": {
+      "recall": 0.096,
+      "f1": 0.053,
+      "excess": 0.064,
+      "stratified": false,
+      "recall_ci95": [
+       0.07,
+       0.145
+      ],
+      "f1_ci95": [
+       0.041,
+       0.082
+      ],
+      "excess_ci95": [
+       0.049,
+       0.097
+      ],
+      "f1_ci90": [
+       0.042,
+       0.075
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.247,
+      "f1": 0.217,
+      "excess": 0.16,
+      "stratified": false,
+      "recall_ci95": [
+       0.164,
+       0.31
+      ],
+      "f1_ci95": [
+       0.161,
+       0.259
+      ],
+      "excess_ci95": [
+       0.114,
+       0.182
+      ],
+      "f1_ci90": [
+       0.173,
+       0.252
+      ]
+     },
+     "WS": {
+      "recall": 0.227,
+      "f1": 0.132,
+      "excess": 0.112,
+      "stratified": false,
+      "recall_ci95": [
+       0.162,
+       0.262
+      ],
+      "f1_ci95": [
+       0.09,
+       0.163
+      ],
+      "excess_ci95": [
+       0.07,
+       0.13
+      ],
+      "f1_ci90": [
+       0.101,
+       0.157
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": 0.0,
+      "f1": 0.026,
+      "excess": 0.026,
+      "stratified": false,
+      "recall_ci95": [
+       -0.043,
+       0.041
+      ],
+      "f1_ci95": [
+       -0.008,
+       0.063
+      ],
+      "excess_ci95": [
+       -0.004,
+       0.06
+      ],
+      "f1_ci90": [
+       -0.004,
+       0.057
+      ]
+     },
+     "FF3D": {
+      "recall": 0.037,
+      "f1": 0.06,
+      "excess": 0.024,
+      "stratified": false,
+      "recall_ci95": [
+       0.016,
+       0.06
+      ],
+      "f1_ci95": [
+       0.032,
+       0.097
+      ],
+      "excess_ci95": [
+       0.008,
+       0.04
+      ],
+      "f1_ci90": [
+       0.036,
+       0.09
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.066,
+      "f1": 0.178,
+      "excess": 0.136,
+      "stratified": false,
+      "recall_ci95": [
+       0.014,
+       0.131
+      ],
+      "f1_ci95": [
+       0.131,
+       0.236
+      ],
+      "excess_ci95": [
+       0.106,
+       0.168
+      ],
+      "f1_ci90": [
+       0.138,
+       0.225
+      ]
+     },
+     "WS": {
+      "recall": 0.203,
+      "f1": 0.139,
+      "excess": 0.103,
+      "stratified": false,
+      "recall_ci95": [
+       0.163,
+       0.248
+      ],
+      "f1_ci95": [
+       0.106,
+       0.165
+      ],
+      "excess_ci95": [
+       0.074,
+       0.143
+      ],
+      "f1_ci90": [
+       0.112,
+       0.162
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.039,
+      "f1": 0.032,
+      "excess": 0.033,
+      "stratified": true,
+      "recall_ci95": [
+       0.014,
+       0.057
+      ],
+      "f1_ci95": [
+       0.016,
+       0.05
+      ],
+      "excess_ci95": [
+       0.017,
+       0.047
+      ],
+      "f1_ci90": [
+       0.018,
+       0.046
+      ]
+     },
+     "FF3D": {
+      "recall": 0.074,
+      "f1": 0.056,
+      "excess": 0.049,
+      "stratified": true,
+      "recall_ci95": [
+       0.055,
+       0.097
+      ],
+      "f1_ci95": [
+       0.043,
+       0.077
+      ],
+      "excess_ci95": [
+       0.037,
+       0.064
+      ],
+      "f1_ci90": [
+       0.044,
+       0.073
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.179,
+      "f1": 0.201,
+      "excess": 0.151,
+      "stratified": true,
+      "recall_ci95": [
+       0.108,
+       0.231
+      ],
+      "f1_ci95": [
+       0.157,
+       0.236
+      ],
+      "excess_ci95": [
+       0.121,
+       0.17
+      ],
+      "f1_ci90": [
+       0.165,
+       0.23
+      ]
+     },
+     "WS": {
+      "recall": 0.218,
+      "f1": 0.135,
+      "excess": 0.108,
+      "stratified": true,
+      "recall_ci95": [
+       0.174,
+       0.246
+      ],
+      "f1_ci95": [
+       0.11,
+       0.156
+      ],
+      "excess_ci95": [
+       0.082,
+       0.128
+      ],
+      "f1_ci90": [
+       0.115,
+       0.153
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "FF3D",
+      "AMS3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 666,
+      "recall": 0.785,
+      "chance": 0.318,
+      "excess": 0.467,
+      "excess_ci": [
+       0.41,
+       0.51
+      ]
+     },
+     "AMS3D": {
+      "TP": 653,
+      "recall": 0.77,
+      "chance": 0.313,
+      "excess": 0.457,
+      "excess_ci": [
+       0.384,
+       0.509
+      ]
+     },
+     "FF3D": {
+      "TP": 563,
+      "recall": 0.664,
+      "chance": 0.261,
+      "excess": 0.403,
+      "excess_ci": [
+       0.343,
+       0.444
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 525,
+      "recall": 0.619,
+      "chance": 0.313,
+      "excess": 0.306,
+      "excess_ci": [
+       0.25,
+       0.347
+      ]
+     },
+     "WS": {
+      "TP": 489,
+      "recall": 0.577,
+      "chance": 0.219,
+      "excess": 0.358,
+      "excess_ci": [
+       0.307,
+       0.395
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 160,
+      "recall": 0.42,
+      "chance": 0.209,
+      "excess": 0.211,
+      "excess_ci": [
+       0.117,
+       0.269
+      ]
+     },
+     "AMS3D": {
+      "TP": 137,
+      "recall": 0.36,
+      "chance": 0.196,
+      "excess": 0.164,
+      "excess_ci": [
+       0.079,
+       0.252
+      ]
+     },
+     "FF3D": {
+      "TP": 148,
+      "recall": 0.388,
+      "chance": 0.213,
+      "excess": 0.176,
+      "excess_ci": [
+       0.072,
+       0.226
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 60,
+      "recall": 0.157,
+      "chance": 0.128,
+      "excess": 0.029,
+      "excess_ci": [
+       -0.023,
+       0.091
+      ]
+     },
+     "WS": {
+      "TP": 48,
+      "recall": 0.126,
+      "chance": 0.07,
+      "excess": 0.056,
+      "excess_ci": [
+       0.006,
+       0.107
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 30,
+      "recall": 0.144,
+      "chance": 0.127,
+      "excess": 0.017,
+      "excess_ci": [
+       -0.022,
+       0.088
+      ]
+     },
+     "AMS3D": {
+      "TP": 10,
+      "recall": 0.048,
+      "chance": 0.13,
+      "excess": -0.082,
+      "excess_ci": [
+       -0.115,
+       -0.048
+      ]
+     },
+     "FF3D": {
+      "TP": 39,
+      "recall": 0.188,
+      "chance": 0.184,
+      "excess": 0.003,
+      "excess_ci": [
+       -0.034,
+       0.053
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 14,
+      "recall": 0.067,
+      "chance": 0.105,
+      "excess": -0.038,
+      "excess_ci": [
+       -0.074,
+       -0.003
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.03,
+      "excess": -0.001,
+      "excess_ci": [
+       -0.016,
+       0.022
+      ]
+     }
+    }
+   }
+  },
+  "wang3d": {
+   "pooled": {
+    "Chamrousse": {
+     "SAT": {
+      "TP": 475,
+      "ND": 774,
+      "NR": 894,
+      "recall": 0.531,
+      "precision": 0.614,
+      "f1": 0.57,
+      "excess": 0.428,
+      "chance": 0.103,
+      "recall_ci": [
+       0.388,
+       0.643
+      ],
+      "precision_ci": [
+       0.452,
+       0.72
+      ],
+      "f1_ci": [
+       0.425,
+       0.674
+      ],
+      "excess_ci": [
+       0.305,
+       0.508
+      ]
+     },
+     "AMS3D": {
+      "TP": 441,
+      "ND": 690,
+      "NR": 894,
+      "recall": 0.493,
+      "precision": 0.639,
+      "f1": 0.557,
+      "excess": 0.402,
+      "chance": 0.091,
+      "recall_ci": [
+       0.355,
+       0.591
+      ],
+      "precision_ci": [
+       0.449,
+       0.763
+      ],
+      "f1_ci": [
+       0.404,
+       0.656
+      ],
+      "excess_ci": [
+       0.286,
+       0.471
+      ]
+     },
+     "FF3D": {
+      "TP": 391,
+      "ND": 637,
+      "NR": 894,
+      "recall": 0.437,
+      "precision": 0.614,
+      "f1": 0.511,
+      "excess": 0.35,
+      "chance": 0.087,
+      "recall_ci": [
+       0.308,
+       0.52
+      ],
+      "precision_ci": [
+       0.473,
+       0.71
+      ],
+      "f1_ci": [
+       0.38,
+       0.595
+      ],
+      "excess_ci": [
+       0.232,
+       0.417
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 259,
+      "ND": 593,
+      "NR": 894,
+      "recall": 0.29,
+      "precision": 0.437,
+      "f1": 0.348,
+      "excess": 0.228,
+      "chance": 0.062,
+      "recall_ci": [
+       0.215,
+       0.337
+      ],
+      "precision_ci": [
+       0.285,
+       0.545
+      ],
+      "f1_ci": [
+       0.251,
+       0.391
+      ],
+      "excess_ci": [
+       0.16,
+       0.265
+      ]
+     },
+     "WS": {
+      "TP": 314,
+      "ND": 424,
+      "NR": 894,
+      "recall": 0.351,
+      "precision": 0.741,
+      "f1": 0.476,
+      "excess": 0.295,
+      "chance": 0.056,
+      "recall_ci": [
+       0.262,
+       0.433
+      ],
+      "precision_ci": [
+       0.482,
+       0.882
+      ],
+      "f1_ci": [
+       0.341,
+       0.573
+      ],
+      "excess_ci": [
+       0.215,
+       0.351
+      ]
+     }
+    },
+    "Pellizzano": {
+     "SAT": {
+      "TP": 251,
+      "ND": 382,
+      "NR": 543,
+      "recall": 0.462,
+      "precision": 0.657,
+      "f1": 0.543,
+      "excess": 0.365,
+      "chance": 0.098,
+      "recall_ci": [
+       0.387,
+       0.561
+      ],
+      "precision_ci": [
+       0.593,
+       0.724
+      ],
+      "f1_ci": [
+       0.48,
+       0.615
+      ],
+      "excess_ci": [
+       0.301,
+       0.448
+      ]
+     },
+     "AMS3D": {
+      "TP": 256,
+      "ND": 420,
+      "NR": 543,
+      "recall": 0.471,
+      "precision": 0.61,
+      "f1": 0.532,
+      "excess": 0.362,
+      "chance": 0.11,
+      "recall_ci": [
+       0.38,
+       0.589
+      ],
+      "precision_ci": [
+       0.519,
+       0.708
+      ],
+      "f1_ci": [
+       0.445,
+       0.632
+      ],
+      "excess_ci": [
+       0.278,
+       0.47
+      ]
+     },
+     "FF3D": {
+      "TP": 238,
+      "ND": 408,
+      "NR": 543,
+      "recall": 0.438,
+      "precision": 0.583,
+      "f1": 0.501,
+      "excess": 0.347,
+      "chance": 0.091,
+      "recall_ci": [
+       0.365,
+       0.54
+      ],
+      "precision_ci": [
+       0.508,
+       0.654
+      ],
+      "f1_ci": [
+       0.436,
+       0.577
+      ],
+      "excess_ci": [
+       0.276,
+       0.442
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 198,
+      "ND": 576,
+      "NR": 543,
+      "recall": 0.365,
+      "precision": 0.344,
+      "f1": 0.354,
+      "excess": 0.247,
+      "chance": 0.118,
+      "recall_ci": [
+       0.319,
+       0.434
+      ],
+      "precision_ci": [
+       0.295,
+       0.396
+      ],
+      "f1_ci": [
+       0.317,
+       0.396
+      ],
+      "excess_ci": [
+       0.198,
+       0.319
+      ]
+     },
+     "WS": {
+      "TP": 175,
+      "ND": 205,
+      "NR": 543,
+      "recall": 0.322,
+      "precision": 0.854,
+      "f1": 0.468,
+      "excess": 0.261,
+      "chance": 0.061,
+      "recall_ci": [
+       0.265,
+       0.4
+      ],
+      "precision_ci": [
+       0.772,
+       0.925
+      ],
+      "f1_ci": [
+       0.399,
+       0.55
+      ],
+      "excess_ci": [
+       0.213,
+       0.324
+      ]
+     }
+    },
+    "Both sites": {
+     "SAT": {
+      "TP": 726,
+      "ND": 1156,
+      "NR": 1437,
+      "recall": 0.505,
+      "precision": 0.628,
+      "f1": 0.56,
+      "excess": 0.404,
+      "chance": 0.101,
+      "recall_ci": [
+       0.413,
+       0.578
+      ],
+      "precision_ci": [
+       0.535,
+       0.702
+      ],
+      "f1_ci": [
+       0.469,
+       0.629
+      ],
+      "excess_ci": [
+       0.326,
+       0.462
+      ]
+     },
+     "AMS3D": {
+      "TP": 697,
+      "ND": 1110,
+      "NR": 1437,
+      "recall": 0.485,
+      "precision": 0.628,
+      "f1": 0.547,
+      "excess": 0.387,
+      "chance": 0.098,
+      "recall_ci": [
+       0.402,
+       0.557
+      ],
+      "precision_ci": [
+       0.521,
+       0.708
+      ],
+      "f1_ci": [
+       0.456,
+       0.617
+      ],
+      "excess_ci": [
+       0.309,
+       0.444
+      ]
+     },
+     "FF3D": {
+      "TP": 629,
+      "ND": 1045,
+      "NR": 1437,
+      "recall": 0.438,
+      "precision": 0.602,
+      "f1": 0.507,
+      "excess": 0.349,
+      "chance": 0.089,
+      "recall_ci": [
+       0.361,
+       0.499
+      ],
+      "precision_ci": [
+       0.524,
+       0.662
+      ],
+      "f1_ci": [
+       0.43,
+       0.563
+      ],
+      "excess_ci": [
+       0.278,
+       0.404
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 457,
+      "ND": 1169,
+      "NR": 1437,
+      "recall": 0.318,
+      "precision": 0.391,
+      "f1": 0.351,
+      "excess": 0.235,
+      "chance": 0.083,
+      "recall_ci": [
+       0.276,
+       0.355
+      ],
+      "precision_ci": [
+       0.315,
+       0.452
+      ],
+      "f1_ci": [
+       0.301,
+       0.384
+      ],
+      "excess_ci": [
+       0.194,
+       0.268
+      ]
+     },
+     "WS": {
+      "TP": 489,
+      "ND": 629,
+      "NR": 1437,
+      "recall": 0.34,
+      "precision": 0.777,
+      "f1": 0.473,
+      "excess": 0.282,
+      "chance": 0.058,
+      "recall_ci": [
+       0.282,
+       0.393
+      ],
+      "precision_ci": [
+       0.616,
+       0.882
+      ],
+      "f1_ci": [
+       0.391,
+       0.54
+      ],
+      "excess_ci": [
+       0.231,
+       0.324
+      ]
+     }
+    }
+   },
+   "sat_minus": {
+    "Chamrousse": {
+     "AMS3D": {
+      "recall": 0.038,
+      "f1": 0.013,
+      "excess": 0.026,
+      "stratified": false,
+      "recall_ci95": [
+       0.023,
+       0.058
+      ],
+      "f1_ci95": [
+       0.003,
+       0.033
+      ],
+      "excess_ci95": [
+       0.015,
+       0.042
+      ],
+      "f1_ci90": [
+       0.004,
+       0.028
+      ]
+     },
+     "FF3D": {
+      "recall": 0.094,
+      "f1": 0.059,
+      "excess": 0.078,
+      "stratified": false,
+      "recall_ci95": [
+       0.066,
+       0.146
+      ],
+      "f1_ci95": [
+       0.036,
+       0.094
+      ],
+      "excess_ci95": [
+       0.06,
+       0.11
+      ],
+      "f1_ci90": [
+       0.04,
+       0.088
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.242,
+      "f1": 0.221,
+      "excess": 0.2,
+      "stratified": false,
+      "recall_ci95": [
+       0.157,
+       0.339
+      ],
+      "f1_ci95": [
+       0.152,
+       0.315
+      ],
+      "excess_ci95": [
+       0.133,
+       0.267
+      ],
+      "f1_ci90": [
+       0.164,
+       0.297
+      ]
+     },
+     "WS": {
+      "recall": 0.18,
+      "f1": 0.093,
+      "excess": 0.133,
+      "stratified": false,
+      "recall_ci95": [
+       0.124,
+       0.221
+      ],
+      "f1_ci95": [
+       0.068,
+       0.122
+      ],
+      "excess_ci95": [
+       0.087,
+       0.16
+      ],
+      "f1_ci90": [
+       0.073,
+       0.116
+      ]
+     }
+    },
+    "Pellizzano": {
+     "AMS3D": {
+      "recall": -0.009,
+      "f1": 0.011,
+      "excess": 0.003,
+      "stratified": false,
+      "recall_ci95": [
+       -0.064,
+       0.032
+      ],
+      "f1_ci95": [
+       -0.037,
+       0.051
+      ],
+      "excess_ci95": [
+       -0.044,
+       0.041
+      ],
+      "f1_ci90": [
+       -0.03,
+       0.045
+      ]
+     },
+     "FF3D": {
+      "recall": 0.024,
+      "f1": 0.042,
+      "excess": 0.018,
+      "stratified": false,
+      "recall_ci95": [
+       -0.006,
+       0.049
+      ],
+      "f1_ci95": [
+       0.01,
+       0.073
+      ],
+      "excess_ci95": [
+       -0.012,
+       0.039
+      ],
+      "f1_ci90": [
+       0.015,
+       0.069
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.098,
+      "f1": 0.189,
+      "excess": 0.118,
+      "stratified": false,
+      "recall_ci95": [
+       0.047,
+       0.154
+      ],
+      "f1_ci95": [
+       0.143,
+       0.243
+      ],
+      "excess_ci95": [
+       0.077,
+       0.158
+      ],
+      "f1_ci90": [
+       0.15,
+       0.232
+      ]
+     },
+     "WS": {
+      "recall": 0.14,
+      "f1": 0.075,
+      "excess": 0.103,
+      "stratified": false,
+      "recall_ci95": [
+       0.104,
+       0.18
+      ],
+      "f1_ci95": [
+       0.041,
+       0.104
+      ],
+      "excess_ci95": [
+       0.073,
+       0.141
+      ],
+      "f1_ci90": [
+       0.047,
+       0.099
+      ]
+     }
+    },
+    "Both sites": {
+     "AMS3D": {
+      "recall": 0.02,
+      "f1": 0.013,
+      "excess": 0.018,
+      "stratified": true,
+      "recall_ci95": [
+       -0.003,
+       0.038
+      ],
+      "f1_ci95": [
+       -0.006,
+       0.034
+      ],
+      "excess_ci95": [
+       -0.001,
+       0.035
+      ],
+      "f1_ci90": [
+       -0.004,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.068,
+      "f1": 0.053,
+      "excess": 0.055,
+      "stratified": true,
+      "recall_ci95": [
+       0.046,
+       0.092
+      ],
+      "f1_ci95": [
+       0.031,
+       0.078
+      ],
+      "excess_ci95": [
+       0.039,
+       0.07
+      ],
+      "f1_ci90": [
+       0.035,
+       0.073
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.187,
+      "f1": 0.209,
+      "excess": 0.169,
+      "stratified": true,
+      "recall_ci95": [
+       0.126,
+       0.24
+      ],
+      "f1_ci95": [
+       0.159,
+       0.263
+      ],
+      "excess_ci95": [
+       0.124,
+       0.207
+      ],
+      "f1_ci90": [
+       0.168,
+       0.255
+      ]
+     },
+     "WS": {
+      "recall": 0.165,
+      "f1": 0.087,
+      "excess": 0.122,
+      "stratified": true,
+      "recall_ci95": [
+       0.126,
+       0.194
+      ],
+      "f1_ci95": [
+       0.068,
+       0.106
+      ],
+      "excess_ci95": [
+       0.09,
+       0.144
+      ],
+      "f1_ci90": [
+       0.071,
+       0.102
+      ]
+     }
+    }
+   },
+   "ranking": {
+    "Chamrousse": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Pellizzano": {
+     "recall": [
+      "AMS3D",
+      "SAT",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    },
+    "Both sites": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ],
+     "excess": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "WS",
+      "TreeLite3D"
+     ]
+    }
+   },
+   "strata": {
+    "dominant": {
+     "n": 848,
+     "SAT": {
+      "TP": 581,
+      "recall": 0.685,
+      "chance": 0.119,
+      "excess": 0.566,
+      "excess_ci": [
+       0.49,
+       0.614
+      ]
+     },
+     "AMS3D": {
+      "TP": 580,
+      "recall": 0.684,
+      "chance": 0.119,
+      "excess": 0.565,
+      "excess_ci": [
+       0.478,
+       0.621
+      ]
+     },
+     "FF3D": {
+      "TP": 494,
+      "recall": 0.583,
+      "chance": 0.096,
+      "excess": 0.487,
+      "excess_ci": [
+       0.409,
+       0.541
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 415,
+      "recall": 0.489,
+      "chance": 0.112,
+      "excess": 0.377,
+      "excess_ci": [
+       0.321,
+       0.421
+      ]
+     },
+     "WS": {
+      "TP": 437,
+      "recall": 0.515,
+      "chance": 0.082,
+      "excess": 0.434,
+      "excess_ci": [
+       0.373,
+       0.474
+      ]
+     }
+    },
+    "intermediate": {
+     "n": 381,
+     "SAT": {
+      "TP": 127,
+      "recall": 0.333,
+      "chance": 0.093,
+      "excess": 0.241,
+      "excess_ci": [
+       0.123,
+       0.337
+      ]
+     },
+     "AMS3D": {
+      "TP": 111,
+      "recall": 0.291,
+      "chance": 0.083,
+      "excess": 0.208,
+      "excess_ci": [
+       0.103,
+       0.326
+      ]
+     },
+     "FF3D": {
+      "TP": 107,
+      "recall": 0.281,
+      "chance": 0.086,
+      "excess": 0.195,
+      "excess_ci": [
+       0.104,
+       0.247
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 38,
+      "recall": 0.1,
+      "chance": 0.045,
+      "excess": 0.054,
+      "excess_ci": [
+       0.015,
+       0.105
+      ]
+     },
+     "WS": {
+      "TP": 46,
+      "recall": 0.121,
+      "chance": 0.033,
+      "excess": 0.088,
+      "excess_ci": [
+       0.021,
+       0.173
+      ]
+     }
+    },
+    "suppressed": {
+     "n": 208,
+     "SAT": {
+      "TP": 18,
+      "recall": 0.087,
+      "chance": 0.041,
+      "excess": 0.046,
+      "excess_ci": [
+       -0.0,
+       0.142
+      ]
+     },
+     "AMS3D": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.04,
+      "excess": -0.011,
+      "excess_ci": [
+       -0.028,
+       0.016
+      ]
+     },
+     "FF3D": {
+      "TP": 28,
+      "recall": 0.135,
+      "chance": 0.065,
+      "excess": 0.07,
+      "excess_ci": [
+       0.029,
+       0.131
+      ]
+     },
+     "TreeLite3D": {
+      "TP": 4,
+      "recall": 0.019,
+      "chance": 0.032,
+      "excess": -0.013,
+      "excess_ci": [
+       -0.03,
+       0.008
+      ]
+     },
+     "WS": {
+      "TP": 6,
+      "recall": 0.029,
+      "chance": 0.009,
+      "excess": 0.02,
+      "excess_ci": [
+       -0.004,
+       0.076
+      ]
+     }
+    }
+   }
+  }
+ },
+ "alternative_orders_rule_a_3.5": {
+  "combined_cost": {
+   "SAT": {
+    "TP": 818,
+    "recall": 0.569,
+    "precision": 0.708,
+    "f1": 0.631
+   },
+   "AMS3D": {
+    "TP": 776,
+    "recall": 0.54,
+    "precision": 0.699,
+    "f1": 0.609
+   },
+   "FF3D": {
+    "TP": 725,
+    "recall": 0.505,
+    "precision": 0.694,
+    "f1": 0.584
+   },
+   "TreeLite3D": {
+    "TP": 564,
+    "recall": 0.392,
+    "precision": 0.482,
+    "f1": 0.433
+   },
+   "WS": {
+    "TP": 527,
+    "recall": 0.367,
+    "precision": 0.838,
+    "f1": 0.51
+   },
+   "SAT_minus_AMS3D": {
+    "recall": 0.029,
+    "f1": 0.022,
+    "recall_ci95": [
+     0.002,
+     0.048
+    ],
+    "f1_ci95": [
+     0.003,
+     0.038
+    ]
+   }
+  },
+  "optimal": {
+   "SAT": {
+    "TP": 829,
+    "recall": 0.577,
+    "precision": 0.717,
+    "f1": 0.639
+   },
+   "AMS3D": {
+    "TP": 785,
+    "recall": 0.546,
+    "precision": 0.707,
+    "f1": 0.616
+   },
+   "FF3D": {
+    "TP": 733,
+    "recall": 0.51,
+    "precision": 0.701,
+    "f1": 0.591
+   },
+   "TreeLite3D": {
+    "TP": 573,
+    "recall": 0.399,
+    "precision": 0.49,
+    "f1": 0.44
+   },
+   "WS": {
+    "TP": 527,
+    "recall": 0.367,
+    "precision": 0.838,
+    "f1": 0.51
+   },
+   "SAT_minus_AMS3D": {
+    "recall": 0.031,
+    "f1": 0.023,
+    "recall_ci95": [
+     0.003,
+     0.05
+    ],
+    "f1_ci95": [
+     0.004,
+     0.041
+    ]
+   }
+  },
+  "optimal_no_height_check": {
+   "SAT": 1008,
+   "AMS3D": 960,
+   "FF3D": 908,
+   "TreeLite3D": 869,
+   "WS": 593
+  }
+ }
+}

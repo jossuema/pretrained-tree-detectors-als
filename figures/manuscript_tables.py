@@ -4,9 +4,14 @@ No number in these tables is typed by hand. Usage: python3 figures/manuscript_ta
 """
 import json
 import os
+import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-E = json.load(open(os.path.join(os.path.dirname(HERE), "results", "extra_analyses.json")))
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "modal"))
+from evaluation_core import results_path  # noqa: E402
+
+# A freshly regenerated extra_analyses.json next to TREELEARN_ROOT wins over the published copy.
+E = json.load(open(results_path("extra_analyses.json")))
 MET = ("SAT", "AMS3D", "FF3D", "TreeLite3D", "WS")
 NAME = {"SAT": "SegmentAnyTree", "AMS3D": "AMS3D", "FF3D": "ForestFormer3D",
         "TreeLite3D": "TreeLite3D$^{\\dagger}$", "WS": "Watershed"}

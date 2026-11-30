@@ -1,0 +1,1976 @@
+{
+ "settings": {
+  "tolerance": 3.5,
+  "chance_replicates": 200,
+  "bootstrap": 2000,
+  "seed": 0,
+  "nulls": {
+   "uniform": null,
+   "stems, sigma 5 m": 5.0,
+   "stems, sigma 2.5 m": 2.5
+  }
+ },
+ "strata": [
+  {
+   "suppressed_below": 50,
+   "dominant_from": 300,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 848,
+     "recall": 0.807,
+     "chance": 0.55,
+     "excess": 0.257,
+     "excess_ci": [
+      0.221,
+      0.286
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 848,
+     "recall": 0.767,
+     "chance": 0.538,
+     "excess": 0.228,
+     "excess_ci": [
+      0.193,
+      0.255
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 848,
+     "recall": 0.738,
+     "chance": 0.52,
+     "excess": 0.218,
+     "excess_ci": [
+      0.171,
+      0.261
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 848,
+     "recall": 0.691,
+     "chance": 0.557,
+     "excess": 0.134,
+     "excess_ci": [
+      0.096,
+      0.166
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 848,
+     "recall": 0.571,
+     "chance": 0.335,
+     "excess": 0.236,
+     "excess_ci": [
+      0.195,
+      0.265
+     ],
+     "resamples_used": 2000
+    },
+    "n": 848
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 381,
+     "recall": 0.559,
+     "chance": 0.476,
+     "excess": 0.083,
+     "excess_ci": [
+      -0.012,
+      0.202
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 381,
+     "recall": 0.509,
+     "chance": 0.449,
+     "excess": 0.06,
+     "excess_ci": [
+      -0.042,
+      0.208
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 381,
+     "recall": 0.459,
+     "chance": 0.42,
+     "excess": 0.039,
+     "excess_ci": [
+      -0.068,
+      0.122
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 381,
+     "recall": 0.36,
+     "chance": 0.416,
+     "excess": -0.056,
+     "excess_ci": [
+      -0.155,
+      0.058
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 381,
+     "recall": 0.186,
+     "chance": 0.28,
+     "excess": -0.094,
+     "excess_ci": [
+      -0.175,
+      0.024
+     ],
+     "resamples_used": 2000
+    },
+    "n": 381
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.445,
+     "excess": -0.09,
+     "excess_ci": [
+      -0.16,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.445,
+     "excess": -0.06,
+     "excess_ci": [
+      -0.142,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.411,
+     "excess": -0.041,
+     "excess_ci": [
+      -0.087,
+      0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.464,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.095,
+      -0.002
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.275,
+     "excess": -0.112,
+     "excess_ci": [
+      -0.164,
+      -0.055
+     ],
+     "resamples_used": 2000
+    },
+    "n": 208
+   }
+  },
+  {
+   "suppressed_below": 30,
+   "dominant_from": 200,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 959,
+     "recall": 0.789,
+     "chance": 0.543,
+     "excess": 0.247,
+     "excess_ci": [
+      0.21,
+      0.282
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 959,
+     "recall": 0.748,
+     "chance": 0.529,
+     "excess": 0.218,
+     "excess_ci": [
+      0.188,
+      0.254
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 959,
+     "recall": 0.707,
+     "chance": 0.51,
+     "excess": 0.197,
+     "excess_ci": [
+      0.148,
+      0.25
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 959,
+     "recall": 0.652,
+     "chance": 0.542,
+     "excess": 0.11,
+     "excess_ci": [
+      0.081,
+      0.14
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 959,
+     "recall": 0.529,
+     "chance": 0.329,
+     "excess": 0.2,
+     "excess_ci": [
+      0.171,
+      0.228
+     ],
+     "resamples_used": 2000
+    },
+    "n": 959
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 327,
+     "recall": 0.492,
+     "chance": 0.468,
+     "excess": 0.025,
+     "excess_ci": [
+      -0.06,
+      0.151
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 327,
+     "recall": 0.462,
+     "chance": 0.443,
+     "excess": 0.018,
+     "excess_ci": [
+      -0.074,
+      0.159
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 327,
+     "recall": 0.459,
+     "chance": 0.416,
+     "excess": 0.043,
+     "excess_ci": [
+      -0.032,
+      0.089
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 327,
+     "recall": 0.367,
+     "chance": 0.414,
+     "excess": -0.047,
+     "excess_ci": [
+      -0.125,
+      0.047
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 327,
+     "recall": 0.174,
+     "chance": 0.276,
+     "excess": -0.102,
+     "excess_ci": [
+      -0.171,
+      -0.013
+     ],
+     "resamples_used": 2000
+    },
+    "n": 327
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 151,
+     "recall": 0.351,
+     "chance": 0.442,
+     "excess": -0.091,
+     "excess_ci": [
+      -0.179,
+      -0.005
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 151,
+     "recall": 0.371,
+     "chance": 0.447,
+     "excess": -0.076,
+     "excess_ci": [
+      -0.19,
+      -0.001
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 151,
+     "recall": 0.331,
+     "chance": 0.406,
+     "excess": -0.075,
+     "excess_ci": [
+      -0.11,
+      -0.035
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 151,
+     "recall": 0.43,
+     "chance": 0.477,
+     "excess": -0.047,
+     "excess_ci": [
+      -0.103,
+      0.012
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 151,
+     "recall": 0.166,
+     "chance": 0.279,
+     "excess": -0.113,
+     "excess_ci": [
+      -0.164,
+      -0.058
+     ],
+     "resamples_used": 2000
+    },
+    "n": 151
+   }
+  },
+  {
+   "suppressed_below": 70,
+   "dominant_from": 400,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 777,
+     "recall": 0.819,
+     "chance": 0.553,
+     "excess": 0.265,
+     "excess_ci": [
+      0.227,
+      0.295
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 777,
+     "recall": 0.779,
+     "chance": 0.543,
+     "excess": 0.235,
+     "excess_ci": [
+      0.19,
+      0.265
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 777,
+     "recall": 0.744,
+     "chance": 0.525,
+     "excess": 0.219,
+     "excess_ci": [
+      0.166,
+      0.262
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 777,
+     "recall": 0.704,
+     "chance": 0.565,
+     "excess": 0.139,
+     "excess_ci": [
+      0.089,
+      0.175
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 777,
+     "recall": 0.598,
+     "chance": 0.338,
+     "excess": 0.26,
+     "excess_ci": [
+      0.208,
+      0.295
+     ],
+     "resamples_used": 2000
+    },
+    "n": 777
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 412,
+     "recall": 0.602,
+     "chance": 0.484,
+     "excess": 0.118,
+     "excess_ci": [
+      0.018,
+      0.239
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 412,
+     "recall": 0.551,
+     "chance": 0.458,
+     "excess": 0.093,
+     "excess_ci": [
+      -0.022,
+      0.257
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 412,
+     "recall": 0.51,
+     "chance": 0.429,
+     "excess": 0.08,
+     "excess_ci": [
+      -0.007,
+      0.172
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 412,
+     "recall": 0.396,
+     "chance": 0.426,
+     "excess": -0.031,
+     "excess_ci": [
+      -0.123,
+      0.085
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 412,
+     "recall": 0.209,
+     "chance": 0.285,
+     "excess": -0.076,
+     "excess_ci": [
+      -0.169,
+      0.065
+     ],
+     "resamples_used": 2000
+    },
+    "n": 412
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 248,
+     "recall": 0.351,
+     "chance": 0.445,
+     "excess": -0.094,
+     "excess_ci": [
+      -0.16,
+      -0.018
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 248,
+     "recall": 0.371,
+     "chance": 0.441,
+     "excess": -0.07,
+     "excess_ci": [
+      -0.146,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 248,
+     "recall": 0.363,
+     "chance": 0.409,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.09,
+      -0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 248,
+     "recall": 0.403,
+     "chance": 0.453,
+     "excess": -0.05,
+     "excess_ci": [
+      -0.097,
+      0.0
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 248,
+     "recall": 0.153,
+     "chance": 0.274,
+     "excess": -0.12,
+     "excess_ci": [
+      -0.164,
+      -0.069
+     ],
+     "resamples_used": 2000
+    },
+    "n": 248
+   }
+  },
+  {
+   "suppressed_below": 30,
+   "dominant_from": 300,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 848,
+     "recall": 0.807,
+     "chance": 0.55,
+     "excess": 0.257,
+     "excess_ci": [
+      0.221,
+      0.286
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 848,
+     "recall": 0.767,
+     "chance": 0.538,
+     "excess": 0.228,
+     "excess_ci": [
+      0.193,
+      0.255
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 848,
+     "recall": 0.738,
+     "chance": 0.52,
+     "excess": 0.218,
+     "excess_ci": [
+      0.171,
+      0.261
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 848,
+     "recall": 0.691,
+     "chance": 0.557,
+     "excess": 0.134,
+     "excess_ci": [
+      0.096,
+      0.166
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 848,
+     "recall": 0.571,
+     "chance": 0.335,
+     "excess": 0.236,
+     "excess_ci": [
+      0.195,
+      0.265
+     ],
+     "resamples_used": 2000
+    },
+    "n": 848
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 438,
+     "recall": 0.534,
+     "chance": 0.473,
+     "excess": 0.061,
+     "excess_ci": [
+      -0.021,
+      0.186
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 438,
+     "recall": 0.498,
+     "chance": 0.448,
+     "excess": 0.05,
+     "excess_ci": [
+      -0.044,
+      0.197
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 438,
+     "recall": 0.461,
+     "chance": 0.421,
+     "excess": 0.04,
+     "excess_ci": [
+      -0.061,
+      0.117
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 438,
+     "recall": 0.363,
+     "chance": 0.417,
+     "excess": -0.054,
+     "excess_ci": [
+      -0.139,
+      0.053
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 438,
+     "recall": 0.183,
+     "chance": 0.278,
+     "excess": -0.096,
+     "excess_ci": [
+      -0.167,
+      0.014
+     ],
+     "resamples_used": 2000
+    },
+    "n": 438
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 151,
+     "recall": 0.351,
+     "chance": 0.442,
+     "excess": -0.091,
+     "excess_ci": [
+      -0.179,
+      -0.005
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 151,
+     "recall": 0.371,
+     "chance": 0.447,
+     "excess": -0.076,
+     "excess_ci": [
+      -0.19,
+      -0.001
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 151,
+     "recall": 0.331,
+     "chance": 0.406,
+     "excess": -0.075,
+     "excess_ci": [
+      -0.11,
+      -0.035
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 151,
+     "recall": 0.43,
+     "chance": 0.477,
+     "excess": -0.047,
+     "excess_ci": [
+      -0.103,
+      0.012
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 151,
+     "recall": 0.166,
+     "chance": 0.279,
+     "excess": -0.113,
+     "excess_ci": [
+      -0.164,
+      -0.058
+     ],
+     "resamples_used": 2000
+    },
+    "n": 151
+   }
+  },
+  {
+   "suppressed_below": 70,
+   "dominant_from": 300,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 848,
+     "recall": 0.807,
+     "chance": 0.55,
+     "excess": 0.257,
+     "excess_ci": [
+      0.221,
+      0.286
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 848,
+     "recall": 0.767,
+     "chance": 0.538,
+     "excess": 0.228,
+     "excess_ci": [
+      0.193,
+      0.255
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 848,
+     "recall": 0.738,
+     "chance": 0.52,
+     "excess": 0.218,
+     "excess_ci": [
+      0.171,
+      0.261
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 848,
+     "recall": 0.691,
+     "chance": 0.557,
+     "excess": 0.134,
+     "excess_ci": [
+      0.096,
+      0.166
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 848,
+     "recall": 0.571,
+     "chance": 0.335,
+     "excess": 0.236,
+     "excess_ci": [
+      0.195,
+      0.265
+     ],
+     "resamples_used": 2000
+    },
+    "n": 848
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 341,
+     "recall": 0.587,
+     "chance": 0.48,
+     "excess": 0.107,
+     "excess_ci": [
+      0.001,
+      0.231
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 341,
+     "recall": 0.534,
+     "chance": 0.453,
+     "excess": 0.081,
+     "excess_ci": [
+      -0.036,
+      0.247
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 341,
+     "recall": 0.475,
+     "chance": 0.423,
+     "excess": 0.052,
+     "excess_ci": [
+      -0.059,
+      0.145
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 341,
+     "recall": 0.364,
+     "chance": 0.418,
+     "excess": -0.054,
+     "excess_ci": [
+      -0.152,
+      0.059
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 341,
+     "recall": 0.196,
+     "chance": 0.282,
+     "excess": -0.086,
+     "excess_ci": [
+      -0.171,
+      0.041
+     ],
+     "resamples_used": 2000
+    },
+    "n": 341
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 248,
+     "recall": 0.351,
+     "chance": 0.445,
+     "excess": -0.094,
+     "excess_ci": [
+      -0.16,
+      -0.018
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 248,
+     "recall": 0.371,
+     "chance": 0.441,
+     "excess": -0.07,
+     "excess_ci": [
+      -0.146,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 248,
+     "recall": 0.363,
+     "chance": 0.409,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.09,
+      -0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 248,
+     "recall": 0.403,
+     "chance": 0.453,
+     "excess": -0.05,
+     "excess_ci": [
+      -0.097,
+      0.0
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 248,
+     "recall": 0.153,
+     "chance": 0.274,
+     "excess": -0.12,
+     "excess_ci": [
+      -0.164,
+      -0.069
+     ],
+     "resamples_used": 2000
+    },
+    "n": 248
+   }
+  },
+  {
+   "suppressed_below": 50,
+   "dominant_from": 200,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 959,
+     "recall": 0.789,
+     "chance": 0.543,
+     "excess": 0.247,
+     "excess_ci": [
+      0.21,
+      0.282
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 959,
+     "recall": 0.748,
+     "chance": 0.529,
+     "excess": 0.218,
+     "excess_ci": [
+      0.188,
+      0.254
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 959,
+     "recall": 0.707,
+     "chance": 0.51,
+     "excess": 0.197,
+     "excess_ci": [
+      0.148,
+      0.25
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 959,
+     "recall": 0.652,
+     "chance": 0.542,
+     "excess": 0.11,
+     "excess_ci": [
+      0.081,
+      0.14
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 959,
+     "recall": 0.529,
+     "chance": 0.329,
+     "excess": 0.2,
+     "excess_ci": [
+      0.171,
+      0.228
+     ],
+     "resamples_used": 2000
+    },
+    "n": 959
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 270,
+     "recall": 0.519,
+     "chance": 0.47,
+     "excess": 0.048,
+     "excess_ci": [
+      -0.045,
+      0.172
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 270,
+     "recall": 0.47,
+     "chance": 0.444,
+     "excess": 0.026,
+     "excess_ci": [
+      -0.088,
+      0.166
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 270,
+     "recall": 0.456,
+     "chance": 0.414,
+     "excess": 0.041,
+     "excess_ci": [
+      -0.04,
+      0.091
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 270,
+     "recall": 0.363,
+     "chance": 0.411,
+     "excess": -0.048,
+     "excess_ci": [
+      -0.141,
+      0.054
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 270,
+     "recall": 0.178,
+     "chance": 0.278,
+     "excess": -0.101,
+     "excess_ci": [
+      -0.191,
+      -0.005
+     ],
+     "resamples_used": 2000
+    },
+    "n": 270
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.445,
+     "excess": -0.09,
+     "excess_ci": [
+      -0.16,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.445,
+     "excess": -0.06,
+     "excess_ci": [
+      -0.142,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.411,
+     "excess": -0.041,
+     "excess_ci": [
+      -0.087,
+      0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.464,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.095,
+      -0.002
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.275,
+     "excess": -0.112,
+     "excess_ci": [
+      -0.164,
+      -0.055
+     ],
+     "resamples_used": 2000
+    },
+    "n": 208
+   }
+  },
+  {
+   "suppressed_below": 50,
+   "dominant_from": 400,
+   "crown_base": 0.4,
+   "dominant": {
+    "SAT": {
+     "n": 777,
+     "recall": 0.819,
+     "chance": 0.553,
+     "excess": 0.265,
+     "excess_ci": [
+      0.227,
+      0.295
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 777,
+     "recall": 0.779,
+     "chance": 0.543,
+     "excess": 0.235,
+     "excess_ci": [
+      0.19,
+      0.265
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 777,
+     "recall": 0.744,
+     "chance": 0.525,
+     "excess": 0.219,
+     "excess_ci": [
+      0.166,
+      0.262
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 777,
+     "recall": 0.704,
+     "chance": 0.565,
+     "excess": 0.139,
+     "excess_ci": [
+      0.089,
+      0.175
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 777,
+     "recall": 0.598,
+     "chance": 0.338,
+     "excess": 0.26,
+     "excess_ci": [
+      0.208,
+      0.295
+     ],
+     "resamples_used": 2000
+    },
+    "n": 777
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 452,
+     "recall": 0.577,
+     "chance": 0.481,
+     "excess": 0.097,
+     "excess_ci": [
+      0.005,
+      0.214
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 452,
+     "recall": 0.529,
+     "chance": 0.454,
+     "excess": 0.074,
+     "excess_ci": [
+      -0.026,
+      0.223
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 452,
+     "recall": 0.493,
+     "chance": 0.426,
+     "excess": 0.067,
+     "excess_ci": [
+      -0.02,
+      0.151
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 452,
+     "recall": 0.389,
+     "chance": 0.424,
+     "excess": -0.034,
+     "excess_ci": [
+      -0.128,
+      0.083
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 452,
+     "recall": 0.199,
+     "chance": 0.283,
+     "excess": -0.084,
+     "excess_ci": [
+      -0.169,
+      0.048
+     ],
+     "resamples_used": 2000
+    },
+    "n": 452
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.445,
+     "excess": -0.09,
+     "excess_ci": [
+      -0.16,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.445,
+     "excess": -0.06,
+     "excess_ci": [
+      -0.142,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.411,
+     "excess": -0.041,
+     "excess_ci": [
+      -0.087,
+      0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.464,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.095,
+      -0.002
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.275,
+     "excess": -0.112,
+     "excess_ci": [
+      -0.164,
+      -0.055
+     ],
+     "resamples_used": 2000
+    },
+    "n": 208
+   }
+  },
+  {
+   "suppressed_below": 50,
+   "dominant_from": 300,
+   "crown_base": 0.3,
+   "dominant": {
+    "SAT": {
+     "n": 862,
+     "recall": 0.809,
+     "chance": 0.549,
+     "excess": 0.26,
+     "excess_ci": [
+      0.224,
+      0.291
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 862,
+     "recall": 0.767,
+     "chance": 0.537,
+     "excess": 0.23,
+     "excess_ci": [
+      0.194,
+      0.258
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 862,
+     "recall": 0.739,
+     "chance": 0.518,
+     "excess": 0.221,
+     "excess_ci": [
+      0.173,
+      0.266
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 862,
+     "recall": 0.687,
+     "chance": 0.554,
+     "excess": 0.133,
+     "excess_ci": [
+      0.096,
+      0.162
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 862,
+     "recall": 0.568,
+     "chance": 0.334,
+     "excess": 0.234,
+     "excess_ci": [
+      0.196,
+      0.264
+     ],
+     "resamples_used": 2000
+    },
+    "n": 862
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 371,
+     "recall": 0.544,
+     "chance": 0.475,
+     "excess": 0.07,
+     "excess_ci": [
+      -0.021,
+      0.182
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 371,
+     "recall": 0.496,
+     "chance": 0.448,
+     "excess": 0.048,
+     "excess_ci": [
+      -0.05,
+      0.196
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 371,
+     "recall": 0.447,
+     "chance": 0.421,
+     "excess": 0.027,
+     "excess_ci": [
+      -0.077,
+      0.102
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 371,
+     "recall": 0.361,
+     "chance": 0.416,
+     "excess": -0.055,
+     "excess_ci": [
+      -0.142,
+      0.055
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 371,
+     "recall": 0.175,
+     "chance": 0.28,
+     "excess": -0.104,
+     "excess_ci": [
+      -0.179,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "n": 371
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 204,
+     "recall": 0.353,
+     "chance": 0.445,
+     "excess": -0.093,
+     "excess_ci": [
+      -0.166,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 204,
+     "recall": 0.387,
+     "chance": 0.446,
+     "excess": -0.058,
+     "excess_ci": [
+      -0.141,
+      0.006
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 204,
+     "recall": 0.368,
+     "chance": 0.411,
+     "excess": -0.043,
+     "excess_ci": [
+      -0.086,
+      -0.001
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 204,
+     "recall": 0.412,
+     "chance": 0.466,
+     "excess": -0.054,
+     "excess_ci": [
+      -0.112,
+      0.0
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 204,
+     "recall": 0.167,
+     "chance": 0.276,
+     "excess": -0.109,
+     "excess_ci": [
+      -0.161,
+      -0.054
+     ],
+     "resamples_used": 2000
+    },
+    "n": 204
+   }
+  },
+  {
+   "suppressed_below": 50,
+   "dominant_from": 300,
+   "crown_base": 0.5,
+   "dominant": {
+    "SAT": {
+     "n": 822,
+     "recall": 0.805,
+     "chance": 0.55,
+     "excess": 0.255,
+     "excess_ci": [
+      0.217,
+      0.285
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 822,
+     "recall": 0.764,
+     "chance": 0.539,
+     "excess": 0.225,
+     "excess_ci": [
+      0.188,
+      0.252
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 822,
+     "recall": 0.74,
+     "chance": 0.521,
+     "excess": 0.218,
+     "excess_ci": [
+      0.167,
+      0.262
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 822,
+     "recall": 0.695,
+     "chance": 0.559,
+     "excess": 0.136,
+     "excess_ci": [
+      0.094,
+      0.168
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 822,
+     "recall": 0.578,
+     "chance": 0.335,
+     "excess": 0.243,
+     "excess_ci": [
+      0.199,
+      0.273
+     ],
+     "resamples_used": 2000
+    },
+    "n": 822
+   },
+   "intermediate": {
+    "SAT": {
+     "n": 397,
+     "recall": 0.582,
+     "chance": 0.478,
+     "excess": 0.103,
+     "excess_ci": [
+      0.01,
+      0.22
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 397,
+     "recall": 0.537,
+     "chance": 0.453,
+     "excess": 0.084,
+     "excess_ci": [
+      -0.02,
+      0.233
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 397,
+     "recall": 0.469,
+     "chance": 0.423,
+     "excess": 0.046,
+     "excess_ci": [
+      -0.059,
+      0.132
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 397,
+     "recall": 0.378,
+     "chance": 0.42,
+     "excess": -0.042,
+     "excess_ci": [
+      -0.137,
+      0.066
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 397,
+     "recall": 0.196,
+     "chance": 0.283,
+     "excess": -0.086,
+     "excess_ci": [
+      -0.174,
+      0.044
+     ],
+     "resamples_used": 2000
+    },
+    "n": 397
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 218,
+     "recall": 0.358,
+     "chance": 0.448,
+     "excess": -0.09,
+     "excess_ci": [
+      -0.163,
+      -0.008
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 218,
+     "recall": 0.381,
+     "chance": 0.445,
+     "excess": -0.065,
+     "excess_ci": [
+      -0.146,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 218,
+     "recall": 0.385,
+     "chance": 0.412,
+     "excess": -0.027,
+     "excess_ci": [
+      -0.072,
+      0.018
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 218,
+     "recall": 0.408,
+     "chance": 0.461,
+     "excess": -0.053,
+     "excess_ci": [
+      -0.092,
+      -0.013
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 218,
+     "recall": 0.165,
+     "chance": 0.277,
+     "excess": -0.112,
+     "excess_ci": [
+      -0.159,
+      -0.059
+     ],
+     "resamples_used": 2000
+    },
+    "n": 218
+   }
+  }
+ ],
+ "nulls": {
+  "uniform": {
+   "all": {
+    "SAT": {
+     "n": 1437,
+     "recall": 0.676,
+     "chance": 0.515,
+     "excess": 0.161,
+     "excess_ci": [
+      0.125,
+      0.209
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 1437,
+     "recall": 0.643,
+     "chance": 0.501,
+     "excess": 0.142,
+     "excess_ci": [
+      0.11,
+      0.184
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 1437,
+     "recall": 0.611,
+     "chance": 0.478,
+     "excess": 0.133,
+     "excess_ci": [
+      0.089,
+      0.173
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 1437,
+     "recall": 0.564,
+     "chance": 0.506,
+     "excess": 0.058,
+     "excess_ci": [
+      0.041,
+      0.086
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 1437,
+     "recall": 0.41,
+     "chance": 0.312,
+     "excess": 0.098,
+     "excess_ci": [
+      0.073,
+      0.13
+     ],
+     "resamples_used": 2000
+    }
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.445,
+     "excess": -0.09,
+     "excess_ci": [
+      -0.16,
+      -0.011
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.445,
+     "excess": -0.06,
+     "excess_ci": [
+      -0.142,
+      0.003
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.411,
+     "excess": -0.041,
+     "excess_ci": [
+      -0.087,
+      0.005
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.464,
+     "excess": -0.046,
+     "excess_ci": [
+      -0.095,
+      -0.002
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.275,
+     "excess": -0.112,
+     "excess_ci": [
+      -0.164,
+      -0.055
+     ],
+     "resamples_used": 2000
+    }
+   }
+  },
+  "stems, sigma 5 m": {
+   "all": {
+    "SAT": {
+     "n": 1437,
+     "recall": 0.676,
+     "chance": 0.556,
+     "excess": 0.12,
+     "excess_ci": [
+      0.092,
+      0.15
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 1437,
+     "recall": 0.643,
+     "chance": 0.54,
+     "excess": 0.103,
+     "excess_ci": [
+      0.079,
+      0.131
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 1437,
+     "recall": 0.611,
+     "chance": 0.516,
+     "excess": 0.095,
+     "excess_ci": [
+      0.056,
+      0.126
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 1437,
+     "recall": 0.564,
+     "chance": 0.542,
+     "excess": 0.022,
+     "excess_ci": [
+      0.009,
+      0.041
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 1437,
+     "recall": 0.41,
+     "chance": 0.337,
+     "excess": 0.072,
+     "excess_ci": [
+      0.05,
+      0.097
+     ],
+     "resamples_used": 2000
+    }
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.496,
+     "excess": -0.141,
+     "excess_ci": [
+      -0.213,
+      -0.052
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.502,
+     "excess": -0.117,
+     "excess_ci": [
+      -0.17,
+      -0.07
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.459,
+     "excess": -0.089,
+     "excess_ci": [
+      -0.134,
+      -0.035
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.52,
+     "excess": -0.102,
+     "excess_ci": [
+      -0.139,
+      -0.058
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.314,
+     "excess": -0.151,
+     "excess_ci": [
+      -0.208,
+      -0.084
+     ],
+     "resamples_used": 2000
+    }
+   }
+  },
+  "stems, sigma 2.5 m": {
+   "all": {
+    "SAT": {
+     "n": 1437,
+     "recall": 0.676,
+     "chance": 0.612,
+     "excess": 0.064,
+     "excess_ci": [
+      0.036,
+      0.086
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 1437,
+     "recall": 0.643,
+     "chance": 0.597,
+     "excess": 0.046,
+     "excess_ci": [
+      0.024,
+      0.068
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 1437,
+     "recall": 0.611,
+     "chance": 0.567,
+     "excess": 0.044,
+     "excess_ci": [
+      0.004,
+      0.069
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 1437,
+     "recall": 0.564,
+     "chance": 0.593,
+     "excess": -0.029,
+     "excess_ci": [
+      -0.046,
+      -0.012
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 1437,
+     "recall": 0.41,
+     "chance": 0.373,
+     "excess": 0.037,
+     "excess_ci": [
+      0.013,
+      0.056
+     ],
+     "resamples_used": 2000
+    }
+   },
+   "suppressed": {
+    "SAT": {
+     "n": 208,
+     "recall": 0.356,
+     "chance": 0.573,
+     "excess": -0.217,
+     "excess_ci": [
+      -0.289,
+      -0.131
+     ],
+     "resamples_used": 2000
+    },
+    "AMS3D": {
+     "n": 208,
+     "recall": 0.385,
+     "chance": 0.575,
+     "excess": -0.19,
+     "excess_ci": [
+      -0.236,
+      -0.151
+     ],
+     "resamples_used": 2000
+    },
+    "FF3D": {
+     "n": 208,
+     "recall": 0.37,
+     "chance": 0.526,
+     "excess": -0.155,
+     "excess_ci": [
+      -0.203,
+      -0.1
+     ],
+     "resamples_used": 2000
+    },
+    "TreeLite3D": {
+     "n": 208,
+     "recall": 0.418,
+     "chance": 0.593,
+     "excess": -0.174,
+     "excess_ci": [
+      -0.218,
+      -0.12
+     ],
+     "resamples_used": 2000
+    },
+    "WS": {
+     "n": 208,
+     "recall": 0.163,
+     "chance": 0.359,
+     "excess": -0.196,
+     "excess_ci": [
+      -0.255,
+      -0.122
+     ],
+     "resamples_used": 2000
+    }
+   }
+  }
+ }
+}

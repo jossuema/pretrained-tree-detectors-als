@@ -44,13 +44,15 @@ results/    aggregated and per-plot numbers, no coordinates
 | Detection table: recall, precision, F1 and excess over chance, with intervals | `analysis/extra_analyses.py`, `figures/manuscript_tables.py` | `extra_analyses.json` |
 | Paired differences against SegmentAnyTree, plain and stratified by site | `analysis/extra_analyses.py`, `analysis/paired_comparison.py` | `extra_analyses.json`, `paired_comparison.json` |
 | Crown strata and species, with the chance floor of each stratum | `analysis/main_evaluation.py`, `analysis/extra_analyses.py`, `analysis/species_recall.py`, `analysis/species_table.py` | `main_evaluation.json`, `extra_analyses.json`, `species_recall.json` |
+| Strata with other return thresholds and crown bases; chance floor with detections thrown around the stems | `analysis/strata_null_sensitivity.py` | `strata_null_sensitivity.json` |
 | TreeLite3D: published and retuned clustering, leave one plot out and leave one site out | `analysis/treelite_results.py`, `analysis/extra_analyses.py`, `modal/run_treelite.py` | `treelite_evaluation.json`, `extra_analyses.json` |
 | AMS3D chosen by its own protocol, by an oracle, and on the other plots of the same site or of both sites | `analysis/review_checks.py`, `analysis/ams3d_grid.py` | `review_checks.json`, `ams3d_grid.json` |
 | Watershed grid | `modal/watershed_sweep.py` | `watershed_sweep.json` |
+| AMS3D and watershed grids rescored: F1 range within each plot, best fixed configuration, own, oracle and validated choices against SegmentAnyTree, and the 7.5 cm diameter threshold | `analysis/classical_variants.py` | `classical_variants.json` |
 | Matching tolerance, optimal assignment and scored region | `analysis/main_evaluation.py`, `analysis/review_checks2.py`, `modal/single_protocol_metrics.py` | `main_evaluation.json`, `consistent_results.json` |
-| Chance floor by tolerance | `analysis/chance_floor.py` | `chance_floor.json` |
+| Chance floor by tolerance (40 replicates per plot) | `analysis/chance_floor.py --tolerances` | `chance_floor.json` |
 | Crown Jaccard index | `analysis/crown_jaccard.py`, `modal/jaccard.py` | `crown_jaccard.json`, `jaccard.json` |
-| Computing cost | `analysis/measure_runtimes.py`, `analysis/runtime_table.py` | `measure_runtimes.json`, `runtime_summary.json` |
+| Computing cost | `analysis/measure_runtimes.py`, `analysis/runtime_table.py` | `measure_runtimes.json`, `gpu_runtimes.json`, `runtime_summary.json` |
 | Per-plot appendix table | `analysis/extra_analyses.py`, `figures/manuscript_tables.py` | `extra_analyses.json` |
 
 `analysis/measure_runtimes.py` times the mean shift itself, so it needs the AMS3D
@@ -91,10 +93,13 @@ python3 analysis/main_evaluation.py           # main counts, matching, region, t
 python3 analysis/species_recall.py            # recall by species
 python3 analysis/crown_jaccard.py             # crown overlap index
 python3 analysis/paired_comparison.py         # paired differences against SegmentAnyTree
-python3 analysis/chance_floor.py              # what a uniform detector recovers, per method
+python3 analysis/chance_floor.py --tolerances # what a uniform detector recovers, per method and tolerance
 python3 analysis/ams3d_grid.py                # the mean shift's 25 configurations per plot
 python3 analysis/review_checks.py             # AMS3D choices, equivalence, optimal matching
 python3 analysis/extra_analyses.py            # intervals, chance per plot and stratum, per-plot table
+python3 analysis/classical_variants.py        # classical grids rescored, choice variants, diameter threshold
+python3 analysis/strata_null_sensitivity.py   # other stratum thresholds, chance thrown around the stems
+python3 analysis/runtime_table.py             # computing cost, CPU measured here and GPU from gpu_runtimes.json
 python3 figures/manuscript_tables.py          # LaTeX rows of the detection and per-plot tables
 ```
 

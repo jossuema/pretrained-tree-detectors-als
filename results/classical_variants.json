@@ -1,0 +1,518 @@
+{
+ "settings": {
+  "tolerance": 3.5,
+  "bootstrap": 2000,
+  "seed": 0,
+  "stratified": false
+ },
+ "AMS3D": {
+  "grid": {
+   "f1_range_within_plot": {
+    "median": 0.107,
+    "min": 0.02,
+    "max": 0.534
+   },
+   "used_is_best_by_this_f1": 4,
+   "plots": 22,
+   "best_fixed_configuration": {
+    "name": "grid position m1 5/5, m2 5/5",
+    "TP": 907,
+    "ND": 1068,
+    "NR": 1437,
+    "recall": 0.6312,
+    "precision": 0.8493,
+    "f1": 0.7242
+   }
+  },
+  "own": {
+   "Chamrousse": {
+    "TP": 575,
+    "ND": 690,
+    "NR": 894,
+    "recall": 0.6432,
+    "precision": 0.8333,
+    "f1": 0.726,
+    "sat_minus": {
+     "recall": 0.064,
+     "recall_ci": [
+      0.02,
+      0.089
+     ],
+     "f1": 0.032,
+     "f1_ci": [
+      -0.0,
+      0.052
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 349,
+    "ND": 420,
+    "NR": 543,
+    "recall": 0.6427,
+    "precision": 0.831,
+    "f1": 0.7248,
+    "sat_minus": {
+     "recall": -0.018,
+     "recall_ci": [
+      -0.066,
+      0.021
+     ],
+     "f1": 0.008,
+     "f1_ci": [
+      -0.022,
+      0.042
+     ]
+    }
+   },
+   "Both": {
+    "TP": 924,
+    "ND": 1110,
+    "NR": 1437,
+    "recall": 0.643,
+    "precision": 0.8324,
+    "f1": 0.7256,
+    "sat_minus": {
+     "recall": 0.033,
+     "recall_ci": [
+      -0.014,
+      0.06
+     ],
+     "f1": 0.023,
+     "f1_ci": [
+      -0.001,
+      0.041
+     ]
+    }
+   }
+  },
+  "oracle": {
+   "Chamrousse": {
+    "TP": 604,
+    "ND": 736,
+    "NR": 894,
+    "recall": 0.6756,
+    "precision": 0.8207,
+    "f1": 0.7411,
+    "sat_minus": {
+     "recall": 0.031,
+     "recall_ci": [
+      -0.046,
+      0.064
+     ],
+     "f1": 0.017,
+     "f1_ci": [
+      -0.016,
+      0.03
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 409,
+    "ND": 499,
+    "NR": 543,
+    "recall": 0.7532,
+    "precision": 0.8196,
+    "f1": 0.785,
+    "sat_minus": {
+     "recall": -0.129,
+     "recall_ci": [
+      -0.203,
+      -0.044
+     ],
+     "f1": -0.052,
+     "f1_ci": [
+      -0.091,
+      -0.006
+     ]
+    }
+   },
+   "Both": {
+    "TP": 1013,
+    "ND": 1235,
+    "NR": 1437,
+    "recall": 0.7049,
+    "precision": 0.8202,
+    "f1": 0.7582,
+    "sat_minus": {
+     "recall": -0.029,
+     "recall_ci": [
+      -0.119,
+      0.024
+     ],
+     "f1": -0.009,
+     "f1_ci": [
+      -0.048,
+      0.014
+     ]
+    }
+   }
+  },
+  "validated": {
+   "Chamrousse": {
+    "TP": 567,
+    "ND": 684,
+    "NR": 894,
+    "recall": 0.6342,
+    "precision": 0.8289,
+    "f1": 0.7186,
+    "sat_minus": {
+     "recall": 0.073,
+     "recall_ci": [
+      0.028,
+      0.094
+     ],
+     "f1": 0.039,
+     "f1_ci": [
+      0.006,
+      0.059
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 334,
+    "ND": 415,
+    "NR": 543,
+    "recall": 0.6151,
+    "precision": 0.8048,
+    "f1": 0.6973,
+    "sat_minus": {
+     "recall": 0.009,
+     "recall_ci": [
+      -0.021,
+      0.041
+     ],
+     "f1": 0.036,
+     "f1_ci": [
+      -0.001,
+      0.082
+     ]
+    }
+   },
+   "Both": {
+    "TP": 901,
+    "ND": 1099,
+    "NR": 1437,
+    "recall": 0.627,
+    "precision": 0.8198,
+    "f1": 0.7106,
+    "sat_minus": {
+     "recall": 0.049,
+     "recall_ci": [
+      0.01,
+      0.072
+     ],
+     "f1": 0.038,
+     "f1_ci": [
+      0.015,
+      0.061
+     ]
+    }
+   }
+  }
+ },
+ "WS": {
+  "grid": {
+   "f1_range_within_plot": {
+    "median": 0.221,
+    "min": 0.045,
+    "max": 0.358
+   },
+   "used_is_best_by_this_f1": 22,
+   "plots": 22,
+   "best_fixed_configuration": {
+    "name": "hmin=1.0 mindist=1.0",
+    "TP": 592,
+    "ND": 644,
+    "NR": 1437,
+    "recall": 0.412,
+    "precision": 0.9193,
+    "f1": 0.569
+   }
+  },
+  "own": {
+   "Chamrousse": {
+    "TP": 386,
+    "ND": 424,
+    "NR": 894,
+    "recall": 0.4318,
+    "precision": 0.9104,
+    "f1": 0.5857,
+    "sat_minus": {
+     "recall": 0.275,
+     "recall_ci": [
+      0.21,
+      0.305
+     ],
+     "f1": 0.172,
+     "f1_ci": [
+      0.122,
+      0.205
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 203,
+    "ND": 205,
+    "NR": 543,
+    "recall": 0.3738,
+    "precision": 0.9902,
+    "f1": 0.5428,
+    "sat_minus": {
+     "recall": 0.25,
+     "recall_ci": [
+      0.204,
+      0.299
+     ],
+     "f1": 0.19,
+     "f1_ci": [
+      0.146,
+      0.224
+     ]
+    }
+   },
+   "Both": {
+    "TP": 589,
+    "ND": 629,
+    "NR": 1437,
+    "recall": 0.4099,
+    "precision": 0.9364,
+    "f1": 0.5702,
+    "sat_minus": {
+     "recall": 0.266,
+     "recall_ci": [
+      0.221,
+      0.293
+     ],
+     "f1": 0.179,
+     "f1_ci": [
+      0.147,
+      0.205
+     ]
+    }
+   }
+  },
+  "oracle": {
+   "Chamrousse": {
+    "TP": 386,
+    "ND": 424,
+    "NR": 894,
+    "recall": 0.4318,
+    "precision": 0.9104,
+    "f1": 0.5857,
+    "sat_minus": {
+     "recall": 0.275,
+     "recall_ci": [
+      0.21,
+      0.305
+     ],
+     "f1": 0.172,
+     "f1_ci": [
+      0.122,
+      0.205
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 203,
+    "ND": 205,
+    "NR": 543,
+    "recall": 0.3738,
+    "precision": 0.9902,
+    "f1": 0.5428,
+    "sat_minus": {
+     "recall": 0.25,
+     "recall_ci": [
+      0.204,
+      0.299
+     ],
+     "f1": 0.19,
+     "f1_ci": [
+      0.146,
+      0.224
+     ]
+    }
+   },
+   "Both": {
+    "TP": 589,
+    "ND": 629,
+    "NR": 1437,
+    "recall": 0.4099,
+    "precision": 0.9364,
+    "f1": 0.5702,
+    "sat_minus": {
+     "recall": 0.266,
+     "recall_ci": [
+      0.221,
+      0.293
+     ],
+     "f1": 0.179,
+     "f1_ci": [
+      0.147,
+      0.205
+     ]
+    }
+   }
+  },
+  "validated": {
+   "Chamrousse": {
+    "TP": 389,
+    "ND": 439,
+    "NR": 894,
+    "recall": 0.4351,
+    "precision": 0.8861,
+    "f1": 0.5836,
+    "sat_minus": {
+     "recall": 0.272,
+     "recall_ci": [
+      0.207,
+      0.302
+     ],
+     "f1": 0.174,
+     "f1_ci": [
+      0.123,
+      0.209
+     ]
+    }
+   },
+   "Pellizzano": {
+    "TP": 202,
+    "ND": 204,
+    "NR": 543,
+    "recall": 0.372,
+    "precision": 0.9902,
+    "f1": 0.5408,
+    "sat_minus": {
+     "recall": 0.252,
+     "recall_ci": [
+      0.208,
+      0.3
+     ],
+     "f1": 0.192,
+     "f1_ci": [
+      0.148,
+      0.225
+     ]
+    }
+   },
+   "Both": {
+    "TP": 591,
+    "ND": 643,
+    "NR": 1437,
+    "recall": 0.4113,
+    "precision": 0.9191,
+    "f1": 0.5683,
+    "sat_minus": {
+     "recall": 0.264,
+     "recall_ci": [
+      0.221,
+      0.291
+     ],
+     "f1": 0.181,
+     "f1_ci": [
+      0.149,
+      0.207
+     ]
+    }
+   }
+  }
+ },
+ "dbh_7_5": {
+  "Chamrousse": {
+   "SAT": {
+    "recall": 0.707,
+    "NR": 894,
+    "recall_thick": 0.707,
+    "NR_thick": 894
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "NR": 894,
+    "recall_thick": 0.643,
+    "NR_thick": 894
+   },
+   "FF3D": {
+    "recall": 0.6,
+    "NR": 894,
+    "recall_thick": 0.6,
+    "NR_thick": 894
+   },
+   "TreeLite3D": {
+    "recall": 0.494,
+    "NR": 894,
+    "recall_thick": 0.494,
+    "NR_thick": 894
+   },
+   "WS": {
+    "recall": 0.432,
+    "NR": 894,
+    "recall_thick": 0.432,
+    "NR_thick": 894
+   }
+  },
+  "Pellizzano": {
+   "SAT": {
+    "recall": 0.624,
+    "NR": 543,
+    "recall_thick": 0.686,
+    "NR_thick": 459
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "NR": 543,
+    "recall_thick": 0.691,
+    "NR_thick": 459
+   },
+   "FF3D": {
+    "recall": 0.63,
+    "NR": 543,
+    "recall_thick": 0.678,
+    "NR_thick": 459
+   },
+   "TreeLite3D": {
+    "recall": 0.678,
+    "NR": 543,
+    "recall_thick": 0.719,
+    "NR_thick": 459
+   },
+   "WS": {
+    "recall": 0.374,
+    "NR": 543,
+    "recall_thick": 0.427,
+    "NR_thick": 459
+   }
+  },
+  "Both": {
+   "SAT": {
+    "recall": 0.676,
+    "NR": 1437,
+    "recall_thick": 0.7,
+    "NR_thick": 1353
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "NR": 1437,
+    "recall_thick": 0.659,
+    "NR_thick": 1353
+   },
+   "FF3D": {
+    "recall": 0.611,
+    "NR": 1437,
+    "recall_thick": 0.626,
+    "NR_thick": 1353
+   },
+   "TreeLite3D": {
+    "recall": 0.564,
+    "NR": 1437,
+    "recall_thick": 0.571,
+    "NR_thick": 1353
+   },
+   "WS": {
+    "recall": 0.41,
+    "NR": 1437,
+    "recall_thick": 0.43,
+    "NR_thick": 1353
+   }
+  }
+ }
+}

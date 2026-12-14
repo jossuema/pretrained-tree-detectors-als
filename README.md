@@ -45,6 +45,7 @@ results/    aggregated and per-plot numbers, no coordinates
 |---|---|---|
 | Detection table: recall, precision, F1 and excess over chance, with intervals | `analysis/extra_analyses.py`, `figures/manuscript_tables.py` | `extra_analyses.json` |
 | Paired differences against SegmentAnyTree, plain and stratified by site | `analysis/extra_analyses.py`, `analysis/paired_comparison.py` | `extra_analyses.json`, `paired_comparison.json` |
+| Pooled results and paired differences without the largest plot (Chamrousse Premol, 372 trees) | `analysis/largest_plot_check.py` | `largest_plot_check.json` |
 | Crown strata and species, with the chance floor of each stratum | `analysis/main_evaluation.py`, `analysis/extra_analyses.py`, `analysis/species_recall.py`, `analysis/species_table.py` | `main_evaluation.json`, `extra_analyses.json`, `species_recall.json` |
 | Strata with other return thresholds and crown bases; chance floor with detections thrown around the stems | `analysis/strata_null_sensitivity.py` | `strata_null_sensitivity.json` |
 | Matching with a height condition (|dh| <= 3 m, <= 30 % of field height, Eysn et al., Kaartinen et al., 3D distance), with its own chance floor | `analysis/height_matching.py` | `height_matching.json` |
@@ -65,7 +66,8 @@ site, `watershed_sweep.json` scores with the older protocol that includes crown 
 manuscript come from `extra_analyses.json` (Table 3, Table A1), `treelite_evaluation.json`
 (Table 4), `classical_variants.json` (Table 5), `main_evaluation.json` and
 `chance_floor.json` (Table 6), `crown_jaccard.json` (Table 7) and `runtime_summary.json`
-(Table 8); the height condition of Section 3.4 comes from `height_matching.json`.
+(Table 8); the height condition of Section 3.4 comes from `height_matching.json`, and the
+check without the largest plot in Section 3.1 from `largest_plot_check.json`.
 
 `analysis/measure_runtimes.py` times the mean shift itself, so it needs the AMS3D
 implementation, which is not here; its output is in `results/measure_runtimes.json`.
@@ -109,6 +111,7 @@ python3 analysis/chance_floor.py --tolerances # what a uniform detector recovers
 python3 analysis/ams3d_grid.py                # the mean shift's 25 configurations per plot
 python3 analysis/review_checks.py             # AMS3D choices, equivalence, optimal matching
 python3 analysis/extra_analyses.py            # intervals, chance per plot and stratum, per-plot table
+python3 analysis/largest_plot_check.py        # pooled results without the largest plot
 python3 analysis/classical_variants.py        # classical grids rescored, choice variants, diameter threshold
 python3 analysis/strata_null_sensitivity.py   # other stratum thresholds, chance thrown around the stems
 python3 analysis/height_matching.py           # matching with a height condition and its chance floor
@@ -136,6 +139,21 @@ Run from the authors' released pipelines and weights:
   clustering radius and minimum proposal size were swept; the sweep is in the same file.
 
 SegmentAnyTree and ForestFormer3D use their published defaults.
+
+## Versions and seeds
+
+- SegmentAnyTree: Docker image `donaldmaen/segment-any-tree:latest`, pulled in September
+  2026. The tag is not versioned, so a later pull may give a different image.
+- ForestFormer3D: repository `bxiang233/FF3D_inference` at commit
+  `8159928c289ae18e6c7581ce73e2f6bfc4b6bae8`, built from its Dockerfile, with the weights of
+  Zenodo record 16742708.
+- TreeLite3D: repository `aldinorizaldy/TreeLite3D`, cloned on 19 September 2026 (shallow
+  clone, commit not recorded), on the image
+  `pointcept/pointcept:v1.5.0-pytorch1.11.0-cuda11.3-cudnn8-devel`.
+- Resampling: 2000 resamples of plots, stratified by site for the two sites together,
+  seed 0 (`extra_analyses.py`, `classical_variants.py`, `largest_plot_check.py`).
+- Chance floor: 200 uniform replicates per plot in `extra_analyses.py` and
+  `height_matching.py`, 40 in `chance_floor.py --tolerances`.
 
 ## License
 

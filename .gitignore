@@ -16,16 +16,20 @@ e1_dets_*.csv
 *_output_*/
 output_*/
 viewer/data/
-/all_detections.json
+all_detections.json
 /detections_*.json
 /ff3d_evaluation.json
 /sat_evaluation.json
 /treelite_evaluation.json
+treelite_evaluation_with_xy.json
 trees.json
 clouds.json
 crowns.json
 geo.json
 instances.json
+postprocessing_sensitivity/
+# Default output folder of the quick start in the README
+/out/
 
 # Third-party code fetched at build time, not ours to redistribute
 modal/ff3d_repo/
@@ -35,6 +39,9 @@ figures/tab_*.tex
 figures/fig*.pdf
 figures/fig*.png
 figures/*_labels.tex
+fig3.pdf
+fig3.png
+figures/tables/
 
 # Work files
 __pycache__/
@@ -45,3 +52,4 @@ venv/
 .ipynb_checkpoints/
 logs/
 nb_fig*.png
+analysis/species_table.json

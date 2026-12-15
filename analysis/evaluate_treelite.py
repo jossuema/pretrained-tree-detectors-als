@@ -1,4 +1,9 @@
-"""Evaluates TreeLite3D with the same protocol as the other methods.
+"""Evaluates TreeLite3D with the same protocol as the other methods (earlier evaluator).
+
+Superseded by treelite_results.py, which writes the published treelite_evaluation.json.
+This script is kept because it prints the per-plot counts of one setting. Its output holds
+the detection coordinates, so it goes to treelite_evaluation_with_xy.json, which is private
+(.gitignore) and is never read by the other scripts.
 
 The detections come from run_treelite.py::detections, which computes them in the
 container with the SAME rule we use for SegmentAnyTree and ForestFormer3D: one
@@ -86,9 +91,9 @@ def main():
             print(f"{n:12} {v['recall']:>14.3f} {str(v['recall_ci']):>16} "
                   f"{v['precision']:>10.3f} {v['f1']:>7.3f}")
         json.dump({"tuning": et, "summary": summary, "per_plot": per_plot},
-                  open(os.path.join(ROOT, "treelite_evaluation.json"), "w"),
+                  open(os.path.join(ROOT, "treelite_evaluation_with_xy.json"), "w"),
                   indent=2, ensure_ascii=False)
-        print("\nsaved to treelite_evaluation.json")
+        print("\nsaved to treelite_evaluation_with_xy.json (private: it holds coordinates)")
         return
 
     ets = sorted((os.path.basename(f)[len("detections_"):-5]

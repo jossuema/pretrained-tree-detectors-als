@@ -8,6 +8,6 @@ matplotlib==3.10.9
 shapely==2.1.2
 scikit-image==0.25.2
 modal==1.5.5
+pillow==12.3.0
 # Not imported by any script; only needed to run them from a notebook.
 ipykernel==7.3.0
-pillow==12.3.0

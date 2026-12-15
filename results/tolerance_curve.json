@@ -1,0 +1,286 @@
+{
+  "settings": {
+    "tolerances": [
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0
+    ],
+    "chance_replicates": 200,
+    "seed": 0,
+    "matching": "greedy one to one",
+    "region": "stem hull + 1.5 m",
+    "pooled": "both sites, 1437 stems"
+  },
+  "by_tolerance": {
+    "2.0": {
+      "SAT": {
+        "recall": 0.595,
+        "chance": 0.315,
+        "excess": 0.28,
+        "precision": 0.74,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.568,
+        "chance": 0.308,
+        "excess": 0.26,
+        "precision": 0.735,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.527,
+        "chance": 0.291,
+        "excess": 0.237,
+        "precision": 0.725,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.459,
+        "chance": 0.319,
+        "excess": 0.139,
+        "precision": 0.564,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.384,
+        "chance": 0.181,
+        "excess": 0.203,
+        "precision": 0.878,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.027
+    },
+    "2.5": {
+      "SAT": {
+        "recall": 0.635,
+        "chance": 0.396,
+        "excess": 0.239,
+        "precision": 0.79,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.607,
+        "chance": 0.387,
+        "excess": 0.22,
+        "precision": 0.786,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.565,
+        "chance": 0.368,
+        "excess": 0.198,
+        "precision": 0.777,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.502,
+        "chance": 0.396,
+        "excess": 0.106,
+        "precision": 0.618,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.399,
+        "chance": 0.234,
+        "excess": 0.164,
+        "precision": 0.911,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.029
+    },
+    "3.0": {
+      "SAT": {
+        "recall": 0.662,
+        "chance": 0.463,
+        "excess": 0.199,
+        "precision": 0.823,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.627,
+        "chance": 0.45,
+        "excess": 0.177,
+        "precision": 0.812,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.592,
+        "chance": 0.429,
+        "excess": 0.163,
+        "precision": 0.813,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.537,
+        "chance": 0.458,
+        "excess": 0.078,
+        "precision": 0.66,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.405,
+        "chance": 0.277,
+        "excess": 0.128,
+        "precision": 0.925,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.035
+    },
+    "3.5": {
+      "SAT": {
+        "recall": 0.676,
+        "chance": 0.514,
+        "excess": 0.161,
+        "precision": 0.84,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.643,
+        "chance": 0.5,
+        "excess": 0.143,
+        "precision": 0.832,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.611,
+        "chance": 0.478,
+        "excess": 0.133,
+        "precision": 0.84,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.564,
+        "chance": 0.506,
+        "excess": 0.058,
+        "precision": 0.693,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.41,
+        "chance": 0.312,
+        "excess": 0.098,
+        "precision": 0.936,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.033
+    },
+    "4.0": {
+      "SAT": {
+        "recall": 0.691,
+        "chance": 0.555,
+        "excess": 0.136,
+        "precision": 0.859,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.657,
+        "chance": 0.54,
+        "excess": 0.117,
+        "precision": 0.85,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.63,
+        "chance": 0.516,
+        "excess": 0.114,
+        "precision": 0.866,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.586,
+        "chance": 0.546,
+        "excess": 0.04,
+        "precision": 0.72,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.413,
+        "chance": 0.338,
+        "excess": 0.075,
+        "precision": 0.944,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.034
+    },
+    "4.5": {
+      "SAT": {
+        "recall": 0.701,
+        "chance": 0.587,
+        "excess": 0.114,
+        "precision": 0.871,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.674,
+        "chance": 0.572,
+        "excess": 0.102,
+        "precision": 0.872,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.645,
+        "chance": 0.546,
+        "excess": 0.099,
+        "precision": 0.887,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.607,
+        "chance": 0.573,
+        "excess": 0.034,
+        "precision": 0.746,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.417,
+        "chance": 0.359,
+        "excess": 0.058,
+        "precision": 0.952,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.027
+    },
+    "5.0": {
+      "SAT": {
+        "recall": 0.709,
+        "chance": 0.612,
+        "excess": 0.097,
+        "precision": 0.881,
+        "ND": 1156
+      },
+      "AMS3D": {
+        "recall": 0.682,
+        "chance": 0.597,
+        "excess": 0.085,
+        "precision": 0.883,
+        "ND": 1110
+      },
+      "FF3D": {
+        "recall": 0.653,
+        "chance": 0.569,
+        "excess": 0.084,
+        "precision": 0.898,
+        "ND": 1045
+      },
+      "TreeLite3D": {
+        "recall": 0.619,
+        "chance": 0.596,
+        "excess": 0.022,
+        "precision": 0.76,
+        "ND": 1169
+      },
+      "WS": {
+        "recall": 0.42,
+        "chance": 0.374,
+        "excess": 0.046,
+        "precision": 0.96,
+        "ND": 629
+      },
+      "SAT_minus_AMS3D_recall": 0.027
+    }
+  }
+}

@@ -67,7 +67,7 @@ def stem_spacing(keys):
     return out
 
 
-def table(det, keys, dmatch, rng):
+def table(det, keys, dmatch, rng, reps=NSIM):
     rows = {}
     for m in MET:
         tp = tp0 = nd_t = nr = 0
@@ -79,7 +79,7 @@ def table(det, keys, dmatch, rng):
             inside = reg.contains_points(np.c_[x, y]) if len(x) else np.zeros(0, bool)
             nd = int(inside.sum())
             tp += len(greedy_pairs(x[inside], y[inside], ref["x"], ref["y"], dmatch))
-            tp0 += uniform_recall(nd, reg, ref, dmatch, rng)
+            tp0 += uniform_recall(nd, reg, ref, dmatch, rng, reps)
             nd_t += nd
             nr += len(ref["x"])
         rows[m] = dict(recall=round(tp / nr, 3), chance=round(tp0 / nr, 3),

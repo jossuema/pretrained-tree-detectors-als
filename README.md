@@ -5,7 +5,7 @@ Evaluation code and aggregated results for the manuscript
 > **Cross-Domain Evaluation of Pretrained 3D Tree Detectors: Model Configuration and
 > Evaluation Rules in Airborne LiDAR**
 >
-> Manuel Josue Malla Campoverde, Walter Andrés Osorio-Tinitana, Jean-Matthieu Monnet,
+> Manuel Josue Malla Campoverde, Walter Andrés Osorio Tinitana, Jean-Matthieu Monnet,
 > Michele Dalponte and Eduardo Tusa
 
 Universidad Técnica de Machala (Ecuador); Univ. Grenoble Alpes, INRAE, LESSEM (France);

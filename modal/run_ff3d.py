@@ -23,6 +23,14 @@ import modal
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CTX = os.path.join(HERE, "ff3d_repo", "ff3d_forestsens")
+COMMIT = "8159928c289ae18e6c7581ce73e2f6bfc4b6bae8"   # as in smoke_ff3d.py, which makes the clone
+
+if modal.is_local():
+    _head = subprocess.run(["git", "-C", os.path.dirname(CTX), "rev-parse", "HEAD"],
+                           capture_output=True, text=True).stdout.strip()
+    if _head != COMMIT:
+        raise SystemExit(f"modal/ff3d_repo is missing or not at {COMMIT}: "
+                         "run modal/smoke_ff3d.py first")
 
 image = (modal.Image.from_dockerfile(os.path.join(CTX, "Dockerfile"),
                                      context_dir=CTX, add_python="3.11")

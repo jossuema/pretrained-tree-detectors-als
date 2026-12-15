@@ -1,0 +1,1741 @@
+{
+ "settings": {
+  "tolerance": 3.5,
+  "bootstrap": 2000,
+  "chance_replicates": 200,
+  "seed": 0,
+  "region": "stem hull + 1.5 m",
+  "matching": "greedy one to one, horizontal distance",
+  "stratified_by_site": "both sites only; within one site, plain plot resampling",
+  "chance_generator": "SAT and own AMS3D replay extra_analyses.py; the cross-site variant has its own generator, seed 0"
+ },
+ "parameters": {
+  "Chamrousse": {
+   "m1": 0.101,
+   "m2": 0.823,
+   "m1_source": "Pellizzano inventory, 543 trees of 15 plots pooled",
+   "m2_source": "centre of the m2 grid shared by the 15 Pellizzano plots"
+  },
+  "Pellizzano": {
+   "m1": 0.151,
+   "m2": 0.757,
+   "m1_source": "Chamrousse inventory, 894 trees of 7 plots pooled",
+   "m2_source": "Chamrousse inventory, 894 trees of 7 plots pooled"
+  }
+ },
+ "grid_rule": {
+  "rule": "slope of a least-squares line through the origin (crown radius, or crown depth, on height) and the bounds of its 95 % and 99.9 % t intervals, n - 1 degrees of freedom, in thousandths",
+  "rebuilt_exactly": [
+   "cham/2",
+   "cham/3",
+   "cham/3b",
+   "cham/4",
+   "pell/p4",
+   "pell/p5",
+   "pell/p6",
+   "pell/p9",
+   "pell/p11",
+   "pell/p12",
+   "pell/p14"
+  ],
+  "centre_within_0_006": 22,
+  "not_rebuilt_note": "the other plots differ by 1 to 8 thousandths (p10, 8 trees, by up to 46): the inventory the grids were built from seems to differ slightly from the one on disk",
+  "pellizzano_m2": "the 15 Pellizzano plots share the m2 grid 0.771 to 0.876, centre 0.823; the Pellizzano inventory has no crown depth and the rule does not rebuild that grid from the Chamrousse inventory (pooled slope 0.757); its centre is close to the median depth/height ratio of the Chamrousse trees, 0.822, so it may come from Chamrousse, but this is not established"
+ },
+ "pooled": {
+  "Chamrousse": {
+   "SAT": {
+    "recall": 0.707,
+    "precision": 0.817,
+    "f1": 0.758,
+    "excess": 0.179,
+    "chance": 0.528,
+    "recall_ci": [
+     0.63,
+     0.765
+    ],
+    "precision_ci": [
+     0.739,
+     0.869
+    ],
+    "f1_ci": [
+     0.692,
+     0.799
+    ],
+    "excess_ci": [
+     0.123,
+     0.25
+    ],
+    "stratified": false
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "precision": 0.833,
+    "f1": 0.726,
+    "excess": 0.159,
+    "chance": 0.485,
+    "recall_ci": [
+     0.569,
+     0.709
+    ],
+    "precision_ci": [
+     0.762,
+     0.888
+    ],
+    "f1_ci": [
+     0.673,
+     0.766
+    ],
+    "excess_ci": [
+     0.117,
+     0.222
+    ],
+    "stratified": false
+   },
+   "AMS3D_cross": {
+    "recall": 0.725,
+    "precision": 0.654,
+    "f1": 0.688,
+    "excess": 0.113,
+    "chance": 0.612,
+    "recall_ci": [
+     0.624,
+     0.834
+    ],
+    "precision_ci": [
+     0.524,
+     0.747
+    ],
+    "f1_ci": [
+     0.613,
+     0.731
+    ],
+    "excess_ci": [
+     0.08,
+     0.146
+    ],
+    "stratified": false
+   }
+  },
+  "Pellizzano": {
+   "SAT": {
+    "recall": 0.624,
+    "precision": 0.887,
+    "f1": 0.733,
+    "excess": 0.131,
+    "chance": 0.493,
+    "recall_ci": [
+     0.542,
+     0.734
+    ],
+    "precision_ci": [
+     0.839,
+     0.93
+    ],
+    "f1_ci": [
+     0.68,
+     0.793
+    ],
+    "excess_ci": [
+     0.095,
+     0.19
+    ],
+    "stratified": false
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "precision": 0.831,
+    "f1": 0.725,
+    "excess": 0.114,
+    "chance": 0.529,
+    "recall_ci": [
+     0.567,
+     0.74
+    ],
+    "precision_ci": [
+     0.766,
+     0.889
+    ],
+    "f1_ci": [
+     0.678,
+     0.778
+    ],
+    "excess_ci": [
+     0.076,
+     0.168
+    ],
+    "stratified": false
+   },
+   "AMS3D_cross": {
+    "recall": 0.534,
+    "precision": 0.909,
+    "f1": 0.673,
+    "excess": 0.106,
+    "chance": 0.429,
+    "recall_ci": [
+     0.474,
+     0.618
+    ],
+    "precision_ci": [
+     0.857,
+     0.951
+    ],
+    "f1_ci": [
+     0.628,
+     0.728
+    ],
+    "excess_ci": [
+     0.073,
+     0.156
+    ],
+    "stratified": false
+   }
+  },
+  "Both sites": {
+   "SAT": {
+    "recall": 0.676,
+    "precision": 0.84,
+    "f1": 0.749,
+    "excess": 0.161,
+    "chance": 0.515,
+    "recall_ci": [
+     0.612,
+     0.729
+    ],
+    "precision_ci": [
+     0.798,
+     0.881
+    ],
+    "f1_ci": [
+     0.703,
+     0.78
+    ],
+    "excess_ci": [
+     0.122,
+     0.205
+    ],
+    "stratified": true
+   },
+   "AMS3D": {
+    "recall": 0.643,
+    "precision": 0.832,
+    "f1": 0.726,
+    "excess": 0.142,
+    "chance": 0.501,
+    "recall_ci": [
+     0.591,
+     0.693
+    ],
+    "precision_ci": [
+     0.787,
+     0.875
+    ],
+    "f1_ci": [
+     0.69,
+     0.756
+    ],
+    "excess_ci": [
+     0.109,
+     0.179
+    ],
+    "stratified": true
+   },
+   "AMS3D_cross": {
+    "recall": 0.653,
+    "precision": 0.716,
+    "f1": 0.683,
+    "excess": 0.11,
+    "chance": 0.542,
+    "recall_ci": [
+     0.577,
+     0.716
+    ],
+    "precision_ci": [
+     0.625,
+     0.804
+    ],
+    "f1_ci": [
+     0.632,
+     0.717
+    ],
+    "excess_ci": [
+     0.089,
+     0.136
+    ],
+    "stratified": true
+   }
+  }
+ },
+ "differences": {
+  "Chamrousse": {
+   "SAT minus AMS3D own": {
+    "recall": 0.064,
+    "f1": 0.032,
+    "excess": 0.02,
+    "stratified": false,
+    "recall_ci": [
+     0.02,
+     0.089
+    ],
+    "recall_ci90": [
+     0.029,
+     0.084
+    ],
+    "f1_ci": [
+     -0.0,
+     0.052
+    ],
+    "f1_ci90": [
+     0.008,
+     0.048
+    ],
+    "excess_ci": [
+     -0.004,
+     0.034
+    ],
+    "excess_ci90": [
+     0.001,
+     0.032
+    ]
+   },
+   "SAT minus AMS3D cross-site": {
+    "recall": -0.018,
+    "f1": 0.07,
+    "excess": 0.066,
+    "stratified": false,
+    "recall_ci": [
+     -0.156,
+     0.105
+    ],
+    "recall_ci90": [
+     -0.133,
+     0.086
+    ],
+    "f1_ci": [
+     0.021,
+     0.142
+    ],
+    "f1_ci90": [
+     0.029,
+     0.128
+    ],
+    "excess_ci": [
+     0.026,
+     0.12
+    ],
+    "excess_ci90": [
+     0.031,
+     0.109
+    ]
+   },
+   "AMS3D own minus AMS3D cross-site": {
+    "recall": -0.082,
+    "f1": 0.038,
+    "excess": 0.046,
+    "stratified": false,
+    "recall_ci": [
+     -0.2,
+     0.045
+    ],
+    "recall_ci90": [
+     -0.187,
+     0.02
+    ],
+    "f1_ci": [
+     -0.023,
+     0.117
+    ],
+    "f1_ci90": [
+     -0.009,
+     0.098
+    ],
+    "excess_ci": [
+     0.01,
+     0.095
+    ],
+    "excess_ci90": [
+     0.017,
+     0.086
+    ]
+   }
+  },
+  "Pellizzano": {
+   "SAT minus AMS3D own": {
+    "recall": -0.018,
+    "f1": 0.008,
+    "excess": 0.017,
+    "stratified": false,
+    "recall_ci": [
+     -0.066,
+     0.021
+    ],
+    "recall_ci90": [
+     -0.056,
+     0.015
+    ],
+    "f1_ci": [
+     -0.022,
+     0.042
+    ],
+    "f1_ci90": [
+     -0.018,
+     0.035
+    ],
+    "excess_ci": [
+     -0.005,
+     0.044
+    ],
+    "excess_ci90": [
+     -0.002,
+     0.039
+    ]
+   },
+   "SAT minus AMS3D cross-site": {
+    "recall": 0.09,
+    "f1": 0.06,
+    "excess": 0.026,
+    "stratified": false,
+    "recall_ci": [
+     0.034,
+     0.145
+    ],
+    "recall_ci90": [
+     0.041,
+     0.136
+    ],
+    "f1_ci": [
+     0.02,
+     0.095
+    ],
+    "f1_ci90": [
+     0.026,
+     0.09
+    ],
+    "excess_ci": [
+     0.003,
+     0.046
+    ],
+    "excess_ci90": [
+     0.007,
+     0.044
+    ]
+   },
+   "AMS3D own minus AMS3D cross-site": {
+    "recall": 0.109,
+    "f1": 0.052,
+    "excess": 0.008,
+    "stratified": false,
+    "recall_ci": [
+     0.067,
+     0.15
+    ],
+    "recall_ci90": [
+     0.074,
+     0.144
+    ],
+    "f1_ci": [
+     0.019,
+     0.081
+    ],
+    "f1_ci90": [
+     0.025,
+     0.077
+    ],
+    "excess_ci": [
+     -0.01,
+     0.029
+    ],
+    "excess_ci90": [
+     -0.007,
+     0.025
+    ]
+   }
+  },
+  "Both sites": {
+   "SAT minus AMS3D own": {
+    "recall": 0.033,
+    "f1": 0.023,
+    "excess": 0.019,
+    "stratified": true,
+    "recall_ci": [
+     -0.006,
+     0.057
+    ],
+    "recall_ci90": [
+     0.001,
+     0.054
+    ],
+    "f1_ci": [
+     -0.0,
+     0.041
+    ],
+    "f1_ci90": [
+     0.004,
+     0.038
+    ],
+    "excess_ci": [
+     0.004,
+     0.032
+    ],
+    "excess_ci90": [
+     0.006,
+     0.03
+    ]
+   },
+   "SAT minus AMS3D cross-site": {
+    "recall": 0.023,
+    "f1": 0.066,
+    "excess": 0.051,
+    "stratified": true,
+    "recall_ci": [
+     -0.044,
+     0.104
+    ],
+    "recall_ci90": [
+     -0.033,
+     0.091
+    ],
+    "f1_ci": [
+     0.033,
+     0.108
+    ],
+    "f1_ci90": [
+     0.038,
+     0.101
+    ],
+    "excess_ci": [
+     0.023,
+     0.081
+    ],
+    "excess_ci90": [
+     0.027,
+     0.075
+    ]
+   },
+   "AMS3D own minus AMS3D cross-site": {
+    "recall": -0.01,
+    "f1": 0.043,
+    "excess": 0.031,
+    "stratified": true,
+    "recall_ci": [
+     -0.068,
+     0.077
+    ],
+    "recall_ci90": [
+     -0.061,
+     0.059
+    ],
+    "f1_ci": [
+     0.003,
+     0.089
+    ],
+    "f1_ci90": [
+     0.011,
+     0.081
+    ],
+    "excess_ci": [
+     0.009,
+     0.055
+    ],
+    "excess_ci90": [
+     0.013,
+     0.052
+    ]
+   }
+  }
+ },
+ "checks": {
+  "own_ams3d_recall": 0.643,
+  "sat_recall": 0.676,
+  "sat_minus_own_f1": 0.023,
+  "sat_minus_own_f1_ci90": [
+   0.004,
+   0.038
+  ],
+  "note": "pooled values, chance floor and intervals of SAT and own AMS3D equal extra_analyses.json; the own detections read from ams_port/out equal all_detections.json plot by plot"
+ },
+ "published_ams3d_variants": {
+  "own": {
+   "Chamrousse": {
+    "recall": 0.643,
+    "precision": 0.833,
+    "f1": 0.726,
+    "TP": 575,
+    "ND": 690,
+    "NR": 894,
+    "sat_minus": {
+     "recall": 0.064,
+     "recall_ci": [
+      0.02,
+      0.0885
+     ],
+     "recall_ci90": [
+      0.0294,
+      0.0844
+     ],
+     "f1": 0.032,
+     "f1_ci": [
+      -0.0002,
+      0.0516
+     ],
+     "f1_ci90": [
+      0.0082,
+      0.048
+     ]
+    }
+   },
+   "Pellizzano": {
+    "recall": 0.643,
+    "precision": 0.831,
+    "f1": 0.725,
+    "TP": 349,
+    "ND": 420,
+    "NR": 543,
+    "sat_minus": {
+     "recall": -0.018,
+     "recall_ci": [
+      -0.0664,
+      0.0207
+     ],
+     "recall_ci90": [
+      -0.0561,
+      0.015
+     ],
+     "f1": 0.008,
+     "f1_ci": [
+      -0.0224,
+      0.0416
+     ],
+     "f1_ci90": [
+      -0.0181,
+      0.0352
+     ]
+    }
+   },
+   "Both sites": {
+    "recall": 0.643,
+    "precision": 0.832,
+    "f1": 0.726,
+    "TP": 924,
+    "ND": 1110,
+    "NR": 1437,
+    "sat_minus": {
+     "recall": 0.033,
+     "recall_ci": [
+      -0.0059,
+      0.0575
+     ],
+     "recall_ci90": [
+      0.001,
+      0.0543
+     ],
+     "f1": 0.023,
+     "f1_ci": [
+      -0.0001,
+      0.0409
+     ],
+     "f1_ci90": [
+      0.0043,
+      0.0381
+     ]
+    }
+   }
+  },
+  "oracle": {
+   "Chamrousse": {
+    "recall": 0.676,
+    "precision": 0.821,
+    "f1": 0.741,
+    "TP": 604,
+    "ND": 736,
+    "NR": 894,
+    "sat_minus": {
+     "recall": 0.031,
+     "recall_ci": [
+      -0.0455,
+      0.0636
+     ],
+     "recall_ci90": [
+      -0.0301,
+      0.0611
+     ],
+     "f1": 0.017,
+     "f1_ci": [
+      -0.0162,
+      0.0298
+     ],
+     "f1_ci90": [
+      -0.0093,
+      0.0286
+     ]
+    }
+   },
+   "Pellizzano": {
+    "recall": 0.753,
+    "precision": 0.82,
+    "f1": 0.785,
+    "TP": 409,
+    "ND": 499,
+    "NR": 543,
+    "sat_minus": {
+     "recall": -0.129,
+     "recall_ci": [
+      -0.2026,
+      -0.0444
+     ],
+     "recall_ci90": [
+      -0.192,
+      -0.0562
+     ],
+     "f1": -0.052,
+     "f1_ci": [
+      -0.0914,
+      -0.0063
+     ],
+     "f1_ci90": [
+      -0.0851,
+      -0.0121
+     ]
+    }
+   },
+   "Both sites": {
+    "recall": 0.705,
+    "precision": 0.82,
+    "f1": 0.758,
+    "TP": 1013,
+    "ND": 1235,
+    "NR": 1437,
+    "sat_minus": {
+     "recall": -0.029,
+     "recall_ci": [
+      -0.102,
+      0.0224
+     ],
+     "recall_ci90": [
+      -0.0899,
+      0.014
+     ],
+     "f1": -0.009,
+     "f1_ci": [
+      -0.0434,
+      0.0134
+     ],
+     "f1_ci90": [
+      -0.0372,
+      0.01
+     ]
+    }
+   }
+  },
+  "validated": {
+   "Chamrousse": {
+    "recall": 0.634,
+    "precision": 0.829,
+    "f1": 0.719,
+    "TP": 567,
+    "ND": 684,
+    "NR": 894,
+    "sat_minus": {
+     "recall": 0.073,
+     "recall_ci": [
+      0.0282,
+      0.0941
+     ],
+     "recall_ci90": [
+      0.0373,
+      0.0918
+     ],
+     "f1": 0.039,
+     "f1_ci": [
+      0.0064,
+      0.059
+     ],
+     "f1_ci90": [
+      0.0136,
+      0.0559
+     ]
+    }
+   },
+   "Pellizzano": {
+    "recall": 0.615,
+    "precision": 0.805,
+    "f1": 0.697,
+    "TP": 334,
+    "ND": 415,
+    "NR": 543,
+    "sat_minus": {
+     "recall": 0.009,
+     "recall_ci": [
+      -0.021,
+      0.041
+     ],
+     "recall_ci90": [
+      -0.0174,
+      0.0367
+     ],
+     "f1": 0.036,
+     "f1_ci": [
+      -0.001,
+      0.0825
+     ],
+     "f1_ci90": [
+      0.0036,
+      0.0739
+     ]
+    }
+   },
+   "Both sites": {
+    "recall": 0.627,
+    "precision": 0.82,
+    "f1": 0.711,
+    "TP": 901,
+    "ND": 1099,
+    "NR": 1437,
+    "sat_minus": {
+     "recall": 0.049,
+     "recall_ci": [
+      0.0152,
+      0.0699
+     ],
+     "recall_ci90": [
+      0.0206,
+      0.0664
+     ],
+     "f1": 0.038,
+     "f1_ci": [
+      0.0142,
+      0.0598
+     ],
+     "f1_ci90": [
+      0.0181,
+      0.0561
+     ]
+    }
+   }
+  },
+  "validated_same_site": {
+   "Chamrousse": {
+    "recall": 0.653,
+    "precision": 0.799,
+    "f1": 0.719,
+    "TP": 584,
+    "ND": 731,
+    "NR": 894,
+    "sat_minus": {
+     "recall": 0.054,
+     "recall_ci": [
+      -0.0127,
+      0.0837
+     ],
+     "recall_ci90": [
+      0.0019,
+      0.0799
+     ],
+     "f1": 0.039,
+     "f1_ci": [
+      0.0186,
+      0.0606
+     ],
+     "f1_ci90": [
+      0.0226,
+      0.0564
+     ]
+    }
+   },
+   "Pellizzano": {
+    "recall": 0.639,
+    "precision": 0.84,
+    "f1": 0.726,
+    "TP": 347,
+    "ND": 413,
+    "NR": 543,
+    "sat_minus": {
+     "recall": -0.015,
+     "recall_ci": [
+      -0.0398,
+      0.0096
+     ],
+     "recall_ci90": [
+      -0.0357,
+      0.0058
+     ],
+     "f1": 0.007,
+     "f1_ci": [
+      -0.0174,
+      0.0348
+     ],
+     "f1_ci90": [
+      -0.014,
+      0.0293
+     ]
+    }
+   },
+   "Both sites": {
+    "recall": 0.648,
+    "precision": 0.814,
+    "f1": 0.721,
+    "TP": 931,
+    "ND": 1144,
+    "NR": 1437,
+    "sat_minus": {
+     "recall": 0.028,
+     "recall_ci": [
+      -0.0169,
+      0.0536
+     ],
+     "recall_ci90": [
+      -0.0079,
+      0.0502
+     ],
+     "f1": 0.028,
+     "f1_ci": [
+      0.0105,
+      0.043
+     ],
+     "f1_ci90": [
+      0.0135,
+      0.04
+     ]
+    }
+   }
+  }
+ },
+ "per_plot": {
+  "cham/1": {
+   "site": "Chamrousse",
+   "trees": 92,
+   "own_grid_m1": [
+    150,
+    189
+   ],
+   "own_grid_m2": [
+    661,
+    805
+   ],
+   "own_used": [
+    189,
+    733
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 82,
+    "TP": 54,
+    "recall": 0.587,
+    "precision": 0.659,
+    "f1": 0.621,
+    "chance_recall": 0.494
+   },
+   "cross_site": {
+    "detections": 179,
+    "TP": 76,
+    "recall": 0.826,
+    "precision": 0.425,
+    "f1": 0.561,
+    "chance_recall": 0.789
+   }
+  },
+  "cham/1b": {
+   "site": "Chamrousse",
+   "trees": 36,
+   "own_grid_m1": [
+    113,
+    178
+   ],
+   "own_grid_m2": [
+    560,
+    790
+   ],
+   "own_used": [
+    178,
+    560
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 29,
+    "TP": 23,
+    "recall": 0.639,
+    "precision": 0.793,
+    "f1": 0.708,
+    "chance_recall": 0.542
+   },
+   "cross_site": {
+    "detections": 54,
+    "TP": 30,
+    "recall": 0.833,
+    "precision": 0.556,
+    "f1": 0.667,
+    "chance_recall": 0.779
+   }
+  },
+  "cham/2": {
+   "site": "Chamrousse",
+   "trees": 144,
+   "own_grid_m1": [
+    134,
+    165
+   ],
+   "own_grid_m2": [
+    700,
+    767
+   ],
+   "own_used": [
+    165,
+    767
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 75,
+    "TP": 71,
+    "recall": 0.493,
+    "precision": 0.947,
+    "f1": 0.648,
+    "chance_recall": 0.394
+   },
+   "cross_site": {
+    "detections": 124,
+    "TP": 102,
+    "recall": 0.708,
+    "precision": 0.823,
+    "f1": 0.761,
+    "chance_recall": 0.579
+   }
+  },
+  "cham/3": {
+   "site": "Chamrousse",
+   "trees": 92,
+   "own_grid_m1": [
+    154,
+    177
+   ],
+   "own_grid_m2": [
+    912,
+    969
+   ],
+   "own_used": [
+    173,
+    969
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 91,
+    "TP": 73,
+    "recall": 0.793,
+    "precision": 0.802,
+    "f1": 0.798,
+    "chance_recall": 0.539
+   },
+   "cross_site": {
+    "detections": 140,
+    "TP": 83,
+    "recall": 0.902,
+    "precision": 0.593,
+    "f1": 0.716,
+    "chance_recall": 0.699
+   }
+  },
+  "cham/3b": {
+   "site": "Chamrousse",
+   "trees": 39,
+   "own_grid_m1": [
+    122,
+    158
+   ],
+   "own_grid_m2": [
+    842,
+    952
+   ],
+   "own_used": [
+    151,
+    928
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 30,
+    "TP": 28,
+    "recall": 0.718,
+    "precision": 0.933,
+    "f1": 0.812,
+    "chance_recall": 0.549
+   },
+   "cross_site": {
+    "detections": 49,
+    "TP": 33,
+    "recall": 0.846,
+    "precision": 0.673,
+    "f1": 0.75,
+    "chance_recall": 0.765
+   }
+  },
+  "cham/4": {
+   "site": "Chamrousse",
+   "trees": 119,
+   "own_grid_m1": [
+    187,
+    227
+   ],
+   "own_grid_m2": [
+    826,
+    918
+   ],
+   "own_used": [
+    207,
+    918
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 94,
+    "TP": 83,
+    "recall": 0.697,
+    "precision": 0.883,
+    "f1": 0.779,
+    "chance_recall": 0.416
+   },
+   "cross_site": {
+    "detections": 64,
+    "TP": 53,
+    "recall": 0.445,
+    "precision": 0.828,
+    "f1": 0.579,
+    "chance_recall": 0.305
+   }
+  },
+  "cham/Premol": {
+   "site": "Chamrousse",
+   "trees": 372,
+   "own_grid_m1": [
+    136,
+    152
+   ],
+   "own_grid_m2": [
+    714,
+    774
+   ],
+   "own_used": [
+    149,
+    714
+   ],
+   "cross_used": [
+    101,
+    823
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 289,
+    "TP": 243,
+    "recall": 0.653,
+    "precision": 0.841,
+    "f1": 0.735,
+    "chance_recall": 0.513
+   },
+   "cross_site": {
+    "detections": 381,
+    "TP": 271,
+    "recall": 0.728,
+    "precision": 0.711,
+    "f1": 0.72,
+    "chance_recall": 0.625
+   }
+  },
+  "pell/p1": {
+   "site": "Pellizzano",
+   "trees": 51,
+   "own_grid_m1": [
+    118,
+    175
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    131,
+    823
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": true,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 39,
+    "TP": 32,
+    "recall": 0.627,
+    "precision": 0.821,
+    "f1": 0.711,
+    "chance_recall": 0.593
+   },
+   "cross_site": {
+    "detections": 28,
+    "TP": 25,
+    "recall": 0.49,
+    "precision": 0.893,
+    "f1": 0.633,
+    "chance_recall": 0.452
+   }
+  },
+  "pell/p2": {
+   "site": "Pellizzano",
+   "trees": 71,
+   "own_grid_m1": [
+    103,
+    124
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    124,
+    771
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 32,
+    "TP": 30,
+    "recall": 0.423,
+    "precision": 0.938,
+    "f1": 0.583,
+    "chance_recall": 0.364
+   },
+   "cross_site": {
+    "detections": 31,
+    "TP": 29,
+    "recall": 0.408,
+    "precision": 0.935,
+    "f1": 0.569,
+    "chance_recall": 0.359
+   }
+  },
+  "pell/p3": {
+   "site": "Pellizzano",
+   "trees": 35,
+   "own_grid_m1": [
+    110,
+    159
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    134,
+    823
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": true,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 35,
+    "TP": 27,
+    "recall": 0.771,
+    "precision": 0.771,
+    "f1": 0.771,
+    "chance_recall": 0.65
+   },
+   "cross_site": {
+    "detections": 32,
+    "TP": 26,
+    "recall": 0.743,
+    "precision": 0.812,
+    "f1": 0.776,
+    "chance_recall": 0.609
+   }
+  },
+  "pell/p4": {
+   "site": "Pellizzano",
+   "trees": 11,
+   "own_grid_m1": [
+    46,
+    115
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    97,
+    823
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 13,
+    "TP": 11,
+    "recall": 1.0,
+    "precision": 0.846,
+    "f1": 0.917,
+    "chance_recall": 0.52
+   },
+   "cross_site": {
+    "detections": 8,
+    "TP": 8,
+    "recall": 0.727,
+    "precision": 1.0,
+    "f1": 0.842,
+    "chance_recall": 0.344
+   }
+  },
+  "pell/p5": {
+   "site": "Pellizzano",
+   "trees": 21,
+   "own_grid_m1": [
+    85,
+    110
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    110,
+    876
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 24,
+    "TP": 20,
+    "recall": 0.952,
+    "precision": 0.833,
+    "f1": 0.889,
+    "chance_recall": 0.659
+   },
+   "cross_site": {
+    "detections": 17,
+    "TP": 16,
+    "recall": 0.762,
+    "precision": 0.941,
+    "f1": 0.842,
+    "chance_recall": 0.541
+   }
+  },
+  "pell/p6": {
+   "site": "Pellizzano",
+   "trees": 55,
+   "own_grid_m1": [
+    88,
+    106
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    102,
+    823
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 40,
+    "TP": 40,
+    "recall": 0.727,
+    "precision": 1.0,
+    "f1": 0.842,
+    "chance_recall": 0.595
+   },
+   "cross_site": {
+    "detections": 29,
+    "TP": 29,
+    "recall": 0.527,
+    "precision": 1.0,
+    "f1": 0.69,
+    "chance_recall": 0.465
+   }
+  },
+  "pell/p7": {
+   "site": "Pellizzano",
+   "trees": 39,
+   "own_grid_m1": [
+    111,
+    146
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    119,
+    793
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 19,
+    "TP": 16,
+    "recall": 0.41,
+    "precision": 0.842,
+    "f1": 0.552,
+    "chance_recall": 0.315
+   },
+   "cross_site": {
+    "detections": 15,
+    "TP": 15,
+    "recall": 0.385,
+    "precision": 1.0,
+    "f1": 0.556,
+    "chance_recall": 0.261
+   }
+  },
+  "pell/p8": {
+   "site": "Pellizzano",
+   "trees": 85,
+   "own_grid_m1": [
+    81,
+    104
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    104,
+    793
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 48,
+    "TP": 45,
+    "recall": 0.529,
+    "precision": 0.938,
+    "f1": 0.677,
+    "chance_recall": 0.506
+   },
+   "cross_site": {
+    "detections": 35,
+    "TP": 35,
+    "recall": 0.412,
+    "precision": 1.0,
+    "f1": 0.583,
+    "chance_recall": 0.384
+   }
+  },
+  "pell/p9": {
+   "site": "Pellizzano",
+   "trees": 25,
+   "own_grid_m1": [
+    74,
+    117
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    108,
+    793
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 23,
+    "TP": 20,
+    "recall": 0.8,
+    "precision": 0.87,
+    "f1": 0.833,
+    "chance_recall": 0.605
+   },
+   "cross_site": {
+    "detections": 18,
+    "TP": 16,
+    "recall": 0.64,
+    "precision": 0.889,
+    "f1": 0.744,
+    "chance_recall": 0.498
+   }
+  },
+  "pell/p10": {
+   "site": "Pellizzano",
+   "trees": 8,
+   "own_grid_m1": [
+    25,
+    182
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    104,
+    771
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": true,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 10,
+    "TP": 5,
+    "recall": 0.625,
+    "precision": 0.5,
+    "f1": 0.556,
+    "chance_recall": 0.495
+   },
+   "cross_site": {
+    "detections": 12,
+    "TP": 6,
+    "recall": 0.75,
+    "precision": 0.5,
+    "f1": 0.6,
+    "chance_recall": 0.593
+   }
+  },
+  "pell/p11": {
+   "site": "Pellizzano",
+   "trees": 33,
+   "own_grid_m1": [
+    76,
+    122
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    122,
+    793
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 21,
+    "TP": 20,
+    "recall": 0.606,
+    "precision": 0.952,
+    "f1": 0.741,
+    "chance_recall": 0.444
+   },
+   "cross_site": {
+    "detections": 17,
+    "TP": 16,
+    "recall": 0.485,
+    "precision": 0.941,
+    "f1": 0.64,
+    "chance_recall": 0.371
+   }
+  },
+  "pell/p12": {
+   "site": "Pellizzano",
+   "trees": 21,
+   "own_grid_m1": [
+    80,
+    114
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    106,
+    771
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 22,
+    "TP": 17,
+    "recall": 0.81,
+    "precision": 0.773,
+    "f1": 0.791,
+    "chance_recall": 0.58
+   },
+   "cross_site": {
+    "detections": 16,
+    "TP": 15,
+    "recall": 0.714,
+    "precision": 0.938,
+    "f1": 0.811,
+    "chance_recall": 0.455
+   }
+  },
+  "pell/p13": {
+   "site": "Pellizzano",
+   "trees": 33,
+   "own_grid_m1": [
+    85,
+    124
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    124,
+    823
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 30,
+    "TP": 25,
+    "recall": 0.758,
+    "precision": 0.833,
+    "f1": 0.794,
+    "chance_recall": 0.568
+   },
+   "cross_site": {
+    "detections": 27,
+    "TP": 25,
+    "recall": 0.758,
+    "precision": 0.926,
+    "f1": 0.833,
+    "chance_recall": 0.54
+   }
+  },
+  "pell/p14": {
+   "site": "Pellizzano",
+   "trees": 20,
+   "own_grid_m1": [
+    51,
+    92
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    92,
+    793
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 27,
+    "TP": 17,
+    "recall": 0.85,
+    "precision": 0.63,
+    "f1": 0.723,
+    "chance_recall": 0.67
+   },
+   "cross_site": {
+    "detections": 17,
+    "TP": 13,
+    "recall": 0.65,
+    "precision": 0.765,
+    "f1": 0.703,
+    "chance_recall": 0.482
+   }
+  },
+  "pell/p15": {
+   "site": "Pellizzano",
+   "trees": 35,
+   "own_grid_m1": [
+    72,
+    104
+   ],
+   "own_grid_m2": [
+    771,
+    876
+   ],
+   "own_used": [
+    88,
+    876
+   ],
+   "cross_used": [
+    151,
+    757
+   ],
+   "cross_m1_inside_own_grid": false,
+   "cross_m2_inside_own_grid": false,
+   "own": {
+    "detections": 37,
+    "TP": 24,
+    "recall": 0.686,
+    "precision": 0.649,
+    "f1": 0.667,
+    "chance_recall": 0.65
+   },
+   "cross_site": {
+    "detections": 17,
+    "TP": 16,
+    "recall": 0.457,
+    "precision": 0.941,
+    "f1": 0.615,
+    "chance_recall": 0.368
+   }
+  }
+ }
+}

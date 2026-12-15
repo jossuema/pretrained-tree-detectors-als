@@ -21,15 +21,25 @@ import modal
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "ff3d_repo")
 CTX = os.path.join(REPO, "ff3d_forestsens")
+# The commit of bxiang233/FF3D_inference the study was run with (head of main since
+# 18 Nov 2025). run_ff3d.py builds from this same clone.
+COMMIT = "8159928c289ae18e6c7581ce73e2f6bfc4b6bae8"
 
 
 def fetch_repo():
     """The Dockerfile does COPY . /workspace and its comment says the build
     context must be the ff3d_forestsens folder. So the whole repository is
-    needed, not just the Dockerfile."""
+    needed, not just the Dockerfile. It is checked out at COMMIT, and a clone
+    left at any other commit is refused."""
     if not os.path.isdir(CTX):
-        subprocess.run(["git", "clone", "--depth", "1",
+        subprocess.run(["git", "clone",
                         "https://github.com/bxiang233/FF3D_inference.git", REPO], check=True)
+        subprocess.run(["git", "-C", REPO, "checkout", "--quiet", COMMIT], check=True)
+    head = subprocess.run(["git", "-C", REPO, "rev-parse", "HEAD"], check=True,
+                          capture_output=True, text=True).stdout.strip()
+    if head != COMMIT:
+        raise SystemExit(f"{REPO} is at {head}, not at {COMMIT}: "
+                         "delete it and run again to clone that commit")
     return os.path.join(CTX, "Dockerfile")
 
 
@@ -38,7 +48,9 @@ def fetch_repo():
 # like we did with SegmentAnyTree.
 # context_dir is essential: without it Modal takes the current working directory as the
 # context and the Dockerfile's COPY . /workspace copies the wrong thing.
-image = (modal.Image.from_dockerfile(fetch_repo(), context_dir=CTX, add_python="3.11")
+# Only the local client clones; inside the container the Dockerfile path is not opened.
+image = (modal.Image.from_dockerfile(fetch_repo() if modal.is_local() else os.path.join(CTX, "Dockerfile"),
+                                     context_dir=CTX, add_python="3.11")
          .entrypoint([]))
 
 app = modal.App("ff3d-smoke", image=image)

@@ -1,0 +1,5544 @@
+{
+ "settings": {
+  "tolerance": 3.5,
+  "bootstrap": 2000,
+  "seed": 0,
+  "stratified_by_site": true,
+  "equivalence_margin": 0.05,
+  "source": "extra_analyses.json per_plot",
+  "per_site_intervals": "plots of that site resampled",
+  "excess": "approximate, chance recall stored to three decimals"
+ },
+ "plot_average": {
+  "metrics": {
+   "Chamrousse": {
+    "SAT": {
+     "recall": 0.711,
+     "precision": 0.812,
+     "f1": 0.755,
+     "recall_ci": [
+      0.636,
+      0.775
+     ],
+     "precision_ci": [
+      0.738,
+      0.873
+     ],
+     "f1_ci": [
+      0.692,
+      0.8
+     ],
+     "excess_approx": 0.177
+    },
+    "AMS3D": {
+     "recall": 0.654,
+     "precision": 0.837,
+     "f1": 0.729,
+     "recall_ci": [
+      0.589,
+      0.718
+     ],
+     "precision_ci": [
+      0.765,
+      0.9
+     ],
+     "f1_ci": [
+      0.678,
+      0.776
+     ],
+     "excess_approx": 0.162
+    },
+    "FF3D": {
+     "recall": 0.568,
+     "precision": 0.823,
+     "f1": 0.667,
+     "recall_ci": [
+      0.465,
+      0.655
+     ],
+     "precision_ci": [
+      0.709,
+      0.898
+     ],
+     "f1_ci": [
+      0.568,
+      0.742
+     ],
+     "excess_approx": 0.124
+    },
+    "TreeLite3D": {
+     "recall": 0.529,
+     "precision": 0.785,
+     "f1": 0.611,
+     "recall_ci": [
+      0.446,
+      0.62
+     ],
+     "precision_ci": [
+      0.693,
+      0.882
+     ],
+     "f1_ci": [
+      0.566,
+      0.662
+     ],
+     "excess_approx": 0.083
+    },
+    "WS": {
+     "recall": 0.445,
+     "precision": 0.903,
+     "f1": 0.588,
+     "recall_ci": [
+      0.386,
+      0.504
+     ],
+     "precision_ci": [
+      0.806,
+      0.981
+     ],
+     "f1_ci": [
+      0.533,
+      0.644
+     ],
+     "excess_approx": 0.106
+    }
+   },
+   "Pellizzano": {
+    "SAT": {
+     "recall": 0.696,
+     "precision": 0.884,
+     "f1": 0.755,
+     "recall_ci": [
+      0.598,
+      0.792
+     ],
+     "precision_ci": [
+      0.834,
+      0.931
+     ],
+     "f1_ci": [
+      0.697,
+      0.807
+     ],
+     "excess_approx": 0.186
+    },
+    "AMS3D": {
+     "recall": 0.705,
+     "precision": 0.813,
+     "f1": 0.736,
+     "recall_ci": [
+      0.619,
+      0.789
+     ],
+     "precision_ci": [
+      0.745,
+      0.873
+     ],
+     "f1_ci": [
+      0.681,
+      0.792
+     ],
+     "excess_approx": 0.157
+    },
+    "FF3D": {
+     "recall": 0.706,
+     "precision": 0.812,
+     "f1": 0.726,
+     "recall_ci": [
+      0.611,
+      0.801
+     ],
+     "precision_ci": [
+      0.728,
+      0.887
+     ],
+     "f1_ci": [
+      0.676,
+      0.776
+     ],
+     "excess_approx": 0.159
+    },
+    "TreeLite3D": {
+     "recall": 0.71,
+     "precision": 0.639,
+     "f1": 0.648,
+     "recall_ci": [
+      0.652,
+      0.763
+     ],
+     "precision_ci": [
+      0.56,
+      0.715
+     ],
+     "f1_ci": [
+      0.609,
+      0.682
+     ],
+     "excess_approx": 0.053
+    },
+    "WS": {
+     "recall": 0.444,
+     "precision": 0.989,
+     "f1": 0.597,
+     "recall_ci": [
+      0.364,
+      0.522
+     ],
+     "precision_ci": [
+      0.975,
+      1.0
+     ],
+     "f1_ci": [
+      0.52,
+      0.67
+     ],
+     "excess_approx": 0.13
+    }
+   },
+   "Both sites": {
+    "SAT": {
+     "recall": 0.701,
+     "precision": 0.861,
+     "f1": 0.755,
+     "recall_ci": [
+      0.627,
+      0.765
+     ],
+     "precision_ci": [
+      0.821,
+      0.903
+     ],
+     "f1_ci": [
+      0.71,
+      0.793
+     ],
+     "excess_approx": 0.183
+    },
+    "AMS3D": {
+     "recall": 0.689,
+     "precision": 0.821,
+     "f1": 0.734,
+     "recall_ci": [
+      0.627,
+      0.749
+     ],
+     "precision_ci": [
+      0.77,
+      0.869
+     ],
+     "f1_ci": [
+      0.692,
+      0.775
+     ],
+     "excess_approx": 0.159
+    },
+    "FF3D": {
+     "recall": 0.662,
+     "precision": 0.816,
+     "f1": 0.707,
+     "recall_ci": [
+      0.589,
+      0.731
+     ],
+     "precision_ci": [
+      0.752,
+      0.873
+     ],
+     "f1_ci": [
+      0.661,
+      0.751
+     ],
+     "excess_approx": 0.148
+    },
+    "TreeLite3D": {
+     "recall": 0.652,
+     "precision": 0.686,
+     "f1": 0.636,
+     "recall_ci": [
+      0.604,
+      0.698
+     ],
+     "precision_ci": [
+      0.624,
+      0.748
+     ],
+     "f1_ci": [
+      0.604,
+      0.665
+     ],
+     "excess_approx": 0.062
+    },
+    "WS": {
+     "recall": 0.444,
+     "precision": 0.962,
+     "f1": 0.594,
+     "recall_ci": [
+      0.386,
+      0.502
+     ],
+     "precision_ci": [
+      0.928,
+      0.989
+     ],
+     "f1_ci": [
+      0.538,
+      0.648
+     ],
+     "excess_approx": 0.122
+    }
+   }
+  },
+  "order": {
+   "Chamrousse": {
+    "recall": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   },
+   "Pellizzano": {
+    "recall": [
+     "TreeLite3D",
+     "FF3D",
+     "AMS3D",
+     "SAT",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   },
+   "Both sites": {
+    "recall": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   }
+  },
+  "sat_minus": {
+   "Chamrousse": {
+    "AMS3D": {
+     "recall": 0.057,
+     "recall_ci": [
+      0.015,
+      0.09
+     ],
+     "recall_ci90": [
+      0.023,
+      0.086
+     ],
+     "precision": -0.025,
+     "precision_ci": [
+      -0.041,
+      -0.008
+     ],
+     "precision_ci90": [
+      -0.039,
+      -0.01
+     ],
+     "f1": 0.026,
+     "f1_ci": [
+      -0.004,
+      0.053
+     ],
+     "f1_ci90": [
+      0.0,
+      0.05
+     ],
+     "excess_approx": 0.015,
+     "excess_approx_ci": [
+      -0.01,
+      0.038
+     ],
+     "excess_approx_ci90": [
+      -0.006,
+      0.034
+     ],
+     "f1_margin90": 0.05
+    },
+    "FF3D": {
+     "recall": 0.143,
+     "recall_ci": [
+      0.079,
+      0.212
+     ],
+     "recall_ci90": [
+      0.089,
+      0.198
+     ],
+     "precision": -0.011,
+     "precision_ci": [
+      -0.057,
+      0.044
+     ],
+     "precision_ci90": [
+      -0.051,
+      0.035
+     ],
+     "f1": 0.087,
+     "f1_ci": [
+      0.043,
+      0.138
+     ],
+     "f1_ci90": [
+      0.05,
+      0.13
+     ],
+     "excess_approx": 0.053,
+     "excess_approx_ci": [
+      0.031,
+      0.078
+     ],
+     "excess_approx_ci90": [
+      0.034,
+      0.075
+     ],
+     "f1_margin90": 0.13
+    },
+    "TreeLite3D": {
+     "recall": 0.182,
+     "recall_ci": [
+      0.097,
+      0.268
+     ],
+     "recall_ci90": [
+      0.108,
+      0.256
+     ],
+     "precision": 0.027,
+     "precision_ci": [
+      -0.018,
+      0.08
+     ],
+     "precision_ci90": [
+      -0.013,
+      0.068
+     ],
+     "f1": 0.143,
+     "f1_ci": [
+      0.079,
+      0.204
+     ],
+     "f1_ci90": [
+      0.089,
+      0.193
+     ],
+     "excess_approx": 0.095,
+     "excess_approx_ci": [
+      0.052,
+      0.133
+     ],
+     "excess_approx_ci90": [
+      0.059,
+      0.128
+     ],
+     "f1_margin90": 0.193
+    },
+    "WS": {
+     "recall": 0.266,
+     "recall_ci": [
+      0.206,
+      0.321
+     ],
+     "recall_ci90": [
+      0.216,
+      0.312
+     ],
+     "precision": -0.091,
+     "precision_ci": [
+      -0.139,
+      -0.044
+     ],
+     "precision_ci90": [
+      -0.132,
+      -0.051
+     ],
+     "f1": 0.166,
+     "f1_ci": [
+      0.116,
+      0.221
+     ],
+     "f1_ci90": [
+      0.123,
+      0.212
+     ],
+     "excess_approx": 0.071,
+     "excess_approx_ci": [
+      0.051,
+      0.098
+     ],
+     "excess_approx_ci90": [
+      0.053,
+      0.093
+     ],
+     "f1_margin90": 0.213
+    }
+   },
+   "Pellizzano": {
+    "AMS3D": {
+     "recall": -0.009,
+     "recall_ci": [
+      -0.051,
+      0.032
+     ],
+     "recall_ci90": [
+      -0.044,
+      0.026
+     ],
+     "precision": 0.071,
+     "precision_ci": [
+      0.006,
+      0.152
+     ],
+     "precision_ci90": [
+      0.015,
+      0.14
+     ],
+     "f1": 0.019,
+     "f1_ci": [
+      -0.023,
+      0.062
+     ],
+     "f1_ci90": [
+      -0.017,
+      0.054
+     ],
+     "excess_approx": 0.029,
+     "excess_approx_ci": [
+      -0.006,
+      0.066
+     ],
+     "excess_approx_ci90": [
+      -0.0,
+      0.06
+     ],
+     "f1_margin90": 0.054
+    },
+    "FF3D": {
+     "recall": -0.01,
+     "recall_ci": [
+      -0.043,
+      0.022
+     ],
+     "recall_ci90": [
+      -0.038,
+      0.018
+     ],
+     "precision": 0.072,
+     "precision_ci": [
+      0.009,
+      0.152
+     ],
+     "precision_ci90": [
+      0.017,
+      0.138
+     ],
+     "f1": 0.029,
+     "f1_ci": [
+      -0.011,
+      0.07
+     ],
+     "f1_ci90": [
+      -0.005,
+      0.063
+     ],
+     "excess_approx": 0.027,
+     "excess_approx_ci": [
+      -0.005,
+      0.067
+     ],
+     "excess_approx_ci90": [
+      -0.001,
+      0.059
+     ],
+     "f1_margin90": 0.063
+    },
+    "TreeLite3D": {
+     "recall": -0.014,
+     "recall_ci": [
+      -0.105,
+      0.075
+     ],
+     "recall_ci90": [
+      -0.09,
+      0.062
+     ],
+     "precision": 0.245,
+     "precision_ci": [
+      0.157,
+      0.344
+     ],
+     "precision_ci90": [
+      0.167,
+      0.328
+     ],
+     "f1": 0.107,
+     "f1_ci": [
+      0.034,
+      0.179
+     ],
+     "f1_ci90": [
+      0.046,
+      0.165
+     ],
+     "excess_approx": 0.133,
+     "excess_approx_ci": [
+      0.078,
+      0.19
+     ],
+     "excess_approx_ci90": [
+      0.087,
+      0.18
+     ],
+     "f1_margin90": 0.165
+    },
+    "WS": {
+     "recall": 0.252,
+     "recall_ci": [
+      0.188,
+      0.31
+     ],
+     "recall_ci90": [
+      0.198,
+      0.302
+     ],
+     "precision": -0.105,
+     "precision_ci": [
+      -0.152,
+      -0.064
+     ],
+     "precision_ci90": [
+      -0.144,
+      -0.069
+     ],
+     "f1": 0.158,
+     "f1_ci": [
+      0.11,
+      0.202
+     ],
+     "f1_ci90": [
+      0.117,
+      0.196
+     ],
+     "excess_approx": 0.056,
+     "excess_approx_ci": [
+      0.033,
+      0.079
+     ],
+     "excess_approx_ci90": [
+      0.036,
+      0.075
+     ],
+     "f1_margin90": 0.196
+    }
+   },
+   "Both sites": {
+    "AMS3D": {
+     "recall": 0.012,
+     "recall_ci": [
+      -0.02,
+      0.042
+     ],
+     "recall_ci90": [
+      -0.014,
+      0.037
+     ],
+     "precision": 0.041,
+     "precision_ci": [
+      -0.006,
+      0.095
+     ],
+     "precision_ci90": [
+      0.001,
+      0.086
+     ],
+     "f1": 0.021,
+     "f1_ci": [
+      -0.009,
+      0.051
+     ],
+     "f1_ci90": [
+      -0.005,
+      0.046
+     ],
+     "excess_approx": 0.024,
+     "excess_approx_ci": [
+      -0.001,
+      0.051
+     ],
+     "excess_approx_ci90": [
+      0.002,
+      0.047
+     ],
+     "f1_margin90": 0.047
+    },
+    "FF3D": {
+     "recall": 0.039,
+     "recall_ci": [
+      0.009,
+      0.069
+     ],
+     "recall_ci90": [
+      0.014,
+      0.064
+     ],
+     "precision": 0.046,
+     "precision_ci": [
+      -0.0,
+      0.101
+     ],
+     "precision_ci90": [
+      0.006,
+      0.091
+     ],
+     "f1": 0.047,
+     "f1_ci": [
+      0.017,
+      0.079
+     ],
+     "f1_ci90": [
+      0.022,
+      0.072
+     ],
+     "excess_approx": 0.036,
+     "excess_approx_ci": [
+      0.013,
+      0.063
+     ],
+     "excess_approx_ci90": [
+      0.016,
+      0.057
+     ],
+     "f1_margin90": 0.073
+    },
+    "TreeLite3D": {
+     "recall": 0.049,
+     "recall_ci": [
+      -0.021,
+      0.112
+     ],
+     "recall_ci90": [
+      -0.009,
+      0.102
+     ],
+     "precision": 0.176,
+     "precision_ci": [
+      0.111,
+      0.245
+     ],
+     "precision_ci90": [
+      0.12,
+      0.233
+     ],
+     "f1": 0.119,
+     "f1_ci": [
+      0.063,
+      0.171
+     ],
+     "f1_ci90": [
+      0.072,
+      0.162
+     ],
+     "excess_approx": 0.121,
+     "excess_approx_ci": [
+      0.082,
+      0.161
+     ],
+     "excess_approx_ci90": [
+      0.087,
+      0.154
+     ],
+     "f1_margin90": 0.162
+    },
+    "WS": {
+     "recall": 0.257,
+     "recall_ci": [
+      0.208,
+      0.3
+     ],
+     "recall_ci90": [
+      0.214,
+      0.294
+     ],
+     "precision": -0.101,
+     "precision_ci": [
+      -0.135,
+      -0.068
+     ],
+     "precision_ci90": [
+      -0.129,
+      -0.073
+     ],
+     "f1": 0.161,
+     "f1_ci": [
+      0.123,
+      0.195
+     ],
+     "f1_ci90": [
+      0.13,
+      0.191
+     ],
+     "excess_approx": 0.061,
+     "excess_approx_ci": [
+      0.044,
+      0.08
+     ],
+     "excess_approx_ci90": [
+      0.046,
+      0.076
+     ],
+     "f1_margin90": 0.191
+    }
+   }
+  },
+  "f1_by_plot": {
+   "Chamrousse": {
+    "AMS3D": {
+     "sat_wins": 5,
+     "sat_ties": 0,
+     "sat_loses": 2,
+     "tied_plots": [],
+     "lost_plots": [
+      "cham/1",
+      "cham/3b"
+     ]
+    },
+    "FF3D": {
+     "sat_wins": 7,
+     "sat_ties": 0,
+     "sat_loses": 0,
+     "tied_plots": [],
+     "lost_plots": []
+    },
+    "TreeLite3D": {
+     "sat_wins": 6,
+     "sat_ties": 0,
+     "sat_loses": 1,
+     "tied_plots": [],
+     "lost_plots": [
+      "cham/1"
+     ]
+    },
+    "WS": {
+     "sat_wins": 7,
+     "sat_ties": 0,
+     "sat_loses": 0,
+     "tied_plots": [],
+     "lost_plots": []
+    }
+   },
+   "Pellizzano": {
+    "AMS3D": {
+     "sat_wins": 9,
+     "sat_ties": 0,
+     "sat_loses": 6,
+     "tied_plots": [],
+     "lost_plots": [
+      "pell/p1",
+      "pell/p4",
+      "pell/p6",
+      "pell/p7",
+      "pell/p9",
+      "pell/p13"
+     ]
+    },
+    "FF3D": {
+     "sat_wins": 9,
+     "sat_ties": 0,
+     "sat_loses": 6,
+     "tied_plots": [],
+     "lost_plots": [
+      "pell/p1",
+      "pell/p2",
+      "pell/p3",
+      "pell/p7",
+      "pell/p9",
+      "pell/p11"
+     ]
+    },
+    "TreeLite3D": {
+     "sat_wins": 12,
+     "sat_ties": 0,
+     "sat_loses": 3,
+     "tied_plots": [],
+     "lost_plots": [
+      "pell/p1",
+      "pell/p7",
+      "pell/p8"
+     ]
+    },
+    "WS": {
+     "sat_wins": 13,
+     "sat_ties": 1,
+     "sat_loses": 1,
+     "tied_plots": [
+      "pell/p10"
+     ],
+     "lost_plots": [
+      "pell/p4"
+     ]
+    }
+   },
+   "Both sites": {
+    "AMS3D": {
+     "sat_wins": 14,
+     "sat_ties": 0,
+     "sat_loses": 8,
+     "tied_plots": [],
+     "lost_plots": [
+      "cham/1",
+      "cham/3b",
+      "pell/p1",
+      "pell/p4",
+      "pell/p6",
+      "pell/p7",
+      "pell/p9",
+      "pell/p13"
+     ]
+    },
+    "FF3D": {
+     "sat_wins": 16,
+     "sat_ties": 0,
+     "sat_loses": 6,
+     "tied_plots": [],
+     "lost_plots": [
+      "pell/p1",
+      "pell/p2",
+      "pell/p3",
+      "pell/p7",
+      "pell/p9",
+      "pell/p11"
+     ]
+    },
+    "TreeLite3D": {
+     "sat_wins": 18,
+     "sat_ties": 0,
+     "sat_loses": 4,
+     "tied_plots": [],
+     "lost_plots": [
+      "cham/1",
+      "pell/p1",
+      "pell/p7",
+      "pell/p8"
+     ]
+    },
+    "WS": {
+     "sat_wins": 20,
+     "sat_ties": 1,
+     "sat_loses": 1,
+     "tied_plots": [
+      "pell/p10"
+     ],
+     "lost_plots": [
+      "pell/p4"
+     ]
+    }
+   }
+  },
+  "pooled_order": {
+   "Chamrousse": {
+    "recall": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   },
+   "Pellizzano": {
+    "recall": [
+     "TreeLite3D",
+     "AMS3D",
+     "FF3D",
+     "SAT",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   },
+   "Both sites": {
+    "recall": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   }
+  },
+  "same_order_as_pooled": {
+   "Chamrousse": {
+    "recall": true,
+    "f1": true
+   },
+   "Pellizzano": {
+    "recall": false,
+    "f1": true
+   },
+   "Both sites": {
+    "recall": true,
+    "f1": true
+   }
+  }
+ },
+ "leave_one_plot_out": {
+  "all_plots": {
+   "plots": 22,
+   "trees": 1437,
+   "pooled": {
+    "SAT": {
+     "recall": 0.676,
+     "precision": 0.84,
+     "f1": 0.749
+    },
+    "AMS3D": {
+     "recall": 0.643,
+     "precision": 0.832,
+     "f1": 0.726
+    },
+    "FF3D": {
+     "recall": 0.611,
+     "precision": 0.84,
+     "f1": 0.707
+    },
+    "TreeLite3D": {
+     "recall": 0.564,
+     "precision": 0.693,
+     "f1": 0.622
+    },
+    "WS": {
+     "recall": 0.41,
+     "precision": 0.936,
+     "f1": 0.57
+    }
+   },
+   "sat_minus": {
+    "AMS3D": {
+     "recall": 0.033,
+     "f1": 0.023,
+     "recall_ci": [
+      -0.006,
+      0.057
+     ],
+     "f1_ci": [
+      -0.0,
+      0.041
+     ],
+     "recall_ci90": [
+      0.001,
+      0.054
+     ],
+     "f1_ci90": [
+      0.004,
+      0.038
+     ],
+     "f1_margin90": 0.039,
+     "excess_approx": 0.019,
+     "excess_approx_ci": [
+      0.003,
+      0.032
+     ],
+     "excess_approx_ci90": [
+      0.006,
+      0.03
+     ]
+    },
+    "FF3D": {
+     "recall": 0.065,
+     "f1": 0.041,
+     "recall_ci": [
+      0.041,
+      0.096
+     ],
+     "f1_ci": [
+      0.025,
+      0.069
+     ],
+     "recall_ci90": [
+      0.044,
+      0.089
+     ],
+     "f1_ci90": [
+      0.027,
+      0.062
+     ],
+     "f1_margin90": 0.063,
+     "excess_approx": 0.027,
+     "excess_approx_ci": [
+      0.015,
+      0.046
+     ],
+     "excess_approx_ci90": [
+      0.017,
+      0.043
+     ]
+    },
+    "TreeLite3D": {
+     "recall": 0.112,
+     "f1": 0.127,
+     "recall_ci": [
+      0.008,
+      0.181
+     ],
+     "f1_ci": [
+      0.067,
+      0.17
+     ],
+     "recall_ci90": [
+      0.029,
+      0.17
+     ],
+     "f1_ci90": [
+      0.078,
+      0.163
+     ],
+     "f1_margin90": 0.164,
+     "excess_approx": 0.105,
+     "excess_approx_ci": [
+      0.072,
+      0.131
+     ],
+     "excess_approx_ci90": [
+      0.078,
+      0.126
+     ]
+    },
+    "WS": {
+     "recall": 0.266,
+     "f1": 0.179,
+     "recall_ci": [
+      0.223,
+      0.293
+     ],
+     "f1_ci": [
+      0.146,
+      0.204
+     ],
+     "recall_ci90": [
+      0.229,
+      0.289
+     ],
+     "f1_ci90": [
+      0.151,
+      0.2
+     ],
+     "f1_margin90": 0.2,
+     "excess_approx": 0.062,
+     "excess_approx_ci": [
+      0.047,
+      0.081
+     ],
+     "excess_approx_ci90": [
+      0.049,
+      0.077
+     ]
+    }
+   },
+   "order": {
+    "recall": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ],
+    "f1": [
+     "SAT",
+     "AMS3D",
+     "FF3D",
+     "TreeLite3D",
+     "WS"
+    ]
+   }
+  },
+  "summary": {
+   "pooled": {
+    "SAT": {
+     "recall": {
+      "min": 0.658,
+      "max": 0.688,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p2"
+     },
+     "precision": {
+      "min": 0.834,
+      "max": 0.856,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1": {
+      "min": 0.74,
+      "max": 0.761,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     }
+    },
+    "AMS3D": {
+     "recall": {
+      "min": 0.633,
+      "max": 0.66,
+      "min_without": "cham/3",
+      "max_without": "cham/2"
+     },
+     "precision": {
+      "min": 0.824,
+      "max": 0.846,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1": {
+      "min": 0.72,
+      "max": 0.733,
+      "min_without": "cham/3",
+      "max_without": "cham/1"
+     }
+    },
+    "FF3D": {
+     "recall": {
+      "min": 0.594,
+      "max": 0.631,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "precision": {
+      "min": 0.832,
+      "max": 0.858,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "f1": {
+      "min": 0.694,
+      "max": 0.728,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     }
+    },
+    "TreeLite3D": {
+     "recall": {
+      "min": 0.552,
+      "max": 0.591,
+      "min_without": "cham/3",
+      "max_without": "cham/Premol"
+     },
+     "precision": {
+      "min": 0.676,
+      "max": 0.707,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p13"
+     },
+     "f1": {
+      "min": 0.613,
+      "max": 0.63,
+      "min_without": "pell/p8",
+      "max_without": "cham/2"
+     }
+    },
+    "WS": {
+     "recall": {
+      "min": 0.399,
+      "max": 0.419,
+      "min_without": "cham/3",
+      "max_without": "pell/p8"
+     },
+     "precision": {
+      "min": 0.925,
+      "max": 0.97,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "f1": {
+      "min": 0.559,
+      "max": 0.579,
+      "min_without": "cham/3",
+      "max_without": "pell/p8"
+     }
+    }
+   },
+   "order_recall_changed": {
+    "removals": 0,
+    "without": [],
+    "orders": {}
+   },
+   "order_f1_changed": {
+    "removals": 0,
+    "without": [],
+    "orders": {}
+   },
+   "sat_minus": {
+    "AMS3D": {
+     "recall": {
+      "min": 0.019,
+      "max": 0.041,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p1"
+     },
+     "recall_ci_lower": {
+      "min": -0.018,
+      "max": 0.008,
+      "min_without": "cham/2",
+      "max_without": "pell/p1"
+     },
+     "recall_ci_upper": {
+      "min": 0.05,
+      "max": 0.062,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p1"
+     },
+     "recall_ci90_lower": {
+      "min": -0.012,
+      "max": 0.015,
+      "min_without": "cham/2",
+      "max_without": "pell/p1"
+     },
+     "recall_ci90_upper": {
+      "min": 0.046,
+      "max": 0.059,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p1"
+     },
+     "recall_ci_excludes_zero": 2,
+     "recall_ci90_excludes_zero": 9,
+     "recall_ci_includes_zero_without": [
+      "cham/1b",
+      "cham/2",
+      "cham/3",
+      "cham/3b",
+      "cham/4",
+      "cham/Premol",
+      "pell/p2",
+      "pell/p3",
+      "pell/p4",
+      "pell/p5",
+      "pell/p6",
+      "pell/p7",
+      "pell/p8",
+      "pell/p9",
+      "pell/p10",
+      "pell/p11",
+      "pell/p12",
+      "pell/p13",
+      "pell/p14",
+      "pell/p15"
+     ],
+     "recall_ci90_includes_zero_without": [
+      "cham/1b",
+      "cham/2",
+      "cham/3",
+      "cham/4",
+      "cham/Premol",
+      "pell/p2",
+      "pell/p3",
+      "pell/p4",
+      "pell/p9",
+      "pell/p10",
+      "pell/p11",
+      "pell/p12",
+      "pell/p15"
+     ],
+     "f1": {
+      "min": 0.018,
+      "max": 0.028,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "f1_ci_lower": {
+      "min": -0.008,
+      "max": 0.008,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1_ci_upper": {
+      "min": 0.036,
+      "max": 0.044,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1_ci90_lower": {
+      "min": -0.003,
+      "max": 0.011,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1_ci90_upper": {
+      "min": 0.033,
+      "max": 0.041,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1_ci_excludes_zero": 4,
+     "f1_ci90_excludes_zero": 19,
+     "f1_ci_includes_zero_without": [
+      "cham/1b",
+      "cham/2",
+      "cham/3",
+      "cham/3b",
+      "cham/4",
+      "cham/Premol",
+      "pell/p2",
+      "pell/p3",
+      "pell/p4",
+      "pell/p5",
+      "pell/p7",
+      "pell/p8",
+      "pell/p9",
+      "pell/p10",
+      "pell/p11",
+      "pell/p12",
+      "pell/p14",
+      "pell/p15"
+     ],
+     "f1_ci90_includes_zero_without": [
+      "cham/2",
+      "cham/4",
+      "cham/Premol"
+     ],
+     "excess_approx": {
+      "min": 0.016,
+      "max": 0.022,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_lower": {
+      "min": 0.0,
+      "max": 0.009,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_upper": {
+      "min": 0.028,
+      "max": 0.035,
+      "min_without": "pell/p15",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_lower": {
+      "min": 0.002,
+      "max": 0.011,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_upper": {
+      "min": 0.026,
+      "max": 0.033,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_excludes_zero": 21,
+     "excess_approx_ci90_excludes_zero": 22,
+     "excess_approx_ci_includes_zero_without": [
+      "cham/Premol"
+     ],
+     "excess_approx_ci90_includes_zero_without": [],
+     "f1_ci90_within_margin": 22,
+     "f1_margin90": {
+      "min": 0.033,
+      "max": 0.041,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     }
+    },
+    "FF3D": {
+     "recall": {
+      "min": 0.054,
+      "max": 0.071,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "recall_ci_lower": {
+      "min": 0.029,
+      "max": 0.047,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "recall_ci_upper": {
+      "min": 0.078,
+      "max": 0.105,
+      "min_without": "cham/1",
+      "max_without": "pell/p7"
+     },
+     "recall_ci90_lower": {
+      "min": 0.033,
+      "max": 0.051,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "recall_ci90_upper": {
+      "min": 0.074,
+      "max": 0.098,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "recall_ci_excludes_zero": 22,
+     "recall_ci90_excludes_zero": 22,
+     "recall_ci_includes_zero_without": [],
+     "recall_ci90_includes_zero_without": [],
+     "f1": {
+      "min": 0.033,
+      "max": 0.047,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "f1_ci_lower": {
+      "min": 0.019,
+      "max": 0.028,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "f1_ci_upper": {
+      "min": 0.052,
+      "max": 0.074,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "f1_ci90_lower": {
+      "min": 0.021,
+      "max": 0.03,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "f1_ci90_upper": {
+      "min": 0.049,
+      "max": 0.069,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "f1_ci_excludes_zero": 22,
+     "f1_ci90_excludes_zero": 22,
+     "f1_ci_includes_zero_without": [],
+     "f1_ci90_includes_zero_without": [],
+     "excess_approx": {
+      "min": 0.022,
+      "max": 0.032,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "excess_approx_ci_lower": {
+      "min": 0.012,
+      "max": 0.017,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "excess_approx_ci_upper": {
+      "min": 0.036,
+      "max": 0.051,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "excess_approx_ci90_lower": {
+      "min": 0.013,
+      "max": 0.019,
+      "min_without": "cham/1",
+      "max_without": "pell/p2"
+     },
+     "excess_approx_ci90_upper": {
+      "min": 0.033,
+      "max": 0.048,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     },
+     "excess_approx_ci_excludes_zero": 22,
+     "excess_approx_ci90_excludes_zero": 22,
+     "excess_approx_ci_includes_zero_without": [],
+     "excess_approx_ci90_includes_zero_without": [],
+     "f1_ci90_within_margin": 1,
+     "f1_margin90": {
+      "min": 0.049,
+      "max": 0.069,
+      "min_without": "cham/1",
+      "max_without": "cham/Premol"
+     }
+    },
+    "TreeLite3D": {
+     "recall": {
+      "min": 0.068,
+      "max": 0.132,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p8"
+     },
+     "recall_ci_lower": {
+      "min": -0.015,
+      "max": 0.037,
+      "min_without": "cham/4",
+      "max_without": "pell/p8"
+     },
+     "recall_ci_upper": {
+      "min": 0.15,
+      "max": 0.193,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p8"
+     },
+     "recall_ci90_lower": {
+      "min": -0.005,
+      "max": 0.055,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p8"
+     },
+     "recall_ci90_upper": {
+      "min": 0.138,
+      "max": 0.186,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p8"
+     },
+     "recall_ci_excludes_zero": 19,
+     "recall_ci90_excludes_zero": 20,
+     "recall_ci_includes_zero_without": [
+      "cham/2",
+      "cham/4",
+      "cham/Premol"
+     ],
+     "recall_ci90_includes_zero_without": [
+      "cham/4",
+      "cham/Premol"
+     ],
+     "f1": {
+      "min": 0.11,
+      "max": 0.139,
+      "min_without": "cham/Premol",
+      "max_without": "pell/p8"
+     },
+     "f1_ci_lower": {
+      "min": 0.055,
+      "max": 0.087,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "f1_ci_upper": {
+      "min": 0.156,
+      "max": 0.177,
+      "min_without": "cham/4",
+      "max_without": "pell/p8"
+     },
+     "f1_ci90_lower": {
+      "min": 0.064,
+      "max": 0.096,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "f1_ci90_upper": {
+      "min": 0.15,
+      "max": 0.172,
+      "min_without": "cham/4",
+      "max_without": "pell/p8"
+     },
+     "f1_ci_excludes_zero": 22,
+     "f1_ci90_excludes_zero": 22,
+     "f1_ci_includes_zero_without": [],
+     "f1_ci90_includes_zero_without": [],
+     "excess_approx": {
+      "min": 0.097,
+      "max": 0.112,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_lower": {
+      "min": 0.066,
+      "max": 0.085,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_upper": {
+      "min": 0.121,
+      "max": 0.139,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_lower": {
+      "min": 0.071,
+      "max": 0.089,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_upper": {
+      "min": 0.118,
+      "max": 0.134,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_excludes_zero": 22,
+     "excess_approx_ci90_excludes_zero": 22,
+     "excess_approx_ci_includes_zero_without": [],
+     "excess_approx_ci90_includes_zero_without": [],
+     "f1_ci90_within_margin": 0,
+     "f1_margin90": {
+      "min": 0.151,
+      "max": 0.172,
+      "min_without": "cham/4",
+      "max_without": "pell/p8"
+     }
+    },
+    "WS": {
+     "recall": {
+      "min": 0.252,
+      "max": 0.276,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "recall_ci_lower": {
+      "min": 0.215,
+      "max": 0.244,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "recall_ci_upper": {
+      "min": 0.286,
+      "max": 0.298,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "recall_ci90_lower": {
+      "min": 0.221,
+      "max": 0.25,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "recall_ci90_upper": {
+      "min": 0.282,
+      "max": 0.295,
+      "min_without": "cham/Premol",
+      "max_without": "cham/1"
+     },
+     "recall_ci_excludes_zero": 22,
+     "recall_ci90_excludes_zero": 22,
+     "recall_ci_includes_zero_without": [],
+     "recall_ci90_includes_zero_without": [],
+     "f1": {
+      "min": 0.174,
+      "max": 0.186,
+      "min_without": "cham/2",
+      "max_without": "cham/1"
+     },
+     "f1_ci_lower": {
+      "min": 0.137,
+      "max": 0.157,
+      "min_without": "cham/Premol",
+      "max_without": "cham/3"
+     },
+     "f1_ci_upper": {
+      "min": 0.197,
+      "max": 0.211,
+      "min_without": "pell/p8",
+      "max_without": "cham/3"
+     },
+     "f1_ci90_lower": {
+      "min": 0.143,
+      "max": 0.164,
+      "min_without": "cham/Premol",
+      "max_without": "cham/3"
+     },
+     "f1_ci90_upper": {
+      "min": 0.194,
+      "max": 0.206,
+      "min_without": "pell/p8",
+      "max_without": "cham/3"
+     },
+     "f1_ci_excludes_zero": 22,
+     "f1_ci90_excludes_zero": 22,
+     "f1_ci_includes_zero_without": [],
+     "f1_ci90_includes_zero_without": [],
+     "excess_approx": {
+      "min": 0.054,
+      "max": 0.064,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_lower": {
+      "min": 0.043,
+      "max": 0.049,
+      "min_without": "cham/4",
+      "max_without": "pell/p7"
+     },
+     "excess_approx_ci_upper": {
+      "min": 0.064,
+      "max": 0.085,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_lower": {
+      "min": 0.044,
+      "max": 0.051,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci90_upper": {
+      "min": 0.062,
+      "max": 0.081,
+      "min_without": "cham/4",
+      "max_without": "cham/1"
+     },
+     "excess_approx_ci_excludes_zero": 22,
+     "excess_approx_ci90_excludes_zero": 22,
+     "excess_approx_ci_includes_zero_without": [],
+     "excess_approx_ci90_includes_zero_without": [],
+     "f1_ci90_within_margin": 0,
+     "f1_margin90": {
+      "min": 0.194,
+      "max": 0.207,
+      "min_without": "pell/p8",
+      "max_without": "cham/3"
+     }
+    }
+   }
+  },
+  "without": {
+   "cham/1": {
+    "plots": 21,
+    "trees": 1345,
+    "pooled": {
+     "SAT": {
+      "recall": 0.685,
+      "precision": 0.856,
+      "f1": 0.761
+     },
+     "AMS3D": {
+      "recall": 0.647,
+      "precision": 0.846,
+      "f1": 0.733
+     },
+     "FF3D": {
+      "recall": 0.631,
+      "precision": 0.858,
+      "f1": 0.728
+     },
+     "TreeLite3D": {
+      "recall": 0.564,
+      "precision": 0.699,
+      "f1": 0.624
+     },
+     "WS": {
+      "recall": 0.409,
+      "precision": 0.97,
+      "f1": 0.575
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.038,
+      "f1": 0.028,
+      "recall_ci": [
+       0.002,
+       0.059
+      ],
+      "f1_ci": [
+       0.008,
+       0.044
+      ],
+      "recall_ci90": [
+       0.009,
+       0.057
+      ],
+      "f1_ci90": [
+       0.011,
+       0.041
+      ],
+      "f1_margin90": 0.041,
+      "excess_approx": 0.022,
+      "excess_approx_ci": [
+       0.009,
+       0.035
+      ],
+      "excess_approx_ci90": [
+       0.011,
+       0.033
+      ]
+     },
+     "FF3D": {
+      "recall": 0.054,
+      "f1": 0.033,
+      "recall_ci": [
+       0.029,
+       0.078
+      ],
+      "f1_ci": [
+       0.019,
+       0.052
+      ],
+      "recall_ci90": [
+       0.033,
+       0.074
+      ],
+      "f1_ci90": [
+       0.021,
+       0.049
+      ],
+      "f1_margin90": 0.049,
+      "excess_approx": 0.022,
+      "excess_approx_ci": [
+       0.012,
+       0.036
+      ],
+      "excess_approx_ci90": [
+       0.013,
+       0.033
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.12,
+      "f1": 0.136,
+      "recall_ci": [
+       0.025,
+       0.184
+      ],
+      "f1_ci": [
+       0.087,
+       0.176
+      ],
+      "recall_ci90": [
+       0.042,
+       0.176
+      ],
+      "f1_ci90": [
+       0.096,
+       0.17
+      ],
+      "f1_margin90": 0.171,
+      "excess_approx": 0.112,
+      "excess_approx_ci": [
+       0.085,
+       0.139
+      ],
+      "excess_approx_ci90": [
+       0.089,
+       0.134
+      ]
+     },
+     "WS": {
+      "recall": 0.276,
+      "f1": 0.186,
+      "recall_ci": [
+       0.244,
+       0.298
+      ],
+      "f1_ci": [
+       0.156,
+       0.21
+      ],
+      "recall_ci90": [
+       0.25,
+       0.295
+      ],
+      "f1_ci90": [
+       0.162,
+       0.205
+      ],
+      "f1_margin90": 0.206,
+      "excess_approx": 0.064,
+      "excess_approx_ci": [
+       0.048,
+       0.085
+      ],
+      "excess_approx_ci90": [
+       0.051,
+       0.081
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/1b": {
+    "plots": 21,
+    "trees": 1401,
+    "pooled": {
+     "SAT": {
+      "recall": 0.674,
+      "precision": 0.841,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.643,
+      "precision": 0.833,
+      "f1": 0.726
+     },
+     "FF3D": {
+      "recall": 0.615,
+      "precision": 0.839,
+      "f1": 0.71
+     },
+     "TreeLite3D": {
+      "recall": 0.563,
+      "precision": 0.691,
+      "f1": 0.621
+     },
+     "WS": {
+      "recall": 0.407,
+      "precision": 0.941,
+      "f1": 0.568
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.031,
+      "f1": 0.022,
+      "recall_ci": [
+       -0.012,
+       0.057
+      ],
+      "f1_ci": [
+       -0.003,
+       0.04
+      ],
+      "recall_ci90": [
+       -0.003,
+       0.054
+      ],
+      "f1_ci90": [
+       0.001,
+       0.037
+      ],
+      "f1_margin90": 0.038,
+      "excess_approx": 0.018,
+      "excess_approx_ci": [
+       0.002,
+       0.031
+      ],
+      "excess_approx_ci90": [
+       0.004,
+       0.029
+      ]
+     },
+     "FF3D": {
+      "recall": 0.059,
+      "f1": 0.038,
+      "recall_ci": [
+       0.031,
+       0.087
+      ],
+      "f1_ci": [
+       0.021,
+       0.064
+      ],
+      "recall_ci90": [
+       0.036,
+       0.082
+      ],
+      "f1_ci90": [
+       0.023,
+       0.059
+      ],
+      "f1_margin90": 0.06,
+      "excess_approx": 0.026,
+      "excess_approx_ci": [
+       0.013,
+       0.046
+      ],
+      "excess_approx_ci90": [
+       0.015,
+       0.042
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.111,
+      "f1": 0.128,
+      "recall_ci": [
+       0.011,
+       0.18
+      ],
+      "f1_ci": [
+       0.069,
+       0.171
+      ],
+      "recall_ci90": [
+       0.029,
+       0.171
+      ],
+      "f1_ci90": [
+       0.08,
+       0.165
+      ],
+      "f1_margin90": 0.165,
+      "excess_approx": 0.105,
+      "excess_approx_ci": [
+       0.073,
+       0.133
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.129
+      ]
+     },
+     "WS": {
+      "recall": 0.267,
+      "f1": 0.18,
+      "recall_ci": [
+       0.225,
+       0.295
+      ],
+      "f1_ci": [
+       0.148,
+       0.207
+      ],
+      "recall_ci90": [
+       0.234,
+       0.291
+      ],
+      "f1_ci90": [
+       0.154,
+       0.202
+      ],
+      "f1_margin90": 0.203,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.046,
+       0.083
+      ],
+      "excess_approx_ci90": [
+       0.048,
+       0.078
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/2": {
+    "plots": 21,
+    "trees": 1293,
+    "pooled": {
+     "SAT": {
+      "recall": 0.684,
+      "precision": 0.834,
+      "f1": 0.751
+     },
+     "AMS3D": {
+      "recall": 0.66,
+      "precision": 0.824,
+      "f1": 0.733
+     },
+     "FF3D": {
+      "recall": 0.616,
+      "precision": 0.835,
+      "f1": 0.709
+     },
+     "TreeLite3D": {
+      "recall": 0.586,
+      "precision": 0.682,
+      "f1": 0.63
+     },
+     "WS": {
+      "recall": 0.418,
+      "precision": 0.931,
+      "f1": 0.577
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.024,
+      "f1": 0.019,
+      "recall_ci": [
+       -0.018,
+       0.051
+      ],
+      "f1_ci": [
+       -0.008,
+       0.036
+      ],
+      "recall_ci90": [
+       -0.012,
+       0.048
+      ],
+      "f1_ci90": [
+       -0.003,
+       0.033
+      ],
+      "f1_margin90": 0.033,
+      "excess_approx": 0.018,
+      "excess_approx_ci": [
+       0.001,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.003,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.067,
+      "f1": 0.042,
+      "recall_ci": [
+       0.043,
+       0.095
+      ],
+      "f1_ci": [
+       0.024,
+       0.07
+      ],
+      "recall_ci90": [
+       0.047,
+       0.091
+      ],
+      "f1_ci90": [
+       0.026,
+       0.065
+      ],
+      "f1_margin90": 0.065,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.015,
+       0.049
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.097,
+      "f1": 0.121,
+      "recall_ci": [
+       -0.013,
+       0.175
+      ],
+      "f1_ci": [
+       0.059,
+       0.167
+      ],
+      "recall_ci90": [
+       0.002,
+       0.164
+      ],
+      "f1_ci90": [
+       0.071,
+       0.161
+      ],
+      "f1_margin90": 0.161,
+      "excess_approx": 0.108,
+      "excess_approx_ci": [
+       0.074,
+       0.138
+      ],
+      "excess_approx_ci90": [
+       0.079,
+       0.132
+      ]
+     },
+     "WS": {
+      "recall": 0.265,
+      "f1": 0.174,
+      "recall_ci": [
+       0.221,
+       0.296
+      ],
+      "f1_ci": [
+       0.14,
+       0.199
+      ],
+      "recall_ci90": [
+       0.227,
+       0.291
+      ],
+      "f1_ci90": [
+       0.147,
+       0.196
+      ],
+      "f1_margin90": 0.196,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.045,
+       0.085
+      ],
+      "excess_approx_ci90": [
+       0.048,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/3": {
+    "plots": 21,
+    "trees": 1345,
+    "pooled": {
+     "SAT": {
+      "recall": 0.665,
+      "precision": 0.847,
+      "f1": 0.745
+     },
+     "AMS3D": {
+      "recall": 0.633,
+      "precision": 0.835,
+      "f1": 0.72
+     },
+     "FF3D": {
+      "recall": 0.604,
+      "precision": 0.841,
+      "f1": 0.703
+     },
+     "TreeLite3D": {
+      "recall": 0.552,
+      "precision": 0.703,
+      "f1": 0.618
+     },
+     "WS": {
+      "recall": 0.399,
+      "precision": 0.934,
+      "f1": 0.559
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.032,
+      "f1": 0.025,
+      "recall_ci": [
+       -0.011,
+       0.058
+      ],
+      "f1_ci": [
+       -0.001,
+       0.043
+      ],
+      "recall_ci90": [
+       -0.003,
+       0.055
+      ],
+      "f1_ci90": [
+       0.004,
+       0.04
+      ],
+      "f1_margin90": 0.04,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.004,
+       0.034
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.032
+      ]
+     },
+     "FF3D": {
+      "recall": 0.061,
+      "f1": 0.042,
+      "recall_ci": [
+       0.034,
+       0.093
+      ],
+      "f1_ci": [
+       0.024,
+       0.07
+      ],
+      "recall_ci90": [
+       0.039,
+       0.086
+      ],
+      "f1_ci90": [
+       0.026,
+       0.064
+      ],
+      "f1_margin90": 0.065,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.015,
+       0.048
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.044
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.113,
+      "f1": 0.127,
+      "recall_ci": [
+       0.012,
+       0.183
+      ],
+      "f1_ci": [
+       0.065,
+       0.171
+      ],
+      "recall_ci90": [
+       0.024,
+       0.174
+      ],
+      "f1_ci90": [
+       0.075,
+       0.166
+      ],
+      "f1_margin90": 0.167,
+      "excess_approx": 0.102,
+      "excess_approx_ci": [
+       0.068,
+       0.131
+      ],
+      "excess_approx_ci90": [
+       0.075,
+       0.126
+      ]
+     },
+     "WS": {
+      "recall": 0.266,
+      "f1": 0.186,
+      "recall_ci": [
+       0.224,
+       0.295
+      ],
+      "f1_ci": [
+       0.157,
+       0.211
+      ],
+      "recall_ci90": [
+       0.23,
+       0.291
+      ],
+      "f1_ci90": [
+       0.164,
+       0.206
+      ],
+      "f1_margin90": 0.207,
+      "excess_approx": 0.063,
+      "excess_approx_ci": [
+       0.046,
+       0.085
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/3b": {
+    "plots": 21,
+    "trees": 1398,
+    "pooled": {
+     "SAT": {
+      "recall": 0.674,
+      "precision": 0.839,
+      "f1": 0.747
+     },
+     "AMS3D": {
+      "recall": 0.641,
+      "precision": 0.83,
+      "f1": 0.723
+     },
+     "FF3D": {
+      "recall": 0.609,
+      "precision": 0.841,
+      "f1": 0.707
+     },
+     "TreeLite3D": {
+      "recall": 0.563,
+      "precision": 0.688,
+      "f1": 0.619
+     },
+     "WS": {
+      "recall": 0.411,
+      "precision": 0.935,
+      "f1": 0.571
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.024,
+      "recall_ci": [
+       -0.006,
+       0.058
+      ],
+      "f1_ci": [
+       0.0,
+       0.042
+      ],
+      "recall_ci90": [
+       0.002,
+       0.055
+      ],
+      "f1_ci90": [
+       0.004,
+       0.039
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.005,
+       0.033
+      ],
+      "excess_approx_ci90": [
+       0.008,
+       0.032
+      ]
+     },
+     "FF3D": {
+      "recall": 0.064,
+      "f1": 0.041,
+      "recall_ci": [
+       0.042,
+       0.094
+      ],
+      "f1_ci": [
+       0.023,
+       0.067
+      ],
+      "recall_ci90": [
+       0.045,
+       0.089
+      ],
+      "f1_ci90": [
+       0.025,
+       0.062
+      ],
+      "f1_margin90": 0.062,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.014,
+       0.046
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.042
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.111,
+      "f1": 0.128,
+      "recall_ci": [
+       0.015,
+       0.181
+      ],
+      "f1_ci": [
+       0.072,
+       0.171
+      ],
+      "recall_ci90": [
+       0.027,
+       0.171
+      ],
+      "f1_ci90": [
+       0.083,
+       0.166
+      ],
+      "f1_margin90": 0.166,
+      "excess_approx": 0.106,
+      "excess_approx_ci": [
+       0.075,
+       0.134
+      ],
+      "excess_approx_ci90": [
+       0.081,
+       0.13
+      ]
+     },
+     "WS": {
+      "recall": 0.263,
+      "f1": 0.176,
+      "recall_ci": [
+       0.221,
+       0.29
+      ],
+      "f1_ci": [
+       0.141,
+       0.199
+      ],
+      "recall_ci90": [
+       0.227,
+       0.287
+      ],
+      "f1_ci90": [
+       0.147,
+       0.196
+      ],
+      "f1_margin90": 0.196,
+      "excess_approx": 0.061,
+      "excess_approx_ci": [
+       0.045,
+       0.083
+      ],
+      "excess_approx_ci90": [
+       0.048,
+       0.077
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/4": {
+    "plots": 21,
+    "trees": 1318,
+    "pooled": {
+     "SAT": {
+      "recall": 0.667,
+      "precision": 0.835,
+      "f1": 0.741
+     },
+     "AMS3D": {
+      "recall": 0.638,
+      "precision": 0.828,
+      "f1": 0.721
+     },
+     "FF3D": {
+      "recall": 0.611,
+      "precision": 0.832,
+      "f1": 0.704
+     },
+     "TreeLite3D": {
+      "recall": 0.58,
+      "precision": 0.682,
+      "f1": 0.627
+     },
+     "WS": {
+      "recall": 0.404,
+      "precision": 0.937,
+      "f1": 0.564
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.029,
+      "f1": 0.021,
+      "recall_ci": [
+       -0.015,
+       0.056
+      ],
+      "f1_ci": [
+       -0.004,
+       0.039
+      ],
+      "recall_ci90": [
+       -0.007,
+       0.053
+      ],
+      "f1_ci90": [
+       -0.001,
+       0.036
+      ],
+      "f1_margin90": 0.037,
+      "excess_approx": 0.016,
+      "excess_approx_ci": [
+       0.001,
+       0.029
+      ],
+      "excess_approx_ci90": [
+       0.003,
+       0.026
+      ]
+     },
+     "FF3D": {
+      "recall": 0.056,
+      "f1": 0.037,
+      "recall_ci": [
+       0.03,
+       0.085
+      ],
+      "f1_ci": [
+       0.02,
+       0.065
+      ],
+      "recall_ci90": [
+       0.034,
+       0.08
+      ],
+      "f1_ci90": [
+       0.022,
+       0.059
+      ],
+      "f1_margin90": 0.06,
+      "excess_approx": 0.024,
+      "excess_approx_ci": [
+       0.013,
+       0.044
+      ],
+      "excess_approx_ci90": [
+       0.014,
+       0.04
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.087,
+      "f1": 0.115,
+      "recall_ci": [
+       -0.015,
+       0.157
+      ],
+      "f1_ci": [
+       0.058,
+       0.156
+      ],
+      "recall_ci90": [
+       -0.002,
+       0.149
+      ],
+      "f1_ci90": [
+       0.068,
+       0.15
+      ],
+      "f1_margin90": 0.151,
+      "excess_approx": 0.097,
+      "excess_approx_ci": [
+       0.067,
+       0.121
+      ],
+      "excess_approx_ci90": [
+       0.072,
+       0.118
+      ]
+     },
+     "WS": {
+      "recall": 0.263,
+      "f1": 0.177,
+      "recall_ci": [
+       0.219,
+       0.293
+      ],
+      "f1_ci": [
+       0.141,
+       0.205
+      ],
+      "recall_ci90": [
+       0.226,
+       0.29
+      ],
+      "f1_ci90": [
+       0.147,
+       0.2
+      ],
+      "f1_margin90": 0.2,
+      "excess_approx": 0.054,
+      "excess_approx_ci": [
+       0.043,
+       0.064
+      ],
+      "excess_approx_ci90": [
+       0.044,
+       0.062
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "cham/Premol": {
+    "plots": 21,
+    "trees": 1065,
+    "pooled": {
+     "SAT": {
+      "recall": 0.658,
+      "precision": 0.846,
+      "f1": 0.74
+     },
+     "AMS3D": {
+      "recall": 0.639,
+      "precision": 0.829,
+      "f1": 0.722
+     },
+     "FF3D": {
+      "recall": 0.594,
+      "precision": 0.833,
+      "f1": 0.694
+     },
+     "TreeLite3D": {
+      "recall": 0.591,
+      "precision": 0.676,
+      "f1": 0.63
+     },
+     "WS": {
+      "recall": 0.407,
+      "precision": 0.925,
+      "f1": 0.565
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.019,
+      "f1": 0.018,
+      "recall_ci": [
+       -0.018,
+       0.05
+      ],
+      "f1_ci": [
+       -0.006,
+       0.041
+      ],
+      "recall_ci90": [
+       -0.012,
+       0.046
+      ],
+      "f1_ci90": [
+       -0.003,
+       0.038
+      ],
+      "f1_margin90": 0.038,
+      "excess_approx": 0.017,
+      "excess_approx_ci": [
+       0.0,
+       0.034
+      ],
+      "excess_approx_ci90": [
+       0.002,
+       0.031
+      ]
+     },
+     "FF3D": {
+      "recall": 0.064,
+      "f1": 0.047,
+      "recall_ci": [
+       0.031,
+       0.098
+      ],
+      "f1_ci": [
+       0.023,
+       0.074
+      ],
+      "recall_ci90": [
+       0.036,
+       0.093
+      ],
+      "f1_ci90": [
+       0.027,
+       0.069
+      ],
+      "f1_margin90": 0.069,
+      "excess_approx": 0.032,
+      "excess_approx_ci": [
+       0.016,
+       0.051
+      ],
+      "excess_approx_ci90": [
+       0.018,
+       0.048
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.068,
+      "f1": 0.11,
+      "recall_ci": [
+       -0.015,
+       0.15
+      ],
+      "f1_ci": [
+       0.055,
+       0.167
+      ],
+      "recall_ci90": [
+       -0.005,
+       0.138
+      ],
+      "f1_ci90": [
+       0.064,
+       0.157
+      ],
+      "f1_margin90": 0.158,
+      "excess_approx": 0.099,
+      "excess_approx_ci": [
+       0.066,
+       0.136
+      ],
+      "excess_approx_ci90": [
+       0.071,
+       0.13
+      ]
+     },
+     "WS": {
+      "recall": 0.252,
+      "f1": 0.175,
+      "recall_ci": [
+       0.215,
+       0.286
+      ],
+      "f1_ci": [
+       0.137,
+       0.207
+      ],
+      "recall_ci90": [
+       0.221,
+       0.282
+      ],
+      "f1_ci90": [
+       0.143,
+       0.203
+      ],
+      "f1_margin90": 0.203,
+      "excess_approx": 0.061,
+      "excess_approx_ci": [
+       0.043,
+       0.084
+      ],
+      "excess_approx_ci90": [
+       0.045,
+       0.081
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p1": {
+    "plots": 21,
+    "trees": 1386,
+    "pooled": {
+     "SAT": {
+      "recall": 0.685,
+      "precision": 0.837,
+      "f1": 0.753
+     },
+     "AMS3D": {
+      "recall": 0.644,
+      "precision": 0.833,
+      "f1": 0.726
+     },
+     "FF3D": {
+      "recall": 0.616,
+      "precision": 0.839,
+      "f1": 0.71
+     },
+     "TreeLite3D": {
+      "recall": 0.563,
+      "precision": 0.689,
+      "f1": 0.62
+     },
+     "WS": {
+      "recall": 0.417,
+      "precision": 0.935,
+      "f1": 0.577
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.041,
+      "f1": 0.027,
+      "recall_ci": [
+       0.008,
+       0.062
+      ],
+      "f1_ci": [
+       0.005,
+       0.044
+      ],
+      "recall_ci90": [
+       0.015,
+       0.059
+      ],
+      "f1_ci90": [
+       0.01,
+       0.04
+      ],
+      "f1_margin90": 0.04,
+      "excess_approx": 0.019,
+      "excess_approx_ci": [
+       0.001,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.005,
+       0.029
+      ]
+     },
+     "FF3D": {
+      "recall": 0.069,
+      "f1": 0.043,
+      "recall_ci": [
+       0.043,
+       0.101
+      ],
+      "f1_ci": [
+       0.025,
+       0.071
+      ],
+      "recall_ci90": [
+       0.048,
+       0.096
+      ],
+      "f1_ci90": [
+       0.027,
+       0.066
+      ],
+      "f1_margin90": 0.067,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.015,
+       0.047
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.044
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.121,
+      "f1": 0.133,
+      "recall_ci": [
+       0.021,
+       0.192
+      ],
+      "f1_ci": [
+       0.077,
+       0.175
+      ],
+      "recall_ci90": [
+       0.041,
+       0.18
+      ],
+      "f1_ci90": [
+       0.086,
+       0.169
+      ],
+      "f1_margin90": 0.17,
+      "excess_approx": 0.106,
+      "excess_approx_ci": [
+       0.074,
+       0.134
+      ],
+      "excess_approx_ci90": [
+       0.08,
+       0.129
+      ]
+     },
+     "WS": {
+      "recall": 0.268,
+      "f1": 0.176,
+      "recall_ci": [
+       0.224,
+       0.297
+      ],
+      "f1_ci": [
+       0.14,
+       0.201
+      ],
+      "recall_ci90": [
+       0.231,
+       0.292
+      ],
+      "f1_ci90": [
+       0.148,
+       0.197
+      ],
+      "f1_margin90": 0.198,
+      "excess_approx": 0.063,
+      "excess_approx_ci": [
+       0.047,
+       0.082
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p2": {
+    "plots": 21,
+    "trees": 1366,
+    "pooled": {
+     "SAT": {
+      "recall": 0.688,
+      "precision": 0.837,
+      "f1": 0.755
+     },
+     "AMS3D": {
+      "recall": 0.654,
+      "precision": 0.829,
+      "f1": 0.732
+     },
+     "FF3D": {
+      "recall": 0.617,
+      "precision": 0.835,
+      "f1": 0.71
+     },
+     "TreeLite3D": {
+      "recall": 0.57,
+      "precision": 0.689,
+      "f1": 0.624
+     },
+     "WS": {
+      "recall": 0.418,
+      "precision": 0.935,
+      "f1": 0.578
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.034,
+      "f1": 0.024,
+      "recall_ci": [
+       -0.007,
+       0.059
+      ],
+      "f1_ci": [
+       -0.001,
+       0.041
+      ],
+      "recall_ci90": [
+       -0.0,
+       0.056
+      ],
+      "f1_ci90": [
+       0.003,
+       0.038
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.003,
+       0.033
+      ],
+      "excess_approx_ci90": [
+       0.007,
+       0.031
+      ]
+     },
+     "FF3D": {
+      "recall": 0.071,
+      "f1": 0.045,
+      "recall_ci": [
+       0.047,
+       0.104
+      ],
+      "f1_ci": [
+       0.028,
+       0.074
+      ],
+      "recall_ci90": [
+       0.051,
+       0.098
+      ],
+      "f1_ci90": [
+       0.03,
+       0.069
+      ],
+      "f1_margin90": 0.069,
+      "excess_approx": 0.03,
+      "excess_approx_ci": [
+       0.017,
+       0.051
+      ],
+      "excess_approx_ci90": [
+       0.019,
+       0.047
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.118,
+      "f1": 0.131,
+      "recall_ci": [
+       0.013,
+       0.19
+      ],
+      "f1_ci": [
+       0.074,
+       0.174
+      ],
+      "recall_ci90": [
+       0.032,
+       0.178
+      ],
+      "f1_ci90": [
+       0.083,
+       0.168
+      ],
+      "f1_margin90": 0.169,
+      "excess_approx": 0.107,
+      "excess_approx_ci": [
+       0.074,
+       0.135
+      ],
+      "excess_approx_ci90": [
+       0.081,
+       0.13
+      ]
+     },
+     "WS": {
+      "recall": 0.27,
+      "f1": 0.178,
+      "recall_ci": [
+       0.226,
+       0.298
+      ],
+      "f1_ci": [
+       0.142,
+       0.203
+      ],
+      "recall_ci90": [
+       0.234,
+       0.294
+      ],
+      "f1_ci90": [
+       0.149,
+       0.199
+      ],
+      "f1_margin90": 0.2,
+      "excess_approx": 0.064,
+      "excess_approx_ci": [
+       0.048,
+       0.084
+      ],
+      "excess_approx_ci90": [
+       0.051,
+       0.08
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p3": {
+    "plots": 21,
+    "trees": 1402,
+    "pooled": {
+     "SAT": {
+      "recall": 0.673,
+      "precision": 0.841,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.834,
+      "f1": 0.724
+     },
+     "FF3D": {
+      "recall": 0.607,
+      "precision": 0.838,
+      "f1": 0.704
+     },
+     "TreeLite3D": {
+      "recall": 0.561,
+      "precision": 0.693,
+      "f1": 0.62
+     },
+     "WS": {
+      "recall": 0.409,
+      "precision": 0.935,
+      "f1": 0.569
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.023,
+      "recall_ci": [
+       -0.007,
+       0.058
+      ],
+      "f1_ci": [
+       -0.002,
+       0.04
+      ],
+      "recall_ci90": [
+       -0.0,
+       0.054
+      ],
+      "f1_ci90": [
+       0.003,
+       0.037
+      ],
+      "f1_margin90": 0.038,
+      "excess_approx": 0.019,
+      "excess_approx_ci": [
+       0.003,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.029
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.043,
+      "recall_ci": [
+       0.041,
+       0.098
+      ],
+      "f1_ci": [
+       0.026,
+       0.072
+      ],
+      "recall_ci90": [
+       0.045,
+       0.092
+      ],
+      "f1_ci90": [
+       0.028,
+       0.067
+      ],
+      "f1_margin90": 0.067,
+      "excess_approx": 0.029,
+      "excess_approx_ci": [
+       0.016,
+       0.049
+      ],
+      "excess_approx_ci90": [
+       0.018,
+       0.046
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.111,
+      "f1": 0.127,
+      "recall_ci": [
+       0.009,
+       0.181
+      ],
+      "f1_ci": [
+       0.07,
+       0.17
+      ],
+      "recall_ci90": [
+       0.027,
+       0.171
+      ],
+      "f1_ci90": [
+       0.079,
+       0.165
+      ],
+      "f1_margin90": 0.165,
+      "excess_approx": 0.104,
+      "excess_approx_ci": [
+       0.072,
+       0.13
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.126
+      ]
+     },
+     "WS": {
+      "recall": 0.264,
+      "f1": 0.179,
+      "recall_ci": [
+       0.22,
+       0.292
+      ],
+      "f1_ci": [
+       0.143,
+       0.204
+      ],
+      "recall_ci90": [
+       0.227,
+       0.288
+      ],
+      "f1_ci90": [
+       0.151,
+       0.2
+      ],
+      "f1_margin90": 0.2,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.047,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.078
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p4": {
+    "plots": 21,
+    "trees": 1426,
+    "pooled": {
+     "SAT": {
+      "recall": 0.673,
+      "precision": 0.842,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.832,
+      "f1": 0.724
+     },
+     "FF3D": {
+      "recall": 0.609,
+      "precision": 0.846,
+      "f1": 0.708
+     },
+     "TreeLite3D": {
+      "recall": 0.563,
+      "precision": 0.693,
+      "f1": 0.621
+     },
+     "WS": {
+      "recall": 0.407,
+      "precision": 0.936,
+      "f1": 0.568
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.025,
+      "recall_ci": [
+       -0.006,
+       0.057
+      ],
+      "f1_ci": [
+       0.0,
+       0.041
+      ],
+      "recall_ci90": [
+       0.0,
+       0.054
+      ],
+      "f1_ci90": [
+       0.005,
+       0.039
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.005,
+       0.033
+      ],
+      "excess_approx_ci90": [
+       0.007,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.065,
+      "f1": 0.04,
+      "recall_ci": [
+       0.041,
+       0.096
+      ],
+      "f1_ci": [
+       0.023,
+       0.066
+      ],
+      "recall_ci90": [
+       0.045,
+       0.09
+      ],
+      "f1_ci90": [
+       0.026,
+       0.062
+      ],
+      "f1_margin90": 0.062,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.015,
+       0.045
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.042
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.11,
+      "f1": 0.127,
+      "recall_ci": [
+       0.01,
+       0.178
+      ],
+      "f1_ci": [
+       0.071,
+       0.169
+      ],
+      "recall_ci90": [
+       0.027,
+       0.168
+      ],
+      "f1_ci90": [
+       0.079,
+       0.163
+      ],
+      "f1_margin90": 0.164,
+      "excess_approx": 0.104,
+      "excess_approx_ci": [
+       0.073,
+       0.13
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.126
+      ]
+     },
+     "WS": {
+      "recall": 0.266,
+      "f1": 0.181,
+      "recall_ci": [
+       0.222,
+       0.293
+      ],
+      "f1_ci": [
+       0.147,
+       0.205
+      ],
+      "recall_ci90": [
+       0.23,
+       0.29
+      ],
+      "f1_ci90": [
+       0.153,
+       0.201
+      ],
+      "f1_margin90": 0.202,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.047,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.077
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p5": {
+    "plots": 21,
+    "trees": 1416,
+    "pooled": {
+     "SAT": {
+      "recall": 0.673,
+      "precision": 0.837,
+      "f1": 0.746
+     },
+     "AMS3D": {
+      "recall": 0.638,
+      "precision": 0.832,
+      "f1": 0.723
+     },
+     "FF3D": {
+      "recall": 0.605,
+      "precision": 0.84,
+      "f1": 0.704
+     },
+     "TreeLite3D": {
+      "recall": 0.561,
+      "precision": 0.701,
+      "f1": 0.623
+     },
+     "WS": {
+      "recall": 0.405,
+      "precision": 0.935,
+      "f1": 0.566
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.035,
+      "f1": 0.024,
+      "recall_ci": [
+       -0.004,
+       0.059
+      ],
+      "f1_ci": [
+       -0.001,
+       0.041
+      ],
+      "recall_ci90": [
+       0.002,
+       0.056
+      ],
+      "f1_ci90": [
+       0.004,
+       0.038
+      ],
+      "f1_margin90": 0.038,
+      "excess_approx": 0.019,
+      "excess_approx_ci": [
+       0.004,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.068,
+      "f1": 0.043,
+      "recall_ci": [
+       0.045,
+       0.102
+      ],
+      "f1_ci": [
+       0.025,
+       0.071
+      ],
+      "recall_ci90": [
+       0.048,
+       0.095
+      ],
+      "f1_ci90": [
+       0.028,
+       0.066
+      ],
+      "f1_margin90": 0.066,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.016,
+       0.048
+      ],
+      "excess_approx_ci90": [
+       0.018,
+       0.044
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.112,
+      "f1": 0.123,
+      "recall_ci": [
+       0.012,
+       0.182
+      ],
+      "f1_ci": [
+       0.066,
+       0.163
+      ],
+      "recall_ci90": [
+       0.029,
+       0.171
+      ],
+      "f1_ci90": [
+       0.076,
+       0.159
+      ],
+      "f1_margin90": 0.159,
+      "excess_approx": 0.101,
+      "excess_approx_ci": [
+       0.07,
+       0.126
+      ],
+      "excess_approx_ci90": [
+       0.075,
+       0.122
+      ]
+     },
+     "WS": {
+      "recall": 0.268,
+      "f1": 0.181,
+      "recall_ci": [
+       0.225,
+       0.295
+      ],
+      "f1_ci": [
+       0.147,
+       0.205
+      ],
+      "recall_ci90": [
+       0.233,
+       0.292
+      ],
+      "f1_ci90": [
+       0.153,
+       0.202
+      ],
+      "f1_margin90": 0.202,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.046,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.077
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p6": {
+    "plots": 21,
+    "trees": 1382,
+    "pooled": {
+     "SAT": {
+      "recall": 0.675,
+      "precision": 0.836,
+      "f1": 0.747
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.826,
+      "f1": 0.721
+     },
+     "FF3D": {
+      "recall": 0.611,
+      "precision": 0.836,
+      "f1": 0.706
+     },
+     "TreeLite3D": {
+      "recall": 0.559,
+      "precision": 0.691,
+      "f1": 0.618
+     },
+     "WS": {
+      "recall": 0.41,
+      "precision": 0.934,
+      "f1": 0.57
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.035,
+      "f1": 0.026,
+      "recall_ci": [
+       -0.004,
+       0.06
+      ],
+      "f1_ci": [
+       0.001,
+       0.042
+      ],
+      "recall_ci90": [
+       0.002,
+       0.057
+      ],
+      "f1_ci90": [
+       0.007,
+       0.04
+      ],
+      "f1_margin90": 0.041,
+      "excess_approx": 0.021,
+      "excess_approx_ci": [
+       0.007,
+       0.034
+      ],
+      "excess_approx_ci90": [
+       0.009,
+       0.032
+      ]
+     },
+     "FF3D": {
+      "recall": 0.064,
+      "f1": 0.041,
+      "recall_ci": [
+       0.041,
+       0.099
+      ],
+      "f1_ci": [
+       0.024,
+       0.07
+      ],
+      "recall_ci90": [
+       0.045,
+       0.092
+      ],
+      "f1_ci90": [
+       0.026,
+       0.064
+      ],
+      "f1_margin90": 0.065,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.015,
+       0.048
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.044
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.116,
+      "f1": 0.129,
+      "recall_ci": [
+       0.015,
+       0.186
+      ],
+      "f1_ci": [
+       0.07,
+       0.173
+      ],
+      "recall_ci90": [
+       0.032,
+       0.177
+      ],
+      "f1_ci90": [
+       0.08,
+       0.166
+      ],
+      "f1_margin90": 0.167,
+      "excess_approx": 0.104,
+      "excess_approx_ci": [
+       0.073,
+       0.132
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.128
+      ]
+     },
+     "WS": {
+      "recall": 0.265,
+      "f1": 0.177,
+      "recall_ci": [
+       0.221,
+       0.293
+      ],
+      "f1_ci": [
+       0.142,
+       0.202
+      ],
+      "recall_ci90": [
+       0.228,
+       0.29
+      ],
+      "f1_ci90": [
+       0.148,
+       0.198
+      ],
+      "f1_margin90": 0.199,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.046,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.078
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p7": {
+    "plots": 21,
+    "trees": 1398,
+    "pooled": {
+     "SAT": {
+      "recall": 0.685,
+      "precision": 0.839,
+      "f1": 0.754
+     },
+     "AMS3D": {
+      "recall": 0.649,
+      "precision": 0.832,
+      "f1": 0.73
+     },
+     "FF3D": {
+      "recall": 0.615,
+      "precision": 0.84,
+      "f1": 0.71
+     },
+     "TreeLite3D": {
+      "recall": 0.562,
+      "precision": 0.69,
+      "f1": 0.619
+     },
+     "WS": {
+      "recall": 0.413,
+      "precision": 0.935,
+      "f1": 0.573
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.035,
+      "f1": 0.025,
+      "recall_ci": [
+       -0.004,
+       0.059
+      ],
+      "f1_ci": [
+       -0.0,
+       0.041
+      ],
+      "recall_ci90": [
+       0.002,
+       0.056
+      ],
+      "f1_ci90": [
+       0.005,
+       0.039
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.005,
+       0.033
+      ],
+      "excess_approx_ci90": [
+       0.007,
+       0.031
+      ]
+     },
+     "FF3D": {
+      "recall": 0.069,
+      "f1": 0.044,
+      "recall_ci": [
+       0.046,
+       0.105
+      ],
+      "f1_ci": [
+       0.027,
+       0.073
+      ],
+      "recall_ci90": [
+       0.049,
+       0.098
+      ],
+      "f1_ci90": [
+       0.029,
+       0.068
+      ],
+      "f1_margin90": 0.068,
+      "excess_approx": 0.029,
+      "excess_approx_ci": [
+       0.017,
+       0.05
+      ],
+      "excess_approx_ci90": [
+       0.019,
+       0.046
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.123,
+      "f1": 0.135,
+      "recall_ci": [
+       0.027,
+       0.19
+      ],
+      "f1_ci": [
+       0.08,
+       0.176
+      ],
+      "recall_ci90": [
+       0.042,
+       0.181
+      ],
+      "f1_ci90": [
+       0.09,
+       0.17
+      ],
+      "f1_margin90": 0.171,
+      "excess_approx": 0.11,
+      "excess_approx_ci": [
+       0.082,
+       0.136
+      ],
+      "excess_approx_ci90": [
+       0.087,
+       0.132
+      ]
+     },
+     "WS": {
+      "recall": 0.271,
+      "f1": 0.181,
+      "recall_ci": [
+       0.232,
+       0.298
+      ],
+      "f1_ci": [
+       0.149,
+       0.205
+      ],
+      "recall_ci90": [
+       0.239,
+       0.294
+      ],
+      "f1_ci90": [
+       0.154,
+       0.202
+      ],
+      "f1_margin90": 0.202,
+      "excess_approx": 0.064,
+      "excess_approx_ci": [
+       0.049,
+       0.083
+      ],
+      "excess_approx_ci90": [
+       0.051,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p8": {
+    "plots": 21,
+    "trees": 1352,
+    "pooled": {
+     "SAT": {
+      "recall": 0.686,
+      "precision": 0.834,
+      "f1": 0.752
+     },
+     "AMS3D": {
+      "recall": 0.65,
+      "precision": 0.828,
+      "f1": 0.728
+     },
+     "FF3D": {
+      "recall": 0.62,
+      "precision": 0.835,
+      "f1": 0.711
+     },
+     "TreeLite3D": {
+      "recall": 0.553,
+      "precision": 0.688,
+      "f1": 0.613
+     },
+     "WS": {
+      "recall": 0.419,
+      "precision": 0.934,
+      "f1": 0.579
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.036,
+      "f1": 0.024,
+      "recall_ci": [
+       -0.005,
+       0.06
+      ],
+      "f1_ci": [
+       -0.001,
+       0.041
+      ],
+      "recall_ci90": [
+       0.001,
+       0.057
+      ],
+      "f1_ci90": [
+       0.004,
+       0.039
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.019,
+      "excess_approx_ci": [
+       0.002,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.005,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.041,
+      "recall_ci": [
+       0.04,
+       0.103
+      ],
+      "f1_ci": [
+       0.023,
+       0.07
+      ],
+      "recall_ci90": [
+       0.044,
+       0.095
+      ],
+      "f1_ci90": [
+       0.025,
+       0.065
+      ],
+      "f1_margin90": 0.066,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.015,
+       0.05
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.132,
+      "f1": 0.139,
+      "recall_ci": [
+       0.037,
+       0.193
+      ],
+      "f1_ci": [
+       0.086,
+       0.177
+      ],
+      "recall_ci90": [
+       0.055,
+       0.186
+      ],
+      "f1_ci90": [
+       0.095,
+       0.172
+      ],
+      "f1_margin90": 0.172,
+      "excess_approx": 0.107,
+      "excess_approx_ci": [
+       0.075,
+       0.135
+      ],
+      "excess_approx_ci90": [
+       0.081,
+       0.131
+      ]
+     },
+     "WS": {
+      "recall": 0.266,
+      "f1": 0.174,
+      "recall_ci": [
+       0.221,
+       0.296
+      ],
+      "f1_ci": [
+       0.14,
+       0.197
+      ],
+      "recall_ci90": [
+       0.229,
+       0.291
+      ],
+      "f1_ci90": [
+       0.146,
+       0.194
+      ],
+      "f1_margin90": 0.194,
+      "excess_approx": 0.064,
+      "excess_approx_ci": [
+       0.048,
+       0.084
+      ],
+      "excess_approx_ci90": [
+       0.05,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p9": {
+    "plots": 21,
+    "trees": 1412,
+    "pooled": {
+     "SAT": {
+      "recall": 0.674,
+      "precision": 0.84,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.832,
+      "f1": 0.723
+     },
+     "FF3D": {
+      "recall": 0.606,
+      "precision": 0.84,
+      "f1": 0.704
+     },
+     "TreeLite3D": {
+      "recall": 0.562,
+      "precision": 0.691,
+      "f1": 0.62
+     },
+     "WS": {
+      "recall": 0.411,
+      "precision": 0.935,
+      "f1": 0.571
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.024,
+      "recall_ci": [
+       -0.006,
+       0.057
+      ],
+      "f1_ci": [
+       -0.0,
+       0.041
+      ],
+      "recall_ci90": [
+       0.0,
+       0.055
+      ],
+      "f1_ci90": [
+       0.005,
+       0.038
+      ],
+      "f1_margin90": 0.039,
+      "excess_approx": 0.02,
+      "excess_approx_ci": [
+       0.004,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.067,
+      "f1": 0.043,
+      "recall_ci": [
+       0.043,
+       0.103
+      ],
+      "f1_ci": [
+       0.025,
+       0.072
+      ],
+      "recall_ci90": [
+       0.047,
+       0.096
+      ],
+      "f1_ci90": [
+       0.028,
+       0.067
+      ],
+      "f1_margin90": 0.068,
+      "excess_approx": 0.029,
+      "excess_approx_ci": [
+       0.016,
+       0.05
+      ],
+      "excess_approx_ci90": [
+       0.018,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.111,
+      "f1": 0.128,
+      "recall_ci": [
+       0.012,
+       0.179
+      ],
+      "f1_ci": [
+       0.071,
+       0.171
+      ],
+      "recall_ci90": [
+       0.028,
+       0.171
+      ],
+      "f1_ci90": [
+       0.08,
+       0.165
+      ],
+      "f1_margin90": 0.165,
+      "excess_approx": 0.105,
+      "excess_approx_ci": [
+       0.074,
+       0.132
+      ],
+      "excess_approx_ci90": [
+       0.079,
+       0.128
+      ]
+     },
+     "WS": {
+      "recall": 0.263,
+      "f1": 0.177,
+      "recall_ci": [
+       0.221,
+       0.29
+      ],
+      "f1_ci": [
+       0.144,
+       0.202
+      ],
+      "recall_ci90": [
+       0.228,
+       0.286
+      ],
+      "f1_ci90": [
+       0.149,
+       0.198
+      ],
+      "f1_margin90": 0.198,
+      "excess_approx": 0.061,
+      "excess_approx_ci": [
+       0.046,
+       0.08
+      ],
+      "excess_approx_ci90": [
+       0.048,
+       0.076
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p10": {
+    "plots": 21,
+    "trees": 1429,
+    "pooled": {
+     "SAT": {
+      "recall": 0.676,
+      "precision": 0.839,
+      "f1": 0.749
+     },
+     "AMS3D": {
+      "recall": 0.643,
+      "precision": 0.835,
+      "f1": 0.727
+     },
+     "FF3D": {
+      "recall": 0.611,
+      "precision": 0.843,
+      "f1": 0.709
+     },
+     "TreeLite3D": {
+      "recall": 0.562,
+      "precision": 0.699,
+      "f1": 0.623
+     },
+     "WS": {
+      "recall": 0.409,
+      "precision": 0.936,
+      "f1": 0.569
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.022,
+      "recall_ci": [
+       -0.006,
+       0.057
+      ],
+      "f1_ci": [
+       -0.002,
+       0.038
+      ],
+      "recall_ci90": [
+       0.0,
+       0.054
+      ],
+      "f1_ci90": [
+       0.002,
+       0.036
+      ],
+      "f1_margin90": 0.037,
+      "excess_approx": 0.018,
+      "excess_approx_ci": [
+       0.002,
+       0.03
+      ],
+      "excess_approx_ci90": [
+       0.005,
+       0.028
+      ]
+     },
+     "FF3D": {
+      "recall": 0.065,
+      "f1": 0.04,
+      "recall_ci": [
+       0.042,
+       0.098
+      ],
+      "f1_ci": [
+       0.024,
+       0.067
+      ],
+      "recall_ci90": [
+       0.045,
+       0.093
+      ],
+      "f1_ci90": [
+       0.026,
+       0.063
+      ],
+      "f1_margin90": 0.063,
+      "excess_approx": 0.026,
+      "excess_approx_ci": [
+       0.015,
+       0.046
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.042
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.114,
+      "f1": 0.126,
+      "recall_ci": [
+       0.018,
+       0.182
+      ],
+      "f1_ci": [
+       0.07,
+       0.168
+      ],
+      "recall_ci90": [
+       0.033,
+       0.173
+      ],
+      "f1_ci90": [
+       0.079,
+       0.161
+      ],
+      "f1_margin90": 0.162,
+      "excess_approx": 0.104,
+      "excess_approx_ci": [
+       0.074,
+       0.131
+      ],
+      "excess_approx_ci90": [
+       0.079,
+       0.126
+      ]
+     },
+     "WS": {
+      "recall": 0.267,
+      "f1": 0.18,
+      "recall_ci": [
+       0.226,
+       0.295
+      ],
+      "f1_ci": [
+       0.148,
+       0.205
+      ],
+      "recall_ci90": [
+       0.233,
+       0.29
+      ],
+      "f1_ci90": [
+       0.154,
+       0.2
+      ],
+      "f1_margin90": 0.201,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.047,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.077
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p11": {
+    "plots": 21,
+    "trees": 1404,
+    "pooled": {
+     "SAT": {
+      "recall": 0.676,
+      "precision": 0.838,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.644,
+      "precision": 0.83,
+      "f1": 0.725
+     },
+     "FF3D": {
+      "recall": 0.61,
+      "precision": 0.837,
+      "f1": 0.706
+     },
+     "TreeLite3D": {
+      "recall": 0.558,
+      "precision": 0.695,
+      "f1": 0.619
+     },
+     "WS": {
+      "recall": 0.409,
+      "precision": 0.935,
+      "f1": 0.569
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.032,
+      "f1": 0.023,
+      "recall_ci": [
+       -0.008,
+       0.056
+      ],
+      "f1_ci": [
+       -0.001,
+       0.04
+      ],
+      "recall_ci90": [
+       -0.002,
+       0.054
+      ],
+      "f1_ci90": [
+       0.003,
+       0.038
+      ],
+      "f1_margin90": 0.038,
+      "excess_approx": 0.019,
+      "excess_approx_ci": [
+       0.003,
+       0.032
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.03
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.042,
+      "recall_ci": [
+       0.042,
+       0.1
+      ],
+      "f1_ci": [
+       0.025,
+       0.072
+      ],
+      "recall_ci90": [
+       0.045,
+       0.094
+      ],
+      "f1_ci90": [
+       0.027,
+       0.067
+      ],
+      "f1_margin90": 0.067,
+      "excess_approx": 0.029,
+      "excess_approx_ci": [
+       0.016,
+       0.05
+      ],
+      "excess_approx_ci90": [
+       0.018,
+       0.046
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.118,
+      "f1": 0.129,
+      "recall_ci": [
+       0.021,
+       0.186
+      ],
+      "f1_ci": [
+       0.072,
+       0.172
+      ],
+      "recall_ci90": [
+       0.036,
+       0.177
+      ],
+      "f1_ci90": [
+       0.082,
+       0.166
+      ],
+      "f1_margin90": 0.166,
+      "excess_approx": 0.105,
+      "excess_approx_ci": [
+       0.075,
+       0.133
+      ],
+      "excess_approx_ci90": [
+       0.08,
+       0.128
+      ]
+     },
+     "WS": {
+      "recall": 0.267,
+      "f1": 0.18,
+      "recall_ci": [
+       0.224,
+       0.295
+      ],
+      "f1_ci": [
+       0.147,
+       0.205
+      ],
+      "recall_ci90": [
+       0.232,
+       0.291
+      ],
+      "f1_ci90": [
+       0.153,
+       0.2
+      ],
+      "f1_margin90": 0.201,
+      "excess_approx": 0.062,
+      "excess_approx_ci": [
+       0.047,
+       0.081
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.078
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p12": {
+    "plots": 21,
+    "trees": 1416,
+    "pooled": {
+     "SAT": {
+      "recall": 0.671,
+      "precision": 0.84,
+      "f1": 0.746
+     },
+     "AMS3D": {
+      "recall": 0.641,
+      "precision": 0.834,
+      "f1": 0.724
+     },
+     "FF3D": {
+      "recall": 0.605,
+      "precision": 0.845,
+      "f1": 0.705
+     },
+     "TreeLite3D": {
+      "recall": 0.56,
+      "precision": 0.698,
+      "f1": 0.621
+     },
+     "WS": {
+      "recall": 0.408,
+      "precision": 0.935,
+      "f1": 0.568
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.03,
+      "f1": 0.022,
+      "recall_ci": [
+       -0.009,
+       0.054
+      ],
+      "f1_ci": [
+       -0.003,
+       0.038
+      ],
+      "recall_ci90": [
+       -0.003,
+       0.051
+      ],
+      "f1_ci90": [
+       0.001,
+       0.035
+      ],
+      "f1_margin90": 0.036,
+      "excess_approx": 0.017,
+      "excess_approx_ci": [
+       0.002,
+       0.029
+      ],
+      "excess_approx_ci90": [
+       0.005,
+       0.027
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.041,
+      "recall_ci": [
+       0.042,
+       0.1
+      ],
+      "f1_ci": [
+       0.023,
+       0.069
+      ],
+      "recall_ci90": [
+       0.045,
+       0.094
+      ],
+      "f1_ci90": [
+       0.026,
+       0.064
+      ],
+      "f1_margin90": 0.065,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.015,
+       0.047
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.043
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.111,
+      "f1": 0.125,
+      "recall_ci": [
+       0.011,
+       0.178
+      ],
+      "f1_ci": [
+       0.066,
+       0.168
+      ],
+      "recall_ci90": [
+       0.028,
+       0.17
+      ],
+      "f1_ci90": [
+       0.077,
+       0.161
+      ],
+      "f1_margin90": 0.161,
+      "excess_approx": 0.102,
+      "excess_approx_ci": [
+       0.071,
+       0.128
+      ],
+      "excess_approx_ci90": [
+       0.076,
+       0.125
+      ]
+     },
+     "WS": {
+      "recall": 0.263,
+      "f1": 0.178,
+      "recall_ci": [
+       0.22,
+       0.289
+      ],
+      "f1_ci": [
+       0.144,
+       0.203
+      ],
+      "recall_ci90": [
+       0.228,
+       0.286
+      ],
+      "f1_ci90": [
+       0.151,
+       0.198
+      ],
+      "f1_margin90": 0.199,
+      "excess_approx": 0.06,
+      "excess_approx_ci": [
+       0.046,
+       0.078
+      ],
+      "excess_approx_ci90": [
+       0.047,
+       0.075
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p13": {
+    "plots": 21,
+    "trees": 1404,
+    "pooled": {
+     "SAT": {
+      "recall": 0.676,
+      "precision": 0.84,
+      "f1": 0.749
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.832,
+      "f1": 0.724
+     },
+     "FF3D": {
+      "recall": 0.61,
+      "precision": 0.841,
+      "f1": 0.707
+     },
+     "TreeLite3D": {
+      "recall": 0.558,
+      "precision": 0.707,
+      "f1": 0.624
+     },
+     "WS": {
+      "recall": 0.408,
+      "precision": 0.935,
+      "f1": 0.568
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.036,
+      "f1": 0.025,
+      "recall_ci": [
+       -0.004,
+       0.061
+      ],
+      "f1_ci": [
+       0.001,
+       0.042
+      ],
+      "recall_ci90": [
+       0.003,
+       0.057
+      ],
+      "f1_ci90": [
+       0.006,
+       0.039
+      ],
+      "f1_margin90": 0.04,
+      "excess_approx": 0.021,
+      "excess_approx_ci": [
+       0.006,
+       0.033
+      ],
+      "excess_approx_ci90": [
+       0.009,
+       0.031
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.042,
+      "recall_ci": [
+       0.041,
+       0.1
+      ],
+      "f1_ci": [
+       0.024,
+       0.071
+      ],
+      "recall_ci90": [
+       0.045,
+       0.094
+      ],
+      "f1_ci90": [
+       0.027,
+       0.066
+      ],
+      "f1_margin90": 0.066,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.015,
+       0.049
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.118,
+      "f1": 0.125,
+      "recall_ci": [
+       0.018,
+       0.186
+      ],
+      "f1_ci": [
+       0.066,
+       0.169
+      ],
+      "recall_ci90": [
+       0.036,
+       0.177
+      ],
+      "f1_ci90": [
+       0.078,
+       0.162
+      ],
+      "f1_margin90": 0.162,
+      "excess_approx": 0.103,
+      "excess_approx_ci": [
+       0.072,
+       0.131
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.127
+      ]
+     },
+     "WS": {
+      "recall": 0.268,
+      "f1": 0.181,
+      "recall_ci": [
+       0.227,
+       0.296
+      ],
+      "f1_ci": [
+       0.148,
+       0.206
+      ],
+      "recall_ci90": [
+       0.234,
+       0.292
+      ],
+      "f1_ci90": [
+       0.155,
+       0.202
+      ],
+      "f1_margin90": 0.202,
+      "excess_approx": 0.063,
+      "excess_approx_ci": [
+       0.049,
+       0.083
+      ],
+      "excess_approx_ci90": [
+       0.051,
+       0.079
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p14": {
+    "plots": 21,
+    "trees": 1417,
+    "pooled": {
+     "SAT": {
+      "recall": 0.673,
+      "precision": 0.842,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.64,
+      "precision": 0.837,
+      "f1": 0.726
+     },
+     "FF3D": {
+      "recall": 0.607,
+      "precision": 0.845,
+      "f1": 0.706
+     },
+     "TreeLite3D": {
+      "recall": 0.56,
+      "precision": 0.694,
+      "f1": 0.62
+     },
+     "WS": {
+      "recall": 0.409,
+      "precision": 0.937,
+      "f1": 0.569
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.033,
+      "f1": 0.023,
+      "recall_ci": [
+       -0.005,
+       0.058
+      ],
+      "f1_ci": [
+       -0.002,
+       0.039
+      ],
+      "recall_ci90": [
+       0.001,
+       0.055
+      ],
+      "f1_ci90": [
+       0.003,
+       0.037
+      ],
+      "f1_margin90": 0.037,
+      "excess_approx": 0.018,
+      "excess_approx_ci": [
+       0.003,
+       0.031
+      ],
+      "excess_approx_ci90": [
+       0.006,
+       0.029
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.042,
+      "recall_ci": [
+       0.042,
+       0.101
+      ],
+      "f1_ci": [
+       0.024,
+       0.071
+      ],
+      "recall_ci90": [
+       0.046,
+       0.095
+      ],
+      "f1_ci90": [
+       0.027,
+       0.066
+      ],
+      "f1_margin90": 0.066,
+      "excess_approx": 0.028,
+      "excess_approx_ci": [
+       0.016,
+       0.049
+      ],
+      "excess_approx_ci90": [
+       0.017,
+       0.045
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.113,
+      "f1": 0.128,
+      "recall_ci": [
+       0.014,
+       0.181
+      ],
+      "f1_ci": [
+       0.07,
+       0.171
+      ],
+      "recall_ci90": [
+       0.031,
+       0.173
+      ],
+      "f1_ci90": [
+       0.081,
+       0.165
+      ],
+      "f1_margin90": 0.165,
+      "excess_approx": 0.105,
+      "excess_approx_ci": [
+       0.074,
+       0.133
+      ],
+      "excess_approx_ci90": [
+       0.079,
+       0.128
+      ]
+     },
+     "WS": {
+      "recall": 0.265,
+      "f1": 0.179,
+      "recall_ci": [
+       0.223,
+       0.293
+      ],
+      "f1_ci": [
+       0.147,
+       0.204
+      ],
+      "recall_ci90": [
+       0.231,
+       0.289
+      ],
+      "f1_ci90": [
+       0.153,
+       0.2
+      ],
+      "f1_margin90": 0.2,
+      "excess_approx": 0.061,
+      "excess_approx_ci": [
+       0.047,
+       0.08
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.077
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   },
+   "pell/p15": {
+    "plots": 21,
+    "trees": 1402,
+    "pooled": {
+     "SAT": {
+      "recall": 0.674,
+      "precision": 0.84,
+      "f1": 0.748
+     },
+     "AMS3D": {
+      "recall": 0.642,
+      "precision": 0.839,
+      "f1": 0.727
+     },
+     "FF3D": {
+      "recall": 0.608,
+      "precision": 0.842,
+      "f1": 0.706
+     },
+     "TreeLite3D": {
+      "recall": 0.557,
+      "precision": 0.702,
+      "f1": 0.621
+     },
+     "WS": {
+      "recall": 0.41,
+      "precision": 0.936,
+      "f1": 0.57
+     }
+    },
+    "sat_minus": {
+     "AMS3D": {
+      "recall": 0.032,
+      "f1": 0.021,
+      "recall_ci": [
+       -0.007,
+       0.057
+      ],
+      "f1_ci": [
+       -0.003,
+       0.037
+      ],
+      "recall_ci90": [
+       0.0,
+       0.054
+      ],
+      "f1_ci90": [
+       0.001,
+       0.034
+      ],
+      "f1_margin90": 0.035,
+      "excess_approx": 0.016,
+      "excess_approx_ci": [
+       0.001,
+       0.028
+      ],
+      "excess_approx_ci90": [
+       0.004,
+       0.026
+      ]
+     },
+     "FF3D": {
+      "recall": 0.066,
+      "f1": 0.042,
+      "recall_ci": [
+       0.041,
+       0.1
+      ],
+      "f1_ci": [
+       0.024,
+       0.071
+      ],
+      "recall_ci90": [
+       0.045,
+       0.094
+      ],
+      "f1_ci90": [
+       0.026,
+       0.066
+      ],
+      "f1_margin90": 0.066,
+      "excess_approx": 0.027,
+      "excess_approx_ci": [
+       0.015,
+       0.048
+      ],
+      "excess_approx_ci90": [
+       0.016,
+       0.044
+      ]
+     },
+     "TreeLite3D": {
+      "recall": 0.117,
+      "f1": 0.127,
+      "recall_ci": [
+       0.018,
+       0.186
+      ],
+      "f1_ci": [
+       0.067,
+       0.17
+      ],
+      "recall_ci90": [
+       0.034,
+       0.178
+      ],
+      "f1_ci90": [
+       0.079,
+       0.163
+      ],
+      "f1_margin90": 0.163,
+      "excess_approx": 0.104,
+      "excess_approx_ci": [
+       0.073,
+       0.132
+      ],
+      "excess_approx_ci90": [
+       0.078,
+       0.127
+      ]
+     },
+     "WS": {
+      "recall": 0.264,
+      "f1": 0.177,
+      "recall_ci": [
+       0.221,
+       0.292
+      ],
+      "f1_ci": [
+       0.144,
+       0.202
+      ],
+      "recall_ci90": [
+       0.23,
+       0.289
+      ],
+      "f1_ci90": [
+       0.15,
+       0.198
+      ],
+      "f1_margin90": 0.199,
+      "excess_approx": 0.061,
+      "excess_approx_ci": [
+       0.047,
+       0.08
+      ],
+      "excess_approx_ci90": [
+       0.049,
+       0.076
+      ]
+     }
+    },
+    "order": {
+     "recall": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ],
+     "f1": [
+      "SAT",
+      "AMS3D",
+      "FF3D",
+      "TreeLite3D",
+      "WS"
+     ]
+    }
+   }
+  }
+ }
+}

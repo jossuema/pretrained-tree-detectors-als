@@ -27,7 +27,10 @@ import subprocess
 import modal
 
 APP = "sat-smoke"
-IMG = "donaldmaen/segment-any-tree:latest"
+# The tag latest, pinned to its digest (the same image as in run_sat.py): Docker Hub has
+# latest last pushed on 14 Jan 2025 with this digest, so it is what the 2026 pulls got.
+IMG = ("donaldmaen/segment-any-tree"
+       "@sha256:16480c4928ced11e4c51ec7d17318ab733d7e08345dc94a0ecb8b684f7887524")
 CKPT = "/home/nibio/mutable-outside-world/model_file/PointGroup-PAPER.pt"
 
 # add_python: the image ships with python3.8 and Modal's runtime needs 3.10 or newer.

@@ -28,7 +28,11 @@ import time
 
 import modal
 
-IMG = "donaldmaen/segment-any-tree:latest"
+# The tag latest, pinned to its digest. Docker Hub has latest last pushed on 14 Jan 2025
+# with this digest, so it is the image the September 2026 pulls got; the 20 layer digests
+# Docker Hub lists for it are the 20 blobs copied in the pull log of 25 Sep 2026.
+IMG = ("donaldmaen/segment-any-tree"
+       "@sha256:16480c4928ced11e4c51ec7d17318ab733d7e08345dc94a0ecb8b684f7887524")
 WD = "/home/nibio/mutable-outside-world"
 VOL = "/vol"
 P2L = f"{WD}/nibio_inference/pandas_to_las.py"

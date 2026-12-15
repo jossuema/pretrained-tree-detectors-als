@@ -1,0 +1,79 @@
+{
+ "settings": {
+  "tolerances_m": [
+   2.5,
+   3.5,
+   5.0
+  ],
+  "region_buffer_m": 1.5,
+  "matching": "greedy",
+  "plots": 22,
+  "clusters": 2376,
+  "note": "AMS3D detection point: cluster centroid as published, or highest return of the same cluster"
+ },
+ "pairing_worst_m": 0.0069,
+ "centroid_to_top_m": {
+  "median": 0.71,
+  "p90": 1.46
+ },
+ "2.5": {
+  "centroid": {
+   "TP": 872,
+   "ND": 1110,
+   "recall": 0.607,
+   "precision": 0.786,
+   "f1": 0.685
+  },
+  "top": {
+   "TP": 870,
+   "ND": 1113,
+   "recall": 0.605,
+   "precision": 0.782,
+   "f1": 0.682
+  },
+  "SAT_minus_AMS3D_recall": {
+   "centroid": 0.028,
+   "top": 0.03
+  }
+ },
+ "3.5": {
+  "centroid": {
+   "TP": 924,
+   "ND": 1110,
+   "recall": 0.643,
+   "precision": 0.832,
+   "f1": 0.726
+  },
+  "top": {
+   "TP": 932,
+   "ND": 1113,
+   "recall": 0.649,
+   "precision": 0.837,
+   "f1": 0.731
+  },
+  "SAT_minus_AMS3D_recall": {
+   "centroid": 0.033,
+   "top": 0.027
+  }
+ },
+ "5.0": {
+  "centroid": {
+   "TP": 980,
+   "ND": 1110,
+   "recall": 0.682,
+   "precision": 0.883,
+   "f1": 0.77
+  },
+  "top": {
+   "TP": 979,
+   "ND": 1113,
+   "recall": 0.681,
+   "precision": 0.88,
+   "f1": 0.768
+  },
+  "SAT_minus_AMS3D_recall": {
+   "centroid": 0.027,
+   "top": 0.028
+  }
+ }
+}

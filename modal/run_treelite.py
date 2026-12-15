@@ -1,8 +1,9 @@
 """TreeLite3D inference (Rizaldy et al., RSE 2026) on our 22 plots.
 
 Official Pointcept 1.5.0 image, which is what TreeLite3D is built on.
-The repository is cloned at build time and two touch-ups of naming and
-saving are applied to it (see patch_treelite.py). The weights are the ones
+The repository is cloned at build time, checked out at COMMIT, and the three touch-ups of
+patch_treelite.py (file naming, saving the input coordinates and which points were assigned)
+are applied to it. The weights are the ones
 published by the authors.
 
     MODAL_PROFILE=<your-profile> modal run modal/run_treelite.py::probe
@@ -23,6 +24,11 @@ EXP = "TREE-UNIFIED_trees_insseg-pointgroup-v1m1-0-spunet-base"
 CFG = "TREE-UNIFIED-insseg-pointgroup-v1m1-0-spunet-base"
 PY = os.environ.get("TL_PY", "/opt/conda/bin/python")
 GPU = os.environ.get("TL_GPU", "T4")
+# The image of the study was built on 19 Sep 2026 from a shallow clone of the default
+# branch, and the commit was not recorded then. It is deduced from the clone date: the
+# push history of the repository (GitHub activity API) has main at this commit from
+# 13 Aug 2026 to 28 Oct 2026, with no other push in between.
+COMMIT = "4035bde43b86b0b08199739f5640b761f2f99b3a"
 
 weights = modal.Volume.from_name("treelite-weights")
 data = modal.Volume.from_name("treelite-data")
@@ -40,7 +46,8 @@ image = (
     .entrypoint([])
     .apt_install("git")
     .run_commands(
-        f"git clone --depth 1 https://github.com/aldinorizaldy/TreeLite3D.git {REPO}",
+        f"git clone https://github.com/aldinorizaldy/TreeLite3D.git {REPO}",
+        f"git -C {REPO} checkout --quiet {COMMIT}",
         # the configuration file of the repository is literally called "... copy.py",
         # and the -c flag of test.sh looks for it without that suffix
         f"cd {REPO}/configs/trees && mv '{CFG} copy.py' '{CFG}.py'",

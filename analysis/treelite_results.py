@@ -2,7 +2,7 @@
 
 TreeLite3D comes configured for clouds of thousands of points per square meter: it groups
 with a radius of cluster_thresh * voxel_size = 0.05 m and only accepts proposals of more
-than 100 points. With that, on our plots it proposes almost nothing. We swept 22
+than 100 points. With that, on our plots it proposes almost nothing. We swept 23
 combinations of radius and minimum proposal size.
 
 That sweep was chosen looking at the same data the measurement is made on, which is the
